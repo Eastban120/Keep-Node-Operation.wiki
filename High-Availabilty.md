@@ -1,0 +1,1 @@
+Different Approaches for a redundant Node operation
