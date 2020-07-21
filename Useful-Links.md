@@ -49,4 +49,6 @@ Overview of the Keep Network
 Reddit Article for FAQ
 
 
-[Keep Network Review: KEEP, tBTC, and the Private Data Layer](http://defipicks.com/2020/04/30/keep-network-review-keep-tbtc-and-the-private-data-layer/)
+[Defipick's Keep Network Review: KEEP, tBTC, and the Private Data Layer](http://defipicks.com/2020/04/30/keep-network-review-keep-tbtc-and-the-private-data-layer/)
+
+[Deribit's Market Research on Sidechain designs for Bitcoin](https://insights.deribit.com/market-research/a-new-sidechain-design-for-bitcoin/)
