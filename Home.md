@@ -8,7 +8,7 @@ Decentralized Finance (DeFi) is building a new financial system. The DeFi moveme
 Bitcoin can greatly transform DeFi and that is exactly what the Keep team, the creators of the Keep protocol understands. They launched a trustless platform for creating Bitcoin-backed tBTC tokens, on Ethereum. 
 The tBTC token is an ERC-20 token fully backed by BTC that allows people to safely use BTC on the Ethereum blockchain. The tBTC is a 1:1 Bitcoin-backed ERC-20 token. This means that if you have 1 tBTC, you can redeem it for 1 BTC. The new tBTC token combines the strengths of both chains, and offers BTC holders a way to spend their BTC on Ethereum.
 
-
+![tBTC - a BTC ETH Bridge](https://imgur.com/YGYkaSC)
 
 To spend Bitcoin, users have to deposit BTC into a threshold signature contract. Once the deposit has been made, the “signers” submit a proof of deposit to the Ethereum network, and then a tBTC token is created and transferred to the BTC holder’s Ethereum (ETH) wallet.
 
