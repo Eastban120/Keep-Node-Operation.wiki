@@ -35,7 +35,8 @@ Overview of the Keep Network
 **Guides for Deploying Random Beacon Node**
 * [Run Random Beacon in KEEP Network Testnet](https://medium.com/@novysf/run-a-keep-network-testnet-node-37096946af35) by Alex Novy
 * [Deploy a Random Beacon Node on the Keep Testnet](https://medium.com/@projecttent/deploy-a-random-beacon-node-on-the-keep-testnet-6c95d742fa5a) by Projecttent
-
+* [Deploy Random Beacon Node with script](https://medium.com/@cryptoenthu1/keep-random-beacon-rb-node-setup-58be00d87e3a) by Naga#0916
+* [Deploy ECDSA Node with script](https://medium.com/@cryptoenthu1/keep-network-ecdsa-node-setup-5164b7c2cec3) by Naga#0916
 
 **Guides for Setting up Monitoring of Random Beacon Node**
 * [Keep Random Beacon | Node Monitoring | Part 1](https://medium.com/@hr12rtk/keep-random-beacon-node-monitoring-grafana-prometheus-and-loki-4a4b669b31ea) by MutedTommy
