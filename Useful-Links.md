@@ -28,3 +28,8 @@ Detailed description of the tBTC system
 [Keen Network Blog](https://blog.keep.network/)
 
 Articles related to the Keep Network, tBTC System, KEEP Token, etc.
+
+
+[Keep Network Frequently Asked Questions (FAQ)](https://www.reddit.com/r/KeepNetwork/comments/anqgb5/keep_network_frequently_asked_questions_faq/)
+
+Reddit Article for FAQ
