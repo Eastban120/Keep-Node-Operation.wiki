@@ -19,3 +19,5 @@ Overview of the Staking Process
 How to Operate the Random Beacon
 
 
+[tBTC - A Decentralized Redeemable BTC-backed ERC-20 Token](https://docs.keep.network/tbtc/index.pdf)
+Detailed description of the tBTC system
