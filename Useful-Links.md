@@ -38,6 +38,8 @@ Overview of the Keep Network
 * [Deploy Random Beacon Node with script](https://medium.com/@cryptoenthu1/keep-random-beacon-rb-node-setup-58be00d87e3a) by Naga#0916
 * [Deploy ECDSA Node with script](https://medium.com/@cryptoenthu1/keep-network-ecdsa-node-setup-5164b7c2cec3) by Naga#0916
 
+[better scripts of Naga by Ingag](https://discordapp.com/channels/590951101600235531/590951101600235533/736020643086336130)
+
 **Guides for Setting up Monitoring of Random Beacon Node**
 * [Keep Random Beacon | Node Monitoring | Part 1](https://medium.com/@hr12rtk/keep-random-beacon-node-monitoring-grafana-prometheus-and-loki-4a4b669b31ea) by MutedTommy
 * [Keep Random Beacon | Node Monitoring | Part 2](https://medium.com/@hr12rtk/keep-random-beacon-node-monitoring-part-2-5cd037464a6e) by MutedTommy
