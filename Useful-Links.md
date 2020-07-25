@@ -1,4 +1,7 @@
 ## Other Keep Network Documentation
+[Keep Collateralization and Liquidation](https://bisontrails.co/keep-active-participation/)
+Understand how collateralization and liquidation work, and what to do if a deposit you are securing becomes undercollateralized.
+
 [Bridging Bitcoin and Ethereum - Announcing tBTC, the first DApp built on the Keep Network](https://blog.keep.network/bridging-bitcoin-and-ethereum-b2f9923630a7) by Matt Luongo, Project Lead
 
 [Keep Network 101](https://keep-network.gitbook.io/staking-documentation/keep-network-staking/keep-network-101)
@@ -32,7 +35,7 @@ Overview of the Keep Network
 
 
 ## Guides for Random Beacon and ECDSA Node Installation and Setup
-**Guides for Deploying Random Beacon Node**
+**Guides for Deploying Random Beacon and ECDSA Nodes**
 * [Run Random Beacon in KEEP Network Testnet](https://medium.com/@novysf/run-a-keep-network-testnet-node-37096946af35) by Alex Novy
 * [Deploy a Random Beacon Node on the Keep Testnet](https://medium.com/@projecttent/deploy-a-random-beacon-node-on-the-keep-testnet-6c95d742fa5a) by Projecttent
 * [Deploy Random Beacon Node with script](https://medium.com/@cryptoenthu1/keep-random-beacon-rb-node-setup-58be00d87e3a) by Naga#0916
