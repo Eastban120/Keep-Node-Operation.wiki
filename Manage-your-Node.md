@@ -5,4 +5,4 @@ Once the node is set up and running you have to monitor while in operation and u
 - Troubleshooting
 - Misc Logs & Alerts
 
-
+Separate INFURA Accounts
