@@ -33,12 +33,14 @@ T-ECDSA keeps secure the transactions with multiple individual key shares, held 
 In general it works like this: an Ethereum smart contract asks the Keep Network to open a new t-ECDSA keep. This keep is backed by a group of randomly selected signers from the sMPC cluster, the larger network of signing nodes. Those signers use t-ECDSA to generate the key and provide a signature. The signers can sign anything, including blockchain transactions. The Ethereum smart contract can ask the keep to sign a transaction on any blockchain-based on ECDSA, Bitcoin is just one of them.
 
 This mechanism is trustless because signers are independent; they’re people and organizations running sMPC cluster nodes. 
-
+![Random Beacon](https://user-images.githubusercontent.com/68087535/88600038-a4883e80-d043-11ea-8328-95d57eacbbe2.png)
 Random Beacon is the other part of the network: a decentralized random selection tool for selecting signers from a pool in a cryptographically secure and decentralized way. This beacon takes the form of a BLS Threshold Relay and cannot be gamed or manipulated. It is a trusted source of randomness for the process of trustless group election. No one knows who the signers will be – including the signers themselves – until the moment they are selected by the Random Beacon. This ensures that signers are not able to collude to steal funds or attack the network, and it’s why the true randomness supplied by the beacon is so important.
 
-The Random Beacon and t-ECDSA Keeps are the core technology of the network. Random Beacon and t-ECDSA clients, signer nodes, are the nodes which we operate.
+**The Random Beacon and t-ECDSA Keeps are the core technology of the network. Random Beacon and t-ECDSA clients, signer nodes, are the nodes which we operate.**
 
-Sources and further information : 
+***
+
+**Sources and further information : **
 - [Could Bitcoin on DeFi displace banks? Yes](https://medium.com/@iliashatzis/could-bitcoin-on-defi-displace-banks-yes-4c0ad99f0da4) by Ilia Shatzis
 - [Bridging Bitcoin and Ethereum](https://blog.keep.network/bridging-bitcoin-and-ethereum-b2f9923630a7) from the Keep Network Blog
 - [Secure Multiparty Computation](https://medium.com/@ben_longstaff/secure-multi-party-computation-smpc-explained-visually-ecde155fc7c0) by Ben Longstaff
