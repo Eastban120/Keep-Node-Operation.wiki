@@ -46,3 +46,4 @@ Sources and further information :
 - [Staking Documentation](https://keep-network.gitbook.io/staking-documentation/) from the Keep Network Documentation
 - [Defi explained](https://decrypt.co/resources/defi-decentralized-finance-explained-guide-learn) by Decrypt.co
 - [What is Defi](https://defipulse.com/blog/what-is-defi/) by Defipulse
+- [Keep promo video](https://www.youtube.com/watch?v=h2IErqf-VrQ) by Lelka Bo in Discord Design Channel
