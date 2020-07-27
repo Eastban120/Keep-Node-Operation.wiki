@@ -1,5 +1,4 @@
-**Node Management Considerations**
-***
+# Node Management Considerations
 
 Once the node is set up and running you have to monitor while in operation and upgrade it whenever new contracts or new versions of the clients are deployed by the Keep Team.
 
@@ -11,26 +10,23 @@ Once the node is set up and running you have to monitor while in operation and u
 - Misc Logs & Alerts
 
 
-**Best Practices**
-***
+## Best Practices
 
-**Separate INFURA Accounts**
+### Separate INFURA Accounts
 
 Create one INFURA Project for each Node, so as to see distinct activity per project.
 This is a quick and easy way to check that the Nodes are active, but should not be the main way of checking.
 ![image](https://user-images.githubusercontent.com/68167410/88484551-07d77b00-cf35-11ea-974e-5dddd0162bab.png)
 
 
-**Use diferent Virtual Private Server (VPS) per Node**
+### Use diferent Virtual Private Server (VPS) per Node
 
 Although this increases the cost of operation, if there are issues with operations or upgrades, you can distribute the risk better.
 ![image](https://user-images.githubusercontent.com/68167410/88492899-be5a5080-cf73-11ea-972d-715dca658e0c.png)
 
-**Node Maintenance**
-***
+## Node Maintenance
 
-
-**ECDSA Node Maintenance**
+### ECDSA Node Maintenance
 
 The main verification you have to do is that the ECDSA node is connected to Peers:
 
@@ -48,7 +44,7 @@ General Log Checking, searching for "connected" peers
 Type: `sudo docker logs ecdsa --since 5m | grep "connected"`
 ![image](https://user-images.githubusercontent.com/68167410/88487822-226a1e00-cf4e-11ea-8351-60cf0a68d968.png)
 
-**ECDSA Node Updates**
+### ECDSA Node Updates
 
 From time to time, the Contracts in Ethereum that are used for the Keeps Management may be updated.
 In this case you have to do the following:
@@ -60,8 +56,8 @@ In this case you have to do the following:
 ![image](https://user-images.githubusercontent.com/68167410/88488480-0026cf00-cf53-11ea-9ef6-cf65551f5cb1.png)
 
 
-**Undercollateralization and Liquidation**
-***
+## Undercollateralization and Liquidation
+
 There is a serious risk that due to relative price fluctuations of the ETH / BTC pair, your collateral (actually, the collateral of the Keep(s) that you have signed) is not sufficient and you run the risk of Liquidation).
 The process is detailed in the [tBTC System Design Document](https://docs.keep.network/tbtc/index.pdf), pages 19-20
 
