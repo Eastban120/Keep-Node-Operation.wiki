@@ -1,12 +1,32 @@
-Basic Node Maintenance
+**Node Management Considerations**
+***
+
 Once the node is set up and running you have to monitor while in operation and upgrade it whenever new contracts or new versions of the clients are deployed by the Keep Team.
-- Checking
+
+- Best Practices
+- Node Maintenance
+- Undercollateralization and Liquidation
 - Updating
 - Troubleshooting
 - Misc Logs & Alerts
 
-Separate INFURA Accounts
+
+**Best Practices**
+***
+
+**Separate INFURA Accounts**
+
+Create one INFURA Project for each Node, so as to see distinct activity per project
 ![image](https://user-images.githubusercontent.com/68167410/88484551-07d77b00-cf35-11ea-974e-5dddd0162bab.png)
+
+
+**Use diferent Virtual Private Server (VPS) per Node**
+
+Although this increases the cost of operation, if there are issues with operations or upgrades, you can distribute the risk better.
+![image](https://user-images.githubusercontent.com/68167410/88492899-be5a5080-cf73-11ea-972d-715dca658e0c.png)
+
+**Node Maintenance**
+***
 
 
 **ECDSA Node Maintenance**
@@ -34,4 +54,12 @@ In this case you have to do the following:
 * Update the Contracts and Lists of Peers as indicated by the Keep Team
   - For example,this update to contracts and List of Peers was made in June 2020 (in green)
 ![image](https://user-images.githubusercontent.com/68167410/88488480-0026cf00-cf53-11ea-9ef6-cf65551f5cb1.png)
+
+
+**Undercollateralization and Liquidation**
+***
+There is a serious risk that due to relative price fluctuations of the ETH / BTC pair, your collateral (actually, the collateral of the Keep(s) that you have signed) is not sufficient and you run the risk of Liquidation).
+The process is detailed in the [tBTC System Design Document](https://docs.keep.network/tbtc/index.pdf), pages 19-20
+
+
 
