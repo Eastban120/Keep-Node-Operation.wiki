@@ -24,7 +24,7 @@ Signers are randomly chosen of a larger network fo signing nodes and operate in 
 
 tBTC is an application on Keep Network, for which Ben Longstaff gives us an excellent [description](https://medium.com/@ben_longstaff/secure-multi-party-computation-smpc-explained-visually-ecde155fc7c0):
 
-> “The Keep Network intends to become the default privacy solution for storing small, sensitive packages of data securely off-chain, and in > > doing so, both dramatically expand the functionality of smart contracts and the mainstream uptake of blockchain technology.”
+> “The Keep Network intends to become the default privacy solution for storing small, sensitive packages of data securely off-chain, and in doing so, both dramatically expand the functionality of smart contracts and the mainstream uptake of blockchain technology.”
 
 The Keep Network is a privacy solution where keeps hold distributed small amounts of data, such as a private key, and support interoperability across chains. Keeps are smart contracts that allow other smart contracts to interact with private data in a secure way. They are built on ECDSA, an algorithm supported by many of the top blockchains, and facilitate decentralized group signing with multi-party threshold signatures.
 
@@ -42,7 +42,7 @@ Sources and further information :
 - [Could Bitcoin on DeFi displace banks? Yes](https://medium.com/@iliashatzis/could-bitcoin-on-defi-displace-banks-yes-4c0ad99f0da4) by Ilia Shatzis
 - [Bridging Bitcoin and Ethereum](https://blog.keep.network/bridging-bitcoin-and-ethereum-b2f9923630a7) from the Keep Network Blog
 - [Secure Multiparty Computation](https://medium.com/@ben_longstaff/secure-multi-party-computation-smpc-explained-visually-ecde155fc7c0) by Ben Longstaff
-- (Building Bridges between Blockchains with tECDSA keeps)[https://blog.keep.network/building-bridges-between-blockchains-with-t-ecdsa-keeps-e58d6debb8fd] by Piotr Dyraga from the Keep Network Blog
+- [Building Bridges between Blockchains with tECDSA keeps](https://blog.keep.network/building-bridges-between-blockchains-with-t-ecdsa-keeps-e58d6debb8fd) by Piotr Dyraga from the Keep Network Blog
 - [Staking Documentation](https://keep-network.gitbook.io/staking-documentation/) from the Keep Network Documentation
 - [Defi explained](https://decrypt.co/resources/defi-decentralized-finance-explained-guide-learn) by Decrypt.co
 - [What is Defi](https://defipulse.com/blog/what-is-defi/) by Defipulse
