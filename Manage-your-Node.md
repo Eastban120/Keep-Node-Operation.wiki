@@ -38,6 +38,8 @@ Type: `sudo docker logs ecdsa --since 5m | grep "connected"`
 ![Imagen](https://user-images.githubusercontent.com/68167410/88097681-2668fb00-cb5e-11ea-94d4-c080e20d5a15.png)
 
 Checking for Keep Creation
+
+Type: `sudo docker logs ecdsa 2>&1 | grep "new keep"`
 ![image](https://user-images.githubusercontent.com/68167410/88484709-30ac4000-cf36-11ea-8baf-3a54b48523b2.png)
 
 General Log Checking, searching for "connected" peers
