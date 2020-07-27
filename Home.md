@@ -2,18 +2,47 @@
 This Project is to consolidate all info around for new and existing Keep Node owners. 
 It has everything you need to know about deploying and managing Keep Network nodes.
 
-## Introduction
-Decentralized Finance (DeFi) is building a new financial system. The DeFi movement is picking up steam. DeFi has been successful in remittances, loans, stable coins, and other core elements of the fiat world. With a little over a year under its belt, DeFi hit a major milestone a couple of months ago, with more than $1 billion in value locked in the DeFi markets. Bitcoin (BTC) dominates the cryptocurrency market, its 8x bigger than the Ethereum, the second cryptocurrency by market cap, but Bitcoin doesn’t have Ethereum’s sophisticated on-chain lending, derivatives, trading capabilities . While there are already several centralized BTC lending platforms like BlockFi/Nexo/Celsius. Bitcoin DeFi has been a dream for Bitcoiners. Maybe the dream is over and new tBTC project will bring Bitcoin to the DeFi world. 
+## DeFi
+Decentralized Finance (DeFi) is a system of open, permissionless and interwoven financial services and products built and delivered mainly on Etherum. As of today, almost $4Billion is currently deployed across all Defi applications offering loans, stable coins, derivatives, exchanges all through decentralized smart contracts. 
 
-Bitcoin can greatly transform DeFi and that is exactly what the Keep team, the creators of the Keep protocol understands. They launched a trustless platform for creating Bitcoin-backed tBTC tokens, on Ethereum. 
-The tBTC token is an ERC-20 token fully backed by BTC that allows people to safely use BTC on the Ethereum blockchain. The tBTC is a 1:1 Bitcoin-backed ERC-20 token. This means that if you have 1 tBTC, you can redeem it for 1 BTC. The new tBTC token combines the strengths of both chains, and offers BTC holders a way to spend their BTC on Ethereum.
+DeFi protocols are modular so they can stack on top of each other to build an increasingly complexer system of interoperating parts. Since DeFi products are code distributed across a decentralized blockchain like Ethereum, they can never be shut down or prohibited to those who want to use them. Thus anyone with an internet connection is able to use lending services, complex financial products, stable stores of value, and investment and trading opportunities on DeFi.
+
+## tBTC
+Despite the exponential growth of the projects in Defi and Ethereum, Bitcoin still accounts for two thirds of the world’s total value in cryptocurrencies.
+
+As Ilia Shatzis introduces tBTC in his [story](https://medium.com/@iliashatzis/could-bitcoin-on-defi-displace-banks-yes-4c0ad99f0da4) :
+> “Bitcoin DeFi has been a dream for Bitcoiners. Maybe the dream is over and new tBTC project will bring Bitcoin to the DeFi world.
+> Bitcoin can greatly transform DeFi and that is exactly what the Keep team, the creators of the Keep protocol understands.” 
+
+Keep Team launched tBTC, which is a decentralized, trustless and insured custody system for Bitcoin that creates TBTC tokens, with an 1:1 BTC peg. Bitcoin holders who want to spend their BTC on Ethereum and DeFi don’t have to trust custodians, aka signers, because signer have to deposit a bond higher then the value of the BTC they hold in custody. 
+
+Signers are randomly chosen of a larger network fo signing nodes and operate in groups fo three. The bond ensures that signers behavior in the system remains honest, at risk of losing their bond in case of fraud or undercollateralization.  If signers were to move funds unauthorized, leaving more TBTC outstanding than BTC in custody, the system would confiscate their bond to buy and burn an equivalent of TBTC from the market, bringing the amount of TBTC and BTC in custody in equilibrium.
 
 ![tBTC bridge](https://user-images.githubusercontent.com/68087535/88100735-57075f80-cb73-11ea-996f-ec2d9590b073.png)
 
-To spend Bitcoin, users have to deposit BTC into a threshold signature contract. Once the deposit has been made, the “signers” submit a proof of deposit to the Ethereum network, and then a tBTC token is created and transferred to the BTC holder’s Ethereum (ETH) wallet.
+## Introduction to Keep Network
 
-To process transactions, tBTC uses a system of “signers”. Signers operate in groups of three, reducing risk and eliminating trusted middlemen, to ensure transaction safely and transparency. All three signers must approve a transaction. The network incentivizes signers for their role, with a micro fee of 20 basis points (bps) for every tBTC “minted” in exchange for a BTC.
+tBTC is an application on Keep Network, for which Ben Longstaff gives us an excellent [description](https://medium.com/@ben_longstaff/secure-multi-party-computation-smpc-explained-visually-ecde155fc7c0):
 
-Sources: 
-- [Could Bitcoin on DeFi displace banks? Yes](https://medium.com/@iliashatzis/could-bitcoin-on-defi-displace-banks-yes-4c0ad99f0da4)
-- [Bridging Bitcoin and Ethereum](https://blog.keep.network/bridging-bitcoin-and-ethereum-b2f9923630a7)
+> “The Keep Network intends to become the default privacy solution for storing small, sensitive packages of data securely off-chain, and in > > doing so, both dramatically expand the functionality of smart contracts and the mainstream uptake of blockchain technology.”
+
+The Keep Network is a privacy solution where keeps hold distributed small amounts of data, such as a private key, and support interoperability across chains. Keeps are smart contracts that allow other smart contracts to interact with private data in a secure way. They are built on ECDSA, an algorithm supported by many of the top blockchains, and facilitate decentralized group signing with multi-party threshold signatures.
+
+T-ECDSA keeps secure the transactions with multiple individual key shares, held independently by multiple signers. Decentralized signing is performed with sMPC ( secure multi-party computation) for computation on private key shares without revealing them. Responsibility for signatures is divided, requiring a threshold number of participants to create a signature using their key shares.
+
+An Ethereum smart contract asks the Keep Network to open a new t-ECDSA keep. This keep is backed by a group of randomly selected signers from our sMPC cluster, the larger network of signing nodes. Those signers use t-ECDSA to generate the key and provide a signature. The signers can sign anything, including blockchain transactions. The Ethereum smart contract can ask the keep to sign a transaction on any blockchain-based on ECDSA, Bitcoin is just one of them.
+
+This mechanism is trustless because signers are independent; they’re people and organizations running sMPC cluster nodes. 
+
+Random Beacon is the other part of the network: a decentralized random selection tool for selecting signers from a pool in a cryptographically secure and decentralized way. This beacon takes the form of a BLS Threshold Relay and cannot be gamed or manipulated. It is a trusted source of randomness for the process of trustless group election. No one knows who the signers will be – including the signers themselves – until the moment they are selected by the Random Beacon. This ensures that signers are not able to collude to steal funds or attack the network, and it’s why the true randomness supplied by the beacon is so important.
+
+The Random Beacon and t-ECDSA Keeps are the core technology of the network. Random Beacon and t-ECDSA clients, signer nodes, are the nodes which we operate.
+
+Sources and further information : 
+- [Could Bitcoin on DeFi displace banks? Yes](https://medium.com/@iliashatzis/could-bitcoin-on-defi-displace-banks-yes-4c0ad99f0da4) by Ilia Shatzis
+- [Bridging Bitcoin and Ethereum](https://blog.keep.network/bridging-bitcoin-and-ethereum-b2f9923630a7) from the Keep Network Blog
+- [Secure Multiparty Computation](https://medium.com/@ben_longstaff/secure-multi-party-computation-smpc-explained-visually-ecde155fc7c0) by Ben Longstaff
+- (Building Bridges between Blockchains with tECDSA keeps)[https://blog.keep.network/building-bridges-between-blockchains-with-t-ecdsa-keeps-e58d6debb8fd] by Piotr Dyraga from the Keep Network Blog
+- [Staking Documentation](https://keep-network.gitbook.io/staking-documentation/) from the Keep Network Documentation
+- [Defi explained](https://decrypt.co/resources/defi-decentralized-finance-explained-guide-learn) by Decrypt.co
+- [What is Defi](https://defipulse.com/blog/what-is-defi/) by Defipulse
