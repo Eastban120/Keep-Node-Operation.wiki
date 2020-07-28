@@ -60,3 +60,4 @@ Random Beacon is the other part of the network: a decentralized random selection
 - [Defi explained](https://decrypt.co/resources/defi-decentralized-finance-explained-guide-learn) by Decrypt.co
 - [What is Defi](https://defipulse.com/blog/what-is-defi/) by Defipulse
 - [Keep promo video](https://www.youtube.com/watch?v=h2IErqf-VrQ) by Lelka Bo in Discord Design Channel
+- Images are from SpaceWalker (Discord Design Channel), Ilia Shatzis (from his story), Keep Team (Discord Design Channel).
