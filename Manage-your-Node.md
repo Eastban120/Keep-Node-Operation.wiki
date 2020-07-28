@@ -70,7 +70,7 @@ The process is detailed in the [tBTC System Design Document](https://docs.keep.n
 
 Currently, the monitoring has to be manual, i.e. verification of ETH/BTC relative price fluctuations and additions of ETH colateral. An automated Bot is desirable for this purpose, but is currently not available.
 
-This article from Bison Trail [Keep Active Management](https://bisontrails.co/keep-active-participation/) explains this Liquidation Process and lists several measures that can be taken to avoid this issue.
+This article from Bison Trail, [Keep Active Management](https://bisontrails.co/keep-active-participation/), explains this Liquidation Process and lists several measures that can be taken to avoid this issue.
 
 
 
