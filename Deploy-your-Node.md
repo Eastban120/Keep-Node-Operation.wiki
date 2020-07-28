@@ -14,3 +14,4 @@ This guide provides information to the Node Operators
 - guide yyyy
 
 ## Edcsa Node
+[With Scripts] (https://medium.com/@cryptoenthu1/keep-network-ecdsa-node-setup-5164b7c2cec3)
