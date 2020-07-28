@@ -1,3 +1,5 @@
+## Node Installation
+
 You can support the Keep Network, participate and earn rewards by operating following node types:
    * Random Beacon Operator to randomly create groups of Signers for New Keeps
    * ECDSA Operator to sign Keeps and support the BTC -> tBTC Supply Peg
