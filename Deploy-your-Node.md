@@ -1,4 +1,4 @@
-## Node Installation
+# Node Installation
 
 You can support the Keep Network, participate and earn rewards by operating following node types:
    * Random Beacon Operator to randomly create groups of Signers for New Keeps
@@ -18,27 +18,27 @@ The guides have some differences relating to where to install, which steps are t
 
 ## Absolute Beginner Guides
 
-- Nick Grego's [Step-by-step guide for installing both ECDSA & Beacon Keep Network nodes on VPS with 100$ voucher](https://medium.com/@nickgrego/step-by-step-guide-for-installing-both-ecdsa-beacon-nodes-on-vps-with-100-voucher-db930ab2a667)
+- **Nick Grego's** [Step-by-step guide for installing both ECDSA & Beacon Keep Network nodes on VPS with 100$ voucher](https://medium.com/@nickgrego/step-by-step-guide-for-installing-both-ecdsa-beacon-nodes-on-vps-with-100-voucher-db930ab2a667)
 > This is step by step tutorial for newcomers to launch their first nodes in Keep Network with completely free VPS server and with minimal use of command line. To avoid any sort of errors, we would use the most user-friendly instruments to successfully complete this task fast and without any kind of mistakes.
 
 It has screenshots for every step involved and even the log examples where you can assure everything is running just fine.
 
-- Alex Novy's [Run Random Beacon in KEEP Network Testnet](https://medium.com/@novysf/run-a-keep-network-testnet-node-37096946af35)
+- **Alex Novy's** [Run Random Beacon in KEEP Network Testnet](https://medium.com/@novysf/run-a-keep-network-testnet-node-37096946af35)
 
 For this guide you should have already hired an VPS.
 
 ## Early Guides
 
-- Ben Longstaff
-- Sloan directly from Keep's Github
+- **Ben Longstaff**
+- **Sloan directly** from Keep's Github
 
 ## Script based Guides
 
-- finally-get-it's Scripts for [Random Beacon](https://github.com/finally-get-it/keep-rb-repo) and [Edcsa Node](https://github.com/finally-get-it/keep-ecdsa-repo).
+- **finally-get-it's** Scripts for [Random Beacon](https://github.com/finally-get-it/keep-rb-repo) and [Edcsa Node](https://github.com/finally-get-it/keep-ecdsa-repo).
 
 This guide asumes you already have your VPS running Linux, and Infura, wallet and authorization steps fulfilled.
 
-- [With Scripts] (https://medium.com/@cryptoenthu1/keep-network-ecdsa-node-setup-5164b7c2cec3)
+- [**With Scripts**] (https://medium.com/@cryptoenthu1/keep-network-ecdsa-node-setup-5164b7c2cec3)
 
 
  
