@@ -4,15 +4,15 @@ You can support the Keep Network, participate and earn rewards by operating foll
    * Random Beacon Operator to randomly create groups of Signers for New Keeps
    * ECDSA Operator to sign Keeps and support the BTC -> tBTC Supply Peg
 
-Right now Keep Network and tBTC system is running on Robsten Testnet.
-There are some very good guides to help you in the process of deploying both.
+Right now Keep Network and tBTC system is running on Ropsten Testnet.
+There are some very good guides to help you in the process of deploying both Nodes.
 
 In general, the installation always includes the same steps:
 - Create an Infura account and project (avoids having to run your own Geth client, which is pretty big).
 - Create an Ethereum wallet with a keystore which you then import to Metamask.
 - Authorize the Keep contracts on the appropriate Keep dashboard (testnet now, mainnet later), get some testnet KEEP and ETH, and delegate ETH using the dashboard.
 - Get a Virtual Private Server (Amazon, Google Cloud, Vultr, Digital Ocean, Linode, and many others) running Ubuntu, install Docker.
-- deploy Keep nodes.
+- Deploy Keep nodes.
 
 The guides have some differences relating to where to install, which steps are thorougly explained and if there is more or less automation in the deployment involved. It's up to your choice and if you have difficulties you can always head to the Keep discord channel, where you can find most guide authors and further help.
 
