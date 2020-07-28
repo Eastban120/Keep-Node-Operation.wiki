@@ -1,9 +1,10 @@
 # Node Management Considerations
 
-Once the node is set up and running you have to monitor while in operation and upgrade it whenever new contracts or new versions of the clients are deployed by the Keep Team.
+Once the nodes are set up and running you have to monitor while in operation and upgrade them whenever new contracts or new versions of the clients are deployed by the Keep Team.
 
+This section covers the following topics related to the Nodes Maintenance
 - Best Practices
-- Node Maintenance
+- Node Health Verfication
 - Undercollateralization and Liquidation
 - Updating
 - Troubleshooting
@@ -27,7 +28,7 @@ Although this increases the cost of operation, if there are issues with operatio
 ![image](https://user-images.githubusercontent.com/68167410/88492899-be5a5080-cf73-11ea-972d-715dca658e0c.png)
 
 
-## Node Maintenance
+## Node Health Verfication
 
 ### ECDSA Node Maintenance
 
@@ -66,6 +67,10 @@ In this case you have to do the following:
 
 There is a serious risk that due to relative price fluctuations of the ETH / BTC pair, your collateral (actually, the collateral of the Keep(s) that you have signed) is not sufficient and you run the risk of Liquidation).
 The process is detailed in the [tBTC System Design Document](https://docs.keep.network/tbtc/index.pdf), pages 19-20
+
+Currently, the monitoring has to be manual, i.e. verification of ETH/BTC relative price fluctuations and additions of ETH colateral. An automated Bot is desirable for this purpose, but is currently not available.
+
+This article from Bison Trail [Keep Active Management](https://bisontrails.co/keep-active-participation/) explains this Liquidation Process and lists several measures that can be taken to avoid this issue.
 
 
 
