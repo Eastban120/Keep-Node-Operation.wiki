@@ -8,8 +8,8 @@ Right now Keep Network and tBTC system is running on Ropsten Testnet.
 There are some very good guides to help you in the process of deploying both Nodes.
 
 In general, the installation always includes the same steps:
-- Create an Infura account and project (avoids having to run your own Geth client, which is pretty big).
-- Create an Ethereum wallet with a keystore which you then import to Metamask.
+- Create an [Infura](https://infura.io/) account and project (avoids having to run your own Geth client, which is pretty big).
+- Create an Ethereum wallet (e.g. [" My Ether Wallet" ](https://www.myetherwallet.com/)) with a keystore which you then import to Metamask.
 - Authorize the Keep contracts on the appropriate Keep dashboard (testnet now, mainnet later), get some testnet KEEP and ETH, and delegate ETH using the dashboard.
 - Get a Virtual Private Server (Amazon, Google Cloud, Vultr, Digital Ocean, Linode, and many others) running Ubuntu, install Docker.
 - Deploy Keep nodes.
