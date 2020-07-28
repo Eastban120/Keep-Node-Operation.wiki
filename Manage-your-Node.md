@@ -68,7 +68,10 @@ In this case you have to do the following:
 There is a serious risk that due to relative price fluctuations of the ETH / BTC pair, your collateral (actually, the collateral of the Keep(s) that you have signed) is not sufficient and you run the risk of Liquidation).
 The process is detailed in the [tBTC System Design Document](https://docs.keep.network/tbtc/index.pdf), pages 19-20
 
-Currently, the monitoring has to be manual, i.e. verification of ETH/BTC relative price fluctuations and additions of ETH colateral. An automated Bot is desirable for this purpose, but is currently not available.
+Currently, the monitoring has to be manual, i.e. verification of ETH/BTC relative price fluctuations and additions of ETH colateral. 
+[Latenthero](https://discord.com/channels/590951101600235531/590951101600235533/737707953221664779) created a [Telegram Bot](https://t.me/keep_alert_bot) for alerting when the ETH available for bonding is below a user set threshold. The code for the bot can be seen and eventually repurposed [here](https://github.com/latenthero/keep-alert-bot).
+
+An automated Bot is desirable for this purpose, but is currently not available.
 
 This article from Bison Trail, [Keep Active Management](https://bisontrails.co/keep-active-participation/), explains this Liquidation Process and lists several measures that can be taken to avoid this issue.
 
