@@ -22,7 +22,13 @@ The guides have some differences relating to where to install, which steps are t
 It has screenshots for every step involved and even the log examples where you can assure everything is running just fine.
 
 - Alex Novy's [Run Random Beacon in KEEP Network Testnet](https://medium.com/@novysf/run-a-keep-network-testnet-node-37096946af35)
+
 For this guide you should have already hired an VPS.
+
+## Early Guides
+
+- Ben Longstaff
+- Sloan directly from Keep's Github
 
 ## Script based Guides
 
@@ -30,18 +36,7 @@ For this guide you should have already hired an VPS.
 
 This guide asumes you already have your VPS running Linux, and Infura, wallet and authorization steps fulfilled.
 
+- [With Scripts] (https://medium.com/@cryptoenthu1/keep-network-ecdsa-node-setup-5164b7c2cec3)
+
 
  
-
-
-
-This guide provides information to the Node Operators
-
-# Install and deploy your Nodes
-## Random Beacon Node
-
-- guide xxx
-- guide yyyy
-
-## Edcsa Node
-[With Scripts] (https://medium.com/@cryptoenthu1/keep-network-ecdsa-node-setup-5164b7c2cec3)
