@@ -1,8 +1,10 @@
 ## Welcome to the Keep Node Operation documentation! 
-This Project is to consolidate all info around for new and existing Keep Node owners. 
+This Keep Community Project is to consolidate all info around for new and existing Keep Node owners. 
 It has everything you need to know about deploying and managing Keep Network nodes.
 
-## DeFi
+![Keep Node Operation Documentation](https://user-images.githubusercontent.com/68087535/88677628-e9ec5080-d0c3-11ea-9440-f2164352e54a.png)
+
+## Introduction
 Decentralized Finance (DeFi) is a system of open, permissionless and interwoven financial services and products built and delivered mainly on Etherum. As of today, almost $4Billion is currently deployed across all Defi applications offering loans, stable coins, derivatives, exchanges all through decentralized smart contracts. 
 
 DeFi protocols are modular so they can stack on top of each other to build an increasingly complexer system of interoperating parts. Since DeFi products are code distributed across a decentralized blockchain like Ethereum, they can never be shut down or prohibited to those who want to use them. Thus anyone with an internet connection is able to use lending services, complex financial products, stable stores of value, and investment and trading opportunities on DeFi.
@@ -20,7 +22,7 @@ Signers are randomly chosen of a larger network fo signing nodes and operate in 
 
 ![tBTC bridge](https://user-images.githubusercontent.com/68087535/88100735-57075f80-cb73-11ea-996f-ec2d9590b073.png)
 
-## Introduction to Keep Network
+## Keep Network
 
 tBTC is an application on Keep Network, for which Ben Longstaff gives us an excellent [description](https://medium.com/@ben_longstaff/secure-multi-party-computation-smpc-explained-visually-ecde155fc7c0):
 
