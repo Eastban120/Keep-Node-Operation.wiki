@@ -1,9 +1,37 @@
-You can support the Keep Network and earn Rewards by providing a service.
-There are two main ways of doing this:
-* Participate indirectly by using a "Staking as a Service" Provider like [Bison Trails](https://bisontrails.co/). This approach simplifies your journey and reduces your risk of operation (Slashing, Liquidation)
-* Participate directly by operating one or two of the following node types:
+You can support the Keep Network, participate and earn rewards by operating following node types:
    * Random Beacon Operator to randomly create groups of Signers for New Keeps
    * ECDSA Operator to sign Keeps and support the BTC -> tBTC Supply Peg
+
+Right now Keep Network and tBTC system is running on Robsten Testnet.
+There are some very good guides to help you in the process of deploying both.
+
+In general, the installation always includes the same steps:
+- Create an Infura account and project (avoids having to run your own Geth client, which is pretty big).
+- Create an Ethereum wallet with a keystore which you then import to Metamask.
+- Authorize the Keep contracts on the appropriate Keep dashboard (testnet now, mainnet later), get some testnet KEEP and ETH, and delegate ETH using the dashboard.
+- Get a Virtual Private Server (Amazon, Google Cloud, Vultr, Digital Ocean, Linode, and many others) running Ubuntu, install Docker.
+- deploy Keep nodes.
+
+The guides have some differences relating to where to install, which steps are thorougly explained and if there is more or less automation in the deployment involved. It's up to your choice and if you have difficulties you can always head to the Keep discord channel, where you can find most guide authors and further help.
+
+## Absolute Beginner Guides
+
+- Nick Grego's [Step-by-step guide for installing both ECDSA & Beacon Keep Network nodes on VPS with 100$ voucher](https://medium.com/@nickgrego/step-by-step-guide-for-installing-both-ecdsa-beacon-nodes-on-vps-with-100-voucher-db930ab2a667)
+> This is step by step tutorial for newcomers to launch their first nodes in Keep Network with completely free VPS server and with minimal use of command line. To avoid any sort of errors, we would use the most user-friendly instruments to successfully complete this task fast and without any kind of mistakes.
+It has screenshots for every step involved and even the log examples where you can assure everything is running just fine.
+
+- Alex Novy's [Run Random Beacon in KEEP Network Testnet](https://medium.com/@novysf/run-a-keep-network-testnet-node-37096946af35)
+For this guide you should have already hired an VPS.
+
+## Script based Guides
+
+- finally-get-it's Scripts for [Random Beacon](https://github.com/finally-get-it/keep-rb-repo) and [Edcsa Node](https://github.com/finally-get-it/keep-ecdsa-repo)
+This guide asumes you already have your VPS running Linux, and Infura, wallet and authorization steps fulfilled.
+
+
+ 
+
+
 
 This guide provides information to the Node Operators
 
