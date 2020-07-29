@@ -38,7 +38,7 @@ Overview of the Keep Network
 
 ## Community Documentation
 - [Keep Network Wiki](https://keep-wiki.com/index.php?title=Main_Page), lot of useful links and information.
-- **Buzz Lightyear's** [Minting tBTC on Testnet](https://peakd.com/teammalaysia/@buzz.lightyear/earn-usd100-for-minting-tbtc-using-testnet-bitcoins-step-by-step-guide)
+- **Buzz Lightyear's** [Minting tBTC on Testnet](https://peakd.com/teammalaysia/@buzz.lightyear/earn-usd100-for-minting-tbtc-using-testnet-bitcoins-step-by-step-guide), great intro and plenty screenshots and troubleshooting.
 
 
 ## Third Party Reviews of Keep Neetwork
