@@ -4,7 +4,7 @@ Once the nodes are set up and running you have to monitor while in operation and
 
 This section covers the following topics related to the Nodes Maintenance
 - [Best Practices](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Node#best-practices)
-- [Node Health Verfication](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Node#node-health-verfication)
+- [Node Health Verification](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Node#node-health-verification)
 - [Undercollateralization and Liquidation](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Node#undercollateralization-and-liquidation)
 - [Nodes Updating](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Node#ecdsa-node-updates)
 - [Troubleshooting](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Node#troubleshooting)
@@ -28,7 +28,7 @@ Although this increases the cost of operation, if there are issues with operatio
 ![image](https://user-images.githubusercontent.com/68167410/88492899-be5a5080-cf73-11ea-972d-715dca658e0c.png)
 
 
-## Node Health Verfication
+## Node Health Verification
 
 ### ECDSA Node Maintenance
 
@@ -83,3 +83,30 @@ In this case you have to do the following:
 
 
 ## Misc Logs & Alerts
+
+[KEEP BOT](https://discord.com/channels/590951101600235531/709789601459339326/735597811613302855) by StateLayer 
+
+List of bot commands 
+Keep Network Bot (StateLayer)
+!keep all : Show all network stats
+!keep price: $KEEP price
+!keep volume: KEEP 24h volume 
+!keep stakers : number of stakers on the network 
+!keep holders: Amount of holders of KEEP 
+!keep staked: Amount of KEEP staked in the random beacon contract 
+!keep stakedropreserve: Amount of KEEP in the stakedrop reserve 
+!keep liquidityreserve: Amount of KEEP in the liquidity reserve 
+!keep beacontransactions: Total number of random beacon transactions
+!keep exchanges : show keep balances in exchanges
+!keep wen ICO? : (Hint, never)
+
+Node Watcher (StateLayer)
+ (possible to DM bot!)
+!watcher summary youraddress : various stats about your signing group
+!watcher ethbonded youraddress : Get the balance of ethbonded by your group
+!watcher collateralratio youraddress : collateral ratio of your group
+!watcher help : display available commands
+At "youraddress", put the ethereum adress of your signing group.
+
+tBTC Stats (pantsme)
+Available commands: !supply, !txs, !holders, !tdt, !volume, !help
