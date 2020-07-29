@@ -1,5 +1,5 @@
 ## Further Keep Network Documentation
-[Keep Collateralization and Liquidation](https://bisontrails.co/keep-active-participation/)
+- **Bisontrail's** [Keep Collateralization and Liquidation](https://bisontrails.co/keep-active-participation/), 
 Understand how collateralization and liquidation work, and what to do if a deposit you are securing becomes undercollateralized.
 
 [Bridging Bitcoin and Ethereum - Announcing tBTC, the first DApp built on the Keep Network](https://blog.keep.network/bridging-bitcoin-and-ethereum-b2f9923630a7) by Matt Luongo, Project Lead
