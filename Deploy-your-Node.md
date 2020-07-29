@@ -35,7 +35,7 @@ In his excellent guides, Chris relies on deploying a local Ethereum Client, so h
 
 - **Afmsavage's** [Keep Ecdsa Node](https://gist.github.com/afmsavage/8fc19937a6b263f05c3e215d8860629c).
 
-Afmsavage, aka Pantsme, developed this guide as a walkthrough to create Keep-ECDSA node for either mainnet or testnet, very handy to spot main differences between both deployments. It asumes that you already have your prep work done, meaning VPS running Linux, and Infura, wallet and authorization steps fulfilled.
+Afmsavage, aka Pantsme, developed this guide as a walkthrough to create Keep-ECDSA node for either mainnet or testnet, very handy to spot main differences between both deployments. It asumes that you already have your prep work done, meaning VPS running Linux, Infura, Wallet and Grant/Authorization steps fulfilled.
 
 - []()
 
@@ -48,7 +48,7 @@ Afmsavage, aka Pantsme, developed this guide as a walkthrough to create Keep-ECD
 
 - **finally-get-it's** Scripts for [Random Beacon](https://github.com/finally-get-it/keep-rb-repo) and [Edcsa Node](https://github.com/finally-get-it/keep-ecdsa-repo).
 
-This guide asumes you already have your VPS running Linux, and Infura, wallet and authorization steps fulfilled.
+This guide asumes you already have your VPS running Linux, Infura, Wallet and Grant/Authorization steps fulfilled.
 
 - [**With Scripts**] (https://medium.com/@cryptoenthu1/keep-network-ecdsa-node-setup-5164b7c2cec3)
 
@@ -56,5 +56,5 @@ This guide asumes you already have your VPS running Linux, and Infura, wallet an
 
 - [**Ajcrowe's** Keep Network Nodes in Kubernetes](https://github.com/ajcrowe/keep-helm-chart).
 
-As ajc says on Discord :
+As Ajc says on Discord :
 > For anyone who is looking to deploy their nodes into Kubernetes, I've developed some Helm charts to make this easier to do.
