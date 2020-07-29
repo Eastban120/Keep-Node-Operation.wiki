@@ -1,4 +1,4 @@
-## Other Keep Network Documentation
+## Further Keep Network Documentation
 [Keep Collateralization and Liquidation](https://bisontrails.co/keep-active-participation/)
 Understand how collateralization and liquidation work, and what to do if a deposit you are securing becomes undercollateralized.
 
@@ -36,9 +36,8 @@ Overview of the Keep Network
 
 
 
-**Guides for Setting up Monitoring of Random Beacon Node**
-* [Keep Random Beacon | Node Monitoring | Part 1](https://medium.com/@hr12rtk/keep-random-beacon-node-monitoring-grafana-prometheus-and-loki-4a4b669b31ea) by MutedTommy
-* [Keep Random Beacon | Node Monitoring | Part 2](https://medium.com/@hr12rtk/keep-random-beacon-node-monitoring-part-2-5cd037464a6e) by MutedTommy
+## Community Documentation
+
 
 
 ## Third Party Reviews of Keep Neetwork
