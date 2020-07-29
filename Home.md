@@ -3,6 +3,8 @@ This Keep Community Project is to consolidate all info around for new and existi
 It has everything you need to know about deploying and managing Keep Network nodes.
 Everybody is welcome to review, enhance and add curated data to this repository !
 
+<img width="319" alt="Beacon" src="https://user-images.githubusercontent.com/68087535/88677628-e9ec5080-d0c3-11ea-9440-f2164352e54a.png">
+
 ![Keep Node Operation Documentation](https://user-images.githubusercontent.com/68087535/88677628-e9ec5080-d0c3-11ea-9440-f2164352e54a.png)
 
 ## Introduction
