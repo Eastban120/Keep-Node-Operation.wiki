@@ -67,7 +67,7 @@ It asumes that you already have your prep work done, meaning VPS running Linux, 
 
 This guide asumes you already have your VPS running Linux, Infura, Wallet and Grant/Authorization steps fulfilled.
 
-- [**With Scripts**] (https://medium.com/@cryptoenthu1/keep-network-ecdsa-node-setup-5164b7c2cec3)
+- **Crypto Enthu's** [KEEP NETWORK — ECDSA NODE SETUP] (https://medium.com/@cryptoenthu1/keep-network-ecdsa-node-setup-5164b7c2cec3) and his [Repo](https://github.com/cryptoenthu1/keep-ecdsa-repo)
 
 ## Kubernetes Install
 
