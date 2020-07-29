@@ -76,7 +76,7 @@ In this case you have to do the following:
 
 ![image](https://user-images.githubusercontent.com/68167410/88488480-0026cf00-cf53-11ea-9ef6-cf65551f5cb1.png)
 
-- You can also use **Papyasha's** [Update Nodes](https://gist.github.com/papyasha/7d97cb53aa1153cc65b0535c2b9f23e3) guide to troubleshoot updates.
+As an alternative of editing, this guide from **Papyasha** [Update Nodes](https://gist.github.com/papyasha/7d97cb53aa1153cc65b0535c2b9f23e3) shows a clean way of updating the Config files by removing and redeploying them. It also includes the link to the original deployment of the nodes with all the necessary details.
 
 ## Troubleshooting
 
