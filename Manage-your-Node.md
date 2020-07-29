@@ -20,7 +20,7 @@ Create one INFURA Project for each Node, so as to see distinct activity per proj
 This is a quick and easy way to check that the Nodes are active, but should not be the main way of checking.
 
 <p align="center">
-  <img width="700" src="https://user-images.githubusercontent.com/68167410/88484551-07d77b00-cf35-11ea-974e-5dddd0162bab.png">
+  <img width="800" src="https://user-images.githubusercontent.com/68167410/88484551-07d77b00-cf35-11ea-974e-5dddd0162bab.png">
 </p>
 
 ### Use diferent Virtual Private Server (VPS) per Node
@@ -28,7 +28,7 @@ This is a quick and easy way to check that the Nodes are active, but should not 
 Although this increases the cost of operation, if there are issues with operations or upgrades, you can distribute the risk better.
 
 <p align="center">
-  <img width="700" src="https://user-images.githubusercontent.com/68167410/88492899-be5a5080-cf73-11ea-972d-715dca658e0c.png">
+  <img width="800" src="https://user-images.githubusercontent.com/68167410/88492899-be5a5080-cf73-11ea-972d-715dca658e0c.png">
 </p>
 
 ## Node Health Verification
@@ -40,7 +40,7 @@ The main verification you have to do is that the ECDSA node is connected to Peer
 Type: `sudo docker logs ecdsa --since 5m | grep "connected"`
 
 <p align="center">
-  <img width="700" src="https://user-images.githubusercontent.com/68167410/88097681-2668fb00-cb5e-11ea-94d4-c080e20d5a15.png">
+  <img width="800" src="https://user-images.githubusercontent.com/68167410/88097681-2668fb00-cb5e-11ea-94d4-c080e20d5a15.png">
 </p>
 
 You can also check for Keep Creation, i.e. is your Node participating in the Signing of new Keeps.
@@ -48,7 +48,7 @@ You can also check for Keep Creation, i.e. is your Node participating in the Sig
 Type: `sudo docker logs ecdsa 2>&1 | grep "new keep"`
 
 <p align="center">
-  <img width="700" src="https://user-images.githubusercontent.com/68167410/88484709-30ac4000-cf36-11ea-8baf-3a54b48523b2.png">
+  <img width="800" src="https://user-images.githubusercontent.com/68167410/88484709-30ac4000-cf36-11ea-8baf-3a54b48523b2.png">
 </p>
 
 General Log Checking, searching for "connected" peers
@@ -56,7 +56,7 @@ General Log Checking, searching for "connected" peers
 Type: `sudo docker logs ecdsa --since 5m | grep "connected"`
 
 <p align="center">
-  <img width="700" src="https://user-images.githubusercontent.com/68167410/88487822-226a1e00-cf4e-11ea-8351-60cf0a68d968.png">
+  <img width="800" src="https://user-images.githubusercontent.com/68167410/88487822-226a1e00-cf4e-11ea-8351-60cf0a68d968.png">
 </p>
 
 
@@ -84,7 +84,9 @@ In this case you have to do the following:
 * Update the Contracts and Lists of Peers as indicated by the Keep Team
   - For example,this update to contracts and List of Peers was made in June 2020 (in green)
 
-![image](https://user-images.githubusercontent.com/68167410/88488480-0026cf00-cf53-11ea-9ef6-cf65551f5cb1.png)
+<p align="center">
+  <img width="800" src="https://user-images.githubusercontent.com/68167410/88488480-0026cf00-cf53-11ea-9ef6-cf65551f5cb1.png">
+</p>
 
 As an alternative of editing, this guide from **Papyasha** [Update Nodes](https://gist.github.com/papyasha/7d97cb53aa1153cc65b0535c2b9f23e3) shows a clean way of updating the Config files by removing and redeploying them. It also includes the link to the original deployment of the nodes with all the necessary details.
 
