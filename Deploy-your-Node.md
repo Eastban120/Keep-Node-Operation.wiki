@@ -62,3 +62,7 @@ As Ajc says on Discord :
 ## Video Walkthrough
 
 -**Bakarapara's** [Video walkthrough of Alex Novy's Guide](https://youtu.be/7zgXxqnYF_0). No sound, all images. Easy to follow.
+
+## Keep Nodes on local Windows Machine
+
+- [Running an ECDSA Keep locally hosted, testnet node on Windows for noobs](https://docs.google.com/document/d/1hsI8AtUiGAfcHxik-3akSRjysC0Zw0CVmHxmbNtZyHI/edit#). It might have some data (contracts and peers) outdated. But usefull if you want to do some tests on a local pc.
