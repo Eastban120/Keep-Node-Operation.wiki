@@ -17,8 +17,8 @@ In general, the installation always includes the same steps:
 The guides have some differences relating to where to install, which steps are thorougly explained and if there is more or less automation in the deployment involved. It's up to your choice and if you have difficulties you can always head to the Keep discord channel, where you can find most guide authors and further help.
 
 ## Official Keep Network's System Considerations for Random Beacon Node
-You can find the official Run a Random Beacon guide from Keep Network [here](https://docs.keep.network/run-random-beacon.html).
-It's really technical thorough explanation of the node setup. But it is not meant for newbies. However there are some System Considerations, which are important to keep in mind :
+You can find the official **Run Random Beacon** documentation from Keep Network [here](https://docs.keep.network/run-random-beacon.html).
+It's really technical thorough explanation of the node setup, but it's not meant for newbies. However there are some System Considerations, which are important to keep in mind :
 > The Keep Network expects certain capabilites for each node running on the network. To help attain these capabilities consider the following criteria:
 
 > - It is paramount that Keep nodes remain available to the Keep Network. We strongly encourage a stable and redundant internet connection.
