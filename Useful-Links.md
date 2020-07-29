@@ -32,7 +32,7 @@ Overview of the Keep Network
 
 * Articles from the Development Team related to the Keep Network, tBTC System, KEEP Token, etc.
 
-
+- Random Beacon Technical Deepdive : (https://docs.keep.network/random-beacon/)
 
 
 
