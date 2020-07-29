@@ -64,6 +64,8 @@ It asumes that you already have your prep work done, meaning VPS running Linux, 
 ## Script based Guides
 Scripts help automating step by step process to setup ECDSA Node in Server. However you should already have your prep work done.
 
+- **Jeremyid's** [Easy Keep Nodes](https://github.com/jeremyid/easy-keep-nodes). Experience#2376 did really easy scripts for both node setups.
+
 - **Crypto Enthu's** [Keep Network — ECDSA Node Setup Guide](https://medium.com/@cryptoenthu1/keep-network-ecdsa-node-setup-5164b7c2cec3) and his [Repo](https://github.com/cryptoenthu1/keep-ecdsa-repo) by Naga#0916.
 
 - **Finally-get-it's** Scripts for [Random Beacon](https://github.com/finally-get-it/keep-rb-repo) and [Edcsa Node](https://github.com/finally-get-it/keep-ecdsa-repo) by Ingag#8096. These guides/repos are based on Crypto Enthu's one, allowing project name and port changes.
