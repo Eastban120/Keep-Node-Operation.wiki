@@ -178,3 +178,123 @@ Allow by specific port, IP address and protocol
 sudo ufw allow from <target> to <destination> port <port number> proto <protocol name>
 example: allow IP address 192.168.0.4 access to port 22 using TCP
 1. sudo ufw allow from 192.168.0.4 to any port 22 proto tcp
+
+
+
+
+What is the Docker client/CLI?
+https://www.youtube.com/watch?v=YFl2mCHdv24   gran video de 12 min explicando docker
+Otras guias de Jake (php, html, javascript, docker compose https://www.youtube.com/playlist?list=PLlj9BrHKq9WKaz8UV3BjEqicn-C3qHxy4)
+
+
+Docker 2 hrs course https://www.youtube.com/watch?v=fqMOX6JJhGo
+AWS Cloude Course 4hrs https://www.youtube.com/watch?v=3hLmDS179YE
+FreeCode Camp popular courses https://www.youtube.com/channel/UC8butISFwT-Wl7EV0hUK0BQ
+
+
+
+
+https://docs.docker.com/engine/reference/commandline/cli/
+
+https://www.crybit.com/docker-tips-and-tricks/
+
+
+docker
+docker is the command line tool to manage Docker containers. When we run docker command for some operation, this command communicate with docker daemon and pass the information, then, docker daemon manages it.
+For example, when you use commands such as docker build, the client sends these commands to dockerd (Docker daemon), which carries them out. The docker command uses the Docker API.
+The Docker client can communicate with more than one daemon.
+￼￼
+Docker images and it’s layers
+Layers? Yeah, Docker image is built up from a series of layers. A set of Read Only layers. These layers are defined in Docker file. Each line in the Dockerfile (instructions) represents as a layer.
+Each layer except the last top layer is Read Only. The last layer (container layer) is Read Write.
+
+￼
+
+Docker command to list all images on your machine?
+
+docker images
+￼
+
+How to list Docker containers?
+To list running containers you can use “docker ps” command and “-a” option along with “docker ps” will list running and Exited containers.
+
+sudo docker ps
+￼
+
+How to start / stop / restart Docker containers?
+You can use “start“, “stop” and “restart” options along with “docker” command. See the examples pasted below:
+
+runlal@linux:~/myDockerLab/test1$ docker stop My_Apache
+
+arunlal@linux:~/myDockerLab/test1$ docker ps 
+CONTAINER ID        IMAGE               COMMAND                  CREATED             STATUS              PORTS                  NAMES
+0627fe4281b7        7003e959ed73        "apache2ctl -D FOR..."   40 seconds ago      Up 39 seconds       0.0.0.0:1884->80/tcp   My_Apache_two
+
+arunlal@linux:~/myDockerLab/test1$ docker start My_Apache
+
+arunlal@linux:~/myDockerLab/test1$ docker ps 
+CONTAINER ID        IMAGE               COMMAND                  CREATED             STATUS              PORTS                  NAMES
+0627fe4281b7        7003e959ed73        "apache2ctl -D FOR..."   48 seconds ago      Up 46 seconds       0.0.0.0:1884->80/tcp   My_Apache_two
+9ea28cba85bb        7003e959ed73        "apache2ctl -D FOR..."   51 seconds ago      Up 1 second         0.0.0.0:1883->80/tcp   My_Apache
+
+arunlal@linux:~/myDockerLab/test1$ docker restart My_Apache
+
+arunlal@linux:~/myDockerLab/test1$ docker ps 
+CONTAINER ID        IMAGE               COMMAND                  CREATED              STATUS              PORTS                  NAMES
+0627fe4281b7        7003e959ed73        "apache2ctl -D FOR..."   About a minute ago   Up About a minute   0.0.0.0:1884->80/tcp   My_Apache_two
+
+arunlal@linux:~/myDockerLab/test1$ docker start My_Apache
+
+
+How to remove a Docker container?
+
+We can use the command “docker rm” to remove a container. The docker rm command, which works only on stopped containers, allows you to specify the name or the ID of one or more containers, so we can delete both with the following:
+
+arunlal@linux:~/myDockerLab/test1$ docker rm 9ea28cba85bb My_Apache_two
+9ea28cba85bb
+My_Apache_two
+
+Now check the result of “docker ps“
+arunlal@linux:~/myDockerLab/test1$ docker ps -a
+CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS               NAMES
+Nothing there… That’s the basic operations of docker containers.
+
+
+
+
+How to remove a Docker image?
+This can be done by using the switch “rmi” in docker cli command. You can use image name or image id in this command to remove an image. Another Docker tips and tricks.
+docker rmi image-name/image-id
+
+How to remove a multiple Docker images in a single command?
+The same command, by adding all images name/id.
+docker rmi image1 image2 image3 .. imagen 
+
+How to run a Docker container from an image?
+Yup, after creating an image we need to start/run the environment or container using that image. The command is “docker run.”
+docker run -it --name container-name -d -p 1883:80 docker-image
+-t              : Allocate a pseudo-tty
+-i              : Keep STDIN open even if not attached
+-d              : To start a container in detached mode, you use -d=true or just -d option.
+-p              : Publish a container᾿s port or a range of ports to the host, format: ip:hostPort:containerPort
+The above is a basic command to start a Docker container using a Docker image.
+Replace container-name with your container name and docker-image with your Docker image.
+
+
+How to enter into a running Docker container?
+The command is “docker exec” See the syntax and example pasted below:
+docker exec -it container-name bash
+docker exec -it My_Apache_Test /bin/bash
+
+Command to exit from a Docker container without interrupting the container?
+Press the following keys..
+Ctrl+p+q
+You can use “Ctrl+d” command to exit from a container. But some time it may cause some issues, so using “Ctrl p q” is a good trick.
+Make sure that the container status using “docker ps” command.
+
+Find all information about a Docker image or container using docker inspect.
+It’s simple to fetch or print all the information about a Docker image from the command line. Consider the scenario, you wanna find out the the running command or exposed port or environments or mounted volume or any, any information of a Docker image, you can simply find out using the docker inspect command.
+Syntax
+docker inspect <image name>
+
+
