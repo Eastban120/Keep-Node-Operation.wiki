@@ -3,12 +3,12 @@
 Once the nodes are set up and running you have to monitor while in operation and upgrade them whenever new contracts or new versions of the clients are deployed by the Keep Team.
 
 This section covers the following topics related to the Nodes Maintenance
-- Best Practices
-- Node Health Verfication
-- Undercollateralization and Liquidation
-- Updating
-- Troubleshooting
-- Misc Logs & Alerts
+- [Best Practices](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Node/_edit#best-practices)
+- [Node Health Verfication](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Node/_edit#node-health-verfication)
+- [Undercollateralization and Liquidation](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Node/_edit#undercollateralization-and-liquidation)
+- [Nodes Updating](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Node/_edit#ecdsa-node-updates)
+- [Troubleshooting](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Node/_edit#troubleshooting)
+- [Misc Logs & Alerts](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Node/_edit#misc-logs--alerts)
 
 
 ## Best Practices
@@ -50,19 +50,6 @@ Type: `sudo docker logs ecdsa --since 5m | grep "connected"`
 
 
 
-### ECDSA Node Updates
-
-From time to time, the Contracts in Ethereum that are used for the Keeps Management may be updated.
-In this case you have to do the following:
-* Stop the Node --> `sudo docker stop ecdsa`
-* Edit the configuration file that lists the contracts "config.toml" --> `nano $HOME/keep-ecdsa/config/config.toml`
-* Update the Contracts and Lists of Peers as indicated by the Keep Team
-  - For example,this update to contracts and List of Peers was made in June 2020 (in green)
-
-![image](https://user-images.githubusercontent.com/68167410/88488480-0026cf00-cf53-11ea-9ef6-cf65551f5cb1.png)
-
-
-
 ## Undercollateralization and Liquidation
 
 There is a serious risk that due to relative price fluctuations of the ETH / BTC pair, your collateral (actually, the collateral of the Keep(s) that you have signed) is not sufficient and you run the risk of Liquidation).
@@ -77,3 +64,22 @@ Currently, the monitoring has to be manual, i.e. verification of ETH/BTC relativ
 This document provides more details with references to the software code involved: [tBTC risk - liquidation and slashing details](https://hackmd.io/OzIeyWcfTVO69zIF67XCkg)
 
 
+
+## ECDSA Node Updates
+
+From time to time, the Contracts in Ethereum that are used for the Keeps Management may be updated.
+In this case you have to do the following:
+* Stop the Node --> `sudo docker stop ecdsa`
+* Edit the configuration file that lists the contracts "config.toml" --> `nano $HOME/keep-ecdsa/config/config.toml`
+* Update the Contracts and Lists of Peers as indicated by the Keep Team
+  - For example,this update to contracts and List of Peers was made in June 2020 (in green)
+
+![image](https://user-images.githubusercontent.com/68167410/88488480-0026cf00-cf53-11ea-9ef6-cf65551f5cb1.png)
+
+
+
+## Troubleshooting
+
+
+
+## Misc Logs & Alerts
