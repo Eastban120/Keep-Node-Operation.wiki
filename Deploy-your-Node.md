@@ -35,6 +35,10 @@ It's really technical thorough explanation of the node setup, but it's not meant
 
 It has screenshots for every step involved and even the log examples where you can assure everything is running just fine.
 
+- **Ben Longstaff's** [A beginners quick start guide to staking on the Keep Network testnet using DigitalOcean](https://medium.com/@ben_longstaff/a-beginners-quick-start-guide-to-staking-on-the-keep-network-testnet-using-digitalocean-5a74ca60adc3)
+
+The other well known Beginner Guide, also with easy to follow screenshots explanations of every step.
+
 ## Other Guides
 
 - **Alex Novy's** [Run Random Beacon in KEEP Network Testnet](https://medium.com/@novysf/run-a-keep-network-testnet-node-37096946af35)
