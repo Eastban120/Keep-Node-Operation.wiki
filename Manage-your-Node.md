@@ -76,7 +76,7 @@ In this case you have to do the following:
 
 ![image](https://user-images.githubusercontent.com/68167410/88488480-0026cf00-cf53-11ea-9ef6-cf65551f5cb1.png)
 
-- You can also use **Papyasha's** [Update Nodes](https://docs.google.com/document/d/1hsI8AtUiGAfcHxik-3akSRjysC0Zw0CVmHxmbNtZyHI/edit#) guide to troubleshoot updates.
+- You can also use **Papyasha's** [Update Nodes](https://gist.github.com/papyasha/7d97cb53aa1153cc65b0535c2b9f23e3) guide to troubleshoot updates.
 
 ## Troubleshooting
 
