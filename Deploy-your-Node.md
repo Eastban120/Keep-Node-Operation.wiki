@@ -1,3 +1,5 @@
+Content
+
 - [Node Installation](https://github.com/Estebank97/Keep-Node-Operation/wiki/Deploy-your-Node#node-installation)
 - [Official Keep Network's System Considerations for Random Beacon Node](https://github.com/Estebank97/Keep-Node-Operation/wiki/Deploy-your-Node#official-keep-networks-system-considerations-for-random-beacon-node)
 - [Absolute Beginner Guides](https://github.com/Estebank97/Keep-Node-Operation/wiki/Deploy-your-Node#absolute-beginner-guides)
@@ -5,6 +7,7 @@
 - [ECDSA Node on Amazon](https://github.com/Estebank97/Keep-Node-Operation/wiki/Deploy-your-Node#ecdsa-node-on-amazon)
 - [Script based Guides](https://github.com/Estebank97/Keep-Node-Operation/wiki/Deploy-your-Node#script-based-guides)
 - [Video Walkthrough](https://github.com/Estebank97/Keep-Node-Operation/wiki/Deploy-your-Node#video-walkthrough)
+- [Keep Nodes on local Windows Machine](https://github.com/Estebank97/Keep-Node-Operation/wiki/Deploy-your-Node#keep-nodes-on-local-windows-machine)
 
 
 
