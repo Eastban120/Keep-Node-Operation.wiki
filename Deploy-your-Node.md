@@ -16,6 +16,18 @@ In general, the installation always includes the same steps:
 
 The guides have some differences relating to where to install, which steps are thorougly explained and if there is more or less automation in the deployment involved. It's up to your choice and if you have difficulties you can always head to the Keep discord channel, where you can find most guide authors and further help.
 
+## Official Keep Network's System Considerations for Random Beacon Node
+You can find the official Run a Random Beacon guide from Keep Network [here](https://docs.keep.network/run-random-beacon.html).
+It's really technical thorough explanation of the node setup. But it is not meant for newbies. However there are some System Considerations, which are important to keep in mind :
+> The Keep Network expects certain capabilites for each node running on the network. To help attain these capabilities consider the following criteria:
+
+> - It is paramount that Keep nodes remain available to the Keep Network. We strongly encourage a stable and redundant internet connection.
+> - A connection to a production grade self-hosted or third party Ethereum node deployment.
+> - Persistent and redundant storage that will survive a VM or container rotation, and disk failure.
+> - Each random beacon client running on the network requires a unique Ethereum operator account.
+> - Each random beacon client running on the network requires a unique IP address or a unique application port running under the same IP.
+
+
 ## Absolute Beginner Guides
 
 - **Nick Grego's** [Step-by-step guide for installing both ECDSA & Beacon Keep Network nodes on VPS with 100$ voucher](https://medium.com/@nickgrego/step-by-step-guide-for-installing-both-ecdsa-beacon-nodes-on-vps-with-100-voucher-db930ab2a667)
