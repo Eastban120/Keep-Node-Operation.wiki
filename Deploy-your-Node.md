@@ -54,11 +54,11 @@ This guide asumes you already have your VPS running Linux, Infura, Wallet and Gr
 
 ## Kubernetes Install
 
-- [**Ajcrowe's** Keep Network Nodes in Kubernetes](https://github.com/ajcrowe/keep-helm-chart).
+- **Ajcrowe's** [Keep Network Nodes in Kubernetes](https://github.com/ajcrowe/keep-helm-chart).
 
 As Ajc says on Discord :
 > For anyone who is looking to deploy their nodes into Kubernetes, I've developed some Helm charts to make this easier to do.
 
 ## Video Walkthrough
 
--[**Bakarapara's** video walkthrough of Alex Novy's Guide](https://youtu.be/7zgXxqnYF_0). No sound, all images. Easy to follow.
+-**Bakarapara's** [Video walkthrough of Alex Novy's Guide](https://youtu.be/7zgXxqnYF_0). No sound, all images. Easy to follow.
