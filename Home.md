@@ -39,7 +39,9 @@ In general it works like this: an Ethereum smart contract asks the Keep Network 
 
 This mechanism is trustless because signers are independent; they’re people and organizations running sMPC cluster nodes. 
 
-![Random Beacon](https://user-images.githubusercontent.com/68087535/88600038-a4883e80-d043-11ea-8328-95d57eacbbe2.png)
+<img width="319" alt="Beacon" src="https://user-images.githubusercontent.com/68167410/88845610-05ca2200-d1aa-11ea-9d8b-400516fed25c.png">
+
+
 
 ### Random Beacon Node
 
