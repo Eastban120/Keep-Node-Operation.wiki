@@ -51,7 +51,7 @@ In his excellent guides, Chris relies on deploying a local Ethereum Client, so h
 
 - **Afmsavage's** [Keep Ecdsa Node](https://gist.github.com/afmsavage/8fc19937a6b263f05c3e215d8860629c).
 
-Afmsavage, aka Pantsme, developed this guide as a walkthrough to create Keep-ECDSA node for either mainnet or testnet, very handy to spot main differences between both deployments. It asumes that you already have your prep work done, meaning VPS running Linux, Infura, Wallet and Grant/Authorization steps fulfilled.
+Afmsavage, aka Pantsme#2124 on Discord, developed this guide as a walkthrough to create Keep-ECDSA node for either mainnet or testnet, very handy to spot main differences between both deployments. It asumes that you already have your prep work done, meaning VPS running Linux, Infura, Wallet and Grant/Authorization steps fulfilled.
 
 - **Papyasha's** [Deploy Edcsa and Random Beacon Nodes](https://gist.github.com/papyasha/49925cf882545dada27b3f3fb7f48304).
 
