@@ -74,6 +74,6 @@ Currently, the monitoring has to be manual, i.e. verification of ETH/BTC relativ
 
 [Latenthero](https://discord.com/channels/590951101600235531/590951101600235533/737707953221664779) created a [Telegram Bot](https://t.me/keep_alert_bot) for alerting when the ETH available for bonding is below a user set threshold. The code for the bot can be seen and eventually repurposed [here](https://github.com/latenthero/keep-alert-bot). It is available for Testnet as of August 2020.
 
-
+This document provides more details with references to the software code involved: [tBTC risk - liquidation and slashing details](https://hackmd.io/OzIeyWcfTVO69zIF67XCkg)
 
 
