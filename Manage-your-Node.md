@@ -23,6 +23,7 @@ This is a quick and easy way to check that the Nodes are active, but should not 
   <img width="800" src="https://user-images.githubusercontent.com/68167410/88484551-07d77b00-cf35-11ea-974e-5dddd0162bab.png">
 </p>
 
+
 ### Use diferent Virtual Private Server (VPS) per Node
 
 Although this increases the cost of operation, if there are issues with operations or upgrades, you can distribute the risk better.
@@ -85,7 +86,7 @@ In this case you have to do the following:
   - For example,this update to contracts and List of Peers was made in June 2020 (in green)
 
 <p align="center">
-  <img width="800" src="https://user-images.githubusercontent.com/68167410/88488480-0026cf00-cf53-11ea-9ef6-cf65551f5cb1.png">
+  <img width="900" src="https://user-images.githubusercontent.com/68167410/88488480-0026cf00-cf53-11ea-9ef6-cf65551f5cb1.png">
 </p>
 
 As an alternative of editing, this guide from **Papyasha** [Update Nodes](https://gist.github.com/papyasha/7d97cb53aa1153cc65b0535c2b9f23e3) shows a clean way of updating the Config files by removing and redeploying them. It also includes the link to the original deployment of the nodes with all the necessary details.
