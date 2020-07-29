@@ -23,6 +23,8 @@ The guides have some differences relating to where to install, which steps are t
 
 It has screenshots for every step involved and even the log examples where you can assure everything is running just fine.
 
+## Other Guides
+
 - **Alex Novy's** [Run Random Beacon in KEEP Network Testnet](https://medium.com/@novysf/run-a-keep-network-testnet-node-37096946af35)
 
 For this guide you should have already hired an VPS.
@@ -33,7 +35,9 @@ In his excellent guides, Chris relies on deploying a local Ethereum Client, so h
 
 - **Afmsavage's** [Keep Ecdsa Node](https://gist.github.com/afmsavage/8fc19937a6b263f05c3e215d8860629c).
 
-Afmsavage, aka Pantsme, developed this guide as a walkthrough to create Keep-ECDSA node for either mainnet or testnet, very handy to spot main differences between both deployments.
+Afmsavage, aka Pantsme, developed this guide as a walkthrough to create Keep-ECDSA node for either mainnet or testnet, very handy to spot main differences between both deployments. It asumes that you already have your prep work done, meaning VPS running Linux, and Infura, wallet and authorization steps fulfilled.
+
+- []()
 
 ## Early Guides
 
@@ -48,5 +52,9 @@ This guide asumes you already have your VPS running Linux, and Infura, wallet an
 
 - [**With Scripts**] (https://medium.com/@cryptoenthu1/keep-network-ecdsa-node-setup-5164b7c2cec3)
 
+## Kubernetes Install
 
- 
+- [**Ajcrowe's** Keep Network Nodes in Kubernetes](https://github.com/ajcrowe/keep-helm-chart).
+
+As ajc says on Discord :
+> For anyone who is looking to deploy their nodes into Kubernetes, I've developed some Helm charts to make this easier to do.
