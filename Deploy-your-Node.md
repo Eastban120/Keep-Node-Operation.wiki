@@ -57,10 +57,9 @@ Afmsavage, aka Pantsme, developed this guide as a walkthrough to create Keep-ECD
 
 It asumes that you already have your prep work done, meaning VPS running Linux, Infura, Wallet and Grant/Authorization steps fulfilled.
 
-## Early Guides
+## ECDSA Node on Amazon
 
-- **Ben Longstaff**
-- **Sloan directly** from Keep's Github
+- **Afmsavage's** [KEEP-ECDSA Node Terraform for AWS](https://github.com/afmsavage/keep-ecdsa-tf/tree/testnet). It goes through an Amazon setup, which comes with native email alerts for your node status.
 
 ## Script based Guides
 
