@@ -70,6 +70,7 @@ Scripts help automating step by step process to setup ECDSA Node in Server. Howe
 
 - **Finally-get-it's** Scripts for [Random Beacon](https://github.com/finally-get-it/keep-rb-repo) and [Edcsa Node](https://github.com/finally-get-it/keep-ecdsa-repo) by Ingag#8096. These guides/repos are based on Crypto Enthu's one, allowing project name and port changes.
 
+- **DaniellMesquita's" [Keep Bot Node Installation Script](https://github.com/DaniellMesquita/keepbot), as he says: Absurdly easy script for setting up your KEEP Network and tBTC nodes.
 
 ## Kubernetes Install
 
