@@ -27,6 +27,9 @@ It has screenshots for every step involved and even the log examples where you c
 
 For this guide you should have already hired an VPS.
 
+- **Chris Projecttent's** [Deploy a Random Beacon Node on the Keep Testnet](https://medium.com/@projecttent/deploy-a-random-beacon-node-on-the-keep-testnet-6c95d742fa5a) and [Deploy a Keep ECDSA Node on the Keep Testnet](https://medium.com/@projecttent/deploy-a-keep-ecdsa-node-on-the-keep-testnet-13f374b0c11a)
+In his excellent guides, Chris relies on deploying a local Ethereum Client, so hardware requirements are a little bit higher than the others, but on the upside you don't need an Infura account. 
+
 ## Early Guides
 
 - **Ben Longstaff**
