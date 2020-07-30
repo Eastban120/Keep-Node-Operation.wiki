@@ -75,7 +75,7 @@ Currently, the monitoring has to be manual, i.e. verification of ETH/BTC relativ
 This document provides more details with references to the software code involved: [tBTC risk - liquidation and slashing details](https://hackmd.io/OzIeyWcfTVO69zIF67XCkg)
 
 <p align="center">
-  <img width="800" src="(https://user-images.githubusercontent.com/68167410/88967178-0975ab80-d273-11ea-9696-15f2ce8995c5.png">
+  <img width="800" src="https://user-images.githubusercontent.com/68167410/88967178-0975ab80-d273-11ea-9696-15f2ce8995c5.png">
 </p>
 
 
