@@ -1,6 +1,11 @@
 Different Approaches for a redundant Node operation
 **--Work in Progress --**
 
+[How to install Kubernetes on a low resources VPS](https://medium.com/@smijar/installing-kubernetes-all-in-one-on-a-low-resource-vps-1c89dd5f0096)
+
+https://hostadvice.com/how-to/how-to-set-up-kubernetes-in-ubuntu/
+https://stackoverflow.com/questions/58912281/install-kubernetes-on-vps-server
+
 [Kubernetes Basics](https://kubernetes.io/)
 
 [Cloud Google Kubernetes](https://cloud.google.com/kubernetes-engine/docs/quickstart)
