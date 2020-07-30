@@ -1,4 +1,5 @@
-Different Approaches for a redundant Node operation --Work in Progress --
+Different Approaches for a redundant Node operation
+**--Work in Progress --**
 
 [Kubernetes Basics](https://kubernetes.io/)
 
