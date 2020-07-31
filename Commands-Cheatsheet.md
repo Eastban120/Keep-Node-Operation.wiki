@@ -1,4 +1,13 @@
-SSH & Docker Commands Cheatsheet   **--Work in progress--**
+SSH & Docker Commands Cheatsheet   
+
+**--Work in progress--**
+
+
+
+
+
+
+
 This section includes several of the Linux commands used for basic deployment and management of Nodes.
 
 
@@ -8,9 +17,13 @@ KEEP: Docker Comandos
 Docker Log Revision commands
 These two commands identify whether new keeps have been created and whether it is connected to peers (looking only 5 minutes back) :
 
-`sudo docker logs ecdsa-node 2>&1 | grep "new keep"` 
-`sudo docker logs ecdsa-node 2>&1 --since 5m | grep "number of connected peers"`
-`sudo docker logs -f --tail 20 ecdsa-node`
+For ECDSA Node:
+
+*List new Keeps created: `sudo docker logs ecdsa-node 2>&1 | grep "new keep"` 
+
+*List Connected Peers: `sudo docker logs ecdsa-node 2>&1 --since 5m | grep "number of connected peers"`
+
+*Bring the Logs:`sudo docker logs -f --tail 20 ecdsa-node`
 
 Errores en el Log ?
 https://docs.google.com/document/u/2/d/e/2PACX-1vRYtVyLSwuNBL9Xk-M1HeHloJ7MIGqwiEzsuXYnKHQqnSz2gfd2Q3czJeOzEferPKIr7GvIznQxsckb/pub
