@@ -7,7 +7,18 @@
 This article summarises the steps used to set up the monitoring on Keep Random Beacon node using Grafana, Prometheus, Prometheus Node Exporter, Google cAdvisor and Loki.
 
 
-- **??** [Setting up Elastic Stack Dashboard](https://www.notion.so/Setting-up-Elastic-Stack-Dashboard-14f9edc94418468bb95af40417a0332a)
+- Guide to  [Setting up an Elastic Stack Dashboard](https://www.notion.so/Setting-up-Elastic-Stack-Dashboard-14f9edc94418468bb95af40417a0332a) using   Elasticsearch, Logstash, and Kibana
+
+The Elastic Stack — formerly known as the ELK Stack — is a collection of open-source software produced by Elastic which allows you to search, analyze, and visualize logs generated from any source in any format, a practice known as centralized logging. Centralized logging can be very useful when attempting to identify problems with your servers or applications, as it allows you to search through all of your logs in a single place. It’s also useful because it allows you to identify issues that span multiple servers by correlating their logs during a specific time frame.
+
+The [Elastic Stack](https://www.digitalocean.com/community/tutorials/how-to-install-elasticsearch-logstash-and-kibana-elastic-stack-on-ubuntu-18-04#step-4-%E2%80%94-installing-and-configuring-filebeat) has four main components:
+
+Elasticsearch: a distributed RESTful search engine which stores all of the collected data.
+Logstash: the data processing component of the Elastic Stack which sends incoming data to Elasticsearch.
+Kibana: a web interface for searching and visualizing logs.
+Beats: lightweight, single-purpose data shippers that can send data from hundreds or thousands of machines to either Logstash or Elasticsearch.
+
+![image](https://user-images.githubusercontent.com/68167410/89001980-816ac280-d2c1-11ea-98f2-94e0481188fc.png)
 
 
 ## Discord and Telegram Bots to get Keep Network Stats
