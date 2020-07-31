@@ -1,6 +1,29 @@
 # Different Approaches for a redundant Node operation
+This section covers the following topics related to maintaining High Availability of a Keep PRoduction System:
 
+- [Guides for Setting up Node Monitoring of Keep Nodes](https://github.com/Estebank97/Keep-Node-Operation/wiki/Remote-Alerting#guides-for-setting-up-node-monitoring-of-keep-nodes)
+
+## General Considerations from the Keep Team
+The Keep Team wrote a detailed document that addresses many aspects of running a [Keep ECDSA Node](https://github.com/keep-network/keep-ecdsa/blob/master/docs/run-keep-ecdsa.adoc#run-ecdsa-keep) with high availability
+
+>The Keep Network expects certain capabilites for each node running on the network. To help attain these capabilities consider the following criteria:`
+>
+>* It is paramount that Keep nodes remain available to the Keep Network. We strongly encourage a stable and redundant internet connection.``
+>
+>* A connection to a production grade self-hosted or third party Ethereum node deployment.``
+>
+>* Persistent and redundant storage that will survive a VM or container rotation, and disk failure.``
+>
+>* Each Keep ECDSA client running on the network requires a unique Ethereum operator account.``
+>
+>* Each Keep `ECDSA client running on the network requires a unique IP address or a unique application port running under the same IP.`
+
+
+
+## Kubernetes Based Deployment
 To ensure High Availability of a Keep Production System by introducing Node Redundancy, a [Kubernetes](https://kubernetes.io/) based deployment is recommended. 
 Refer to the [Kubernetes Deployment Section](https://github.com/Estebank97/Keep-Node-Operation/wiki/Deploy-your-Node#kubernetes-installation-guide-for-ecdsa-nodeode) for installation instructions. 
+
+This detailed document from the Keep Team provides a lot of information about the ECDSA Node  [Run ECDSA Keep](https://github.com/keep-network/keep-ecdsa/blob/master/docs/run-keep-ecdsa.adoc#5-deployment-consideration)
 
 
