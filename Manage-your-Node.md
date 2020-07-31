@@ -99,29 +99,3 @@ As an alternative of editing, this guide from **Papyasha** [Update Nodes](https:
 
 ## Misc Logs & Alerts
 
-[KEEP BOT](https://discord.com/channels/590951101600235531/709789601459339326/735597811613302855) by StateLayer 
-
-List of bot commands 
-Keep Network Bot (StateLayer)
-- !keep all : Show all network stats
-- !keep price: $KEEP price
-- !keep volume: KEEP 24h volume 
-- !keep stakers : number of stakers on the network 
-- !keep holders: Amount of holders of KEEP 
-- !keep staked: Amount of KEEP staked in the random beacon contract 
-- !keep stakedropreserve: Amount of KEEP in the stakedrop reserve 
-- !keep liquidityreserve: Amount of KEEP in the liquidity reserve 
-- !keep beacontransactions: Total number of random beacon transactions
-- !keep exchanges : show keep balances in exchanges
-- !keep wen ICO? : (Hint, never)
-
-Node Watcher (StateLayer)
- (possible to DM bot!)
-- !watcher summary youraddress : various stats about your signing group
-- !watcher ethbonded youraddress : Get the balance of ethbonded by your group
-- !watcher collateralratio youraddress : collateral ratio of your group
-- !watcher help : display available commands
-At "youraddress", put the ethereum adress of your signing group.
-
-tBTC Stats (pantsme)
-Available commands: !supply, !txs, !holders, !tdt, !volume, !help
