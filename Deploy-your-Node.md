@@ -6,7 +6,7 @@ This section summarizes the available guides and approaches that were generated 
 - [Other Guides](https://github.com/Estebank97/Keep-Node-Operation/wiki/Deploy-your-Node#other-guides)
 - [ECDSA Node on Amazon](https://github.com/Estebank97/Keep-Node-Operation/wiki/Deploy-your-Node#ecdsa-node-on-amazon)
 - [Script based Guides](https://github.com/Estebank97/Keep-Node-Operation/wiki/Deploy-your-Node#script-based-guides)
-- [Kubernetes Installation Guide](https://github.com/Estebank97/Keep-Node-Operation/wiki/Deploy-your-Node#kubernetes-installation-guide)
+- [Kubernetes Installation Guide for ECDSA Node](https://github.com/Estebank97/Keep-Node-Operation/wiki/Deploy-your-Node#kubernetes-installation-guide)
 - [Video Walkthrough](https://github.com/Estebank97/Keep-Node-Operation/wiki/Deploy-your-Node#video-walkthrough)
 - [Keep Nodes on local Windows Machine](https://github.com/Estebank97/Keep-Node-Operation/wiki/Deploy-your-Node#keep-nodes-on-local-windows-machine)
 
@@ -86,12 +86,11 @@ Scripts help automating step by step process to setup ECDSA Node in Server. Howe
 
 - **DaniellMesquita's** [Keep Bot Node Installation Script](https://github.com/DaniellMesquita/keepbot), as he says: Absurdly easy script for setting up your KEEP Network and tBTC nodes.
 
-## Kubernetes Installation Guide
+## Kubernetes Installation Guide for ECDSA Node
+Deploying on a Kubernetes cluster allows for redundancy to improve the reliability of a Production System. If a node goes down, a back up will be spun up to take its place.
+Alex Crowe has written this excellent guide to deploy an ECDSA Node to Kubernetes, including the [Helm Charts](https://github.com/ajcrowe/keep-helm-chart) and the Monitoring with Prometheus & Grafana.
+[Deploy a KEEP Node to Kubernetes and Monitor with Prometheus & Grafana](https://medium.com/@alex.j.crowe/deploy-a-keep-node-to-kubernetes-and-monitor-with-prometheus-grafana-4ee5c7d9e9a4)
 
-- **Ajcrowe's** [Keep Network Nodes in Kubernetes](https://github.com/ajcrowe/keep-helm-chart).
-
-As Ajc says on Discord :
-> For anyone who is looking to deploy their nodes into Kubernetes, I've developed some Helm charts to make this easier to do.
 
 ## Video Walkthrough
 
