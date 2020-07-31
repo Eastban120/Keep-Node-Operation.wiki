@@ -1,7 +1,8 @@
 # Different Approaches for a redundant Node operation
 This section covers the following topics related to maintaining High Availability of a Keep PRoduction System:
 
-- [Guides for Setting up Node Monitoring of Keep Nodes](https://github.com/Estebank97/Keep-Node-Operation/wiki/Remote-Alerting#guides-for-setting-up-node-monitoring-of-keep-nodes)
+- [General Considerations from the Keep Team](https://github.com/Estebank97/Keep-Node-Operation/wiki/High-Availabilty#general-considerations-from-the-keep-team)
+- [Kubernetes Based Deployment](https://github.com/Estebank97/Keep-Node-Operation/wiki/High-Availabilty#kubernetes-based-deployment)
 
 ## General Considerations from the Keep Team
 The Keep Team wrote a detailed document that addresses many aspects of running a [Keep ECDSA Node](https://github.com/keep-network/keep-ecdsa/blob/master/docs/run-keep-ecdsa.adoc#run-ecdsa-keep) with high availability
