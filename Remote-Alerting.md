@@ -1,5 +1,3 @@
-# Monitoring, Remote Alerting and Early Warning Methods
-
 This section covers the following topics related to the Nodes Automated Monitoring, Remote Alerting and Early Warning Methods:
 
 - [Guides for Setting up Node Monitoring of Keep Nodes](https://github.com/Estebank97/Keep-Node-Operation/wiki/Remote-Alerting#guides-for-setting-up-node-monitoring-of-keep-nodes)
