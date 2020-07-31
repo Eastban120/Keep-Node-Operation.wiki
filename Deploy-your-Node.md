@@ -6,7 +6,7 @@ This section summarizes the available guides and approaches that were generated 
 - [Other Guides](https://github.com/Estebank97/Keep-Node-Operation/wiki/Deploy-your-Node#other-guides)
 - [ECDSA Node on Amazon](https://github.com/Estebank97/Keep-Node-Operation/wiki/Deploy-your-Node#ecdsa-node-on-amazon)
 - [Script based Guides](https://github.com/Estebank97/Keep-Node-Operation/wiki/Deploy-your-Node#script-based-guides)
-- [Kubernetes Installation Guide for ECDSA Node](https://github.com/Estebank97/Keep-Node-Operation/wiki/Deploy-your-Node#kubernetes-installation-guide)
+- [Kubernetes Installation Guide for ECDSA Node](https://github.com/Estebank97/Keep-Node-Operation/wiki/Deploy-your-Node#kubernetes-installation-guide-for-ecdsa-node)
 - [Video Walkthrough](https://github.com/Estebank97/Keep-Node-Operation/wiki/Deploy-your-Node#video-walkthrough)
 - [Keep Nodes on local Windows Machine](https://github.com/Estebank97/Keep-Node-Operation/wiki/Deploy-your-Node#keep-nodes-on-local-windows-machine)
 
