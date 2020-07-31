@@ -1,6 +1,7 @@
 # Monitoring, Remote Alerting and Early Warning Methods
 
-  **--Work in progress--**
+- [Guides for Setting up Node Monitoring of Keep Nodes](https://github.com/Estebank97/Keep-Node-Operation/wiki/Remote-Alerting#guides-for-setting-up-node-monitoring-of-keep-nodes)
+- [Discord and Telegram Bots](https://github.com/Estebank97/Keep-Node-Operation/wiki/Remote-Alerting#discord-and-telegram-bots-to-get-keep-network-stats)
 
 ## Guides for Setting up Node Monitoring of Keep Nodes
 - **MutedTommy's** [Keep Random Beacon | Node Monitoring | Part 1](https://medium.com/@hr12rtk/keep-random-beacon-node-monitoring-grafana-prometheus-and-loki-4a4b669b31ea) and [Part 2](https://medium.com/@hr12rtk/keep-random-beacon-node-monitoring-part-2-5cd037464a6e).
