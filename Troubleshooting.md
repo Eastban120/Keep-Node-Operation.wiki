@@ -17,12 +17,12 @@ If you have connected peers then your node is up and running.
 On the other side, if you see CRITICAL or some WARNING messages, then maybe your node is not working properly.
 Let’s see some common examples and point in the right direction to solve them :
 
-## Just ignore these WARNINGS:
+## Just ignore these WARNINGS
 
 
 Connection to some specific peer couldn’t be established, shouldn’t be a problem….as you can see you’re connected 71 peers, so it’s ok !
 
-## Config.toml File errors:
+## Config.toml File errors
 
 Check your.toml file on your node’s folder, some sort of grammar error, something misspelled.
 
