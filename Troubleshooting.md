@@ -1,33 +1,28 @@
-Intro
+##Introduction
 First of all: make sure that you are running the latest versions of clients with the latest contracts. Having connected peers + infura queries is the key to success.
 
 You can check the logs for each node with these commands :
-docker logs *node-name*
+`docker logs *node-name*`
 
-You can find your nodes name with the docker ps command (last column -> names)
+You can find your nodes name with the `docker ps` command (last column -> names)
 
 If you see connected peers you should be fine:
+
+graf 1
 
 In this example are [27] connected peers.
 
 If you have connected peers then your node is up and running.
 
-On the other side, if you see CRITICAL or some WARNING messages, then maybe your node is not workeing properly.
-
+On the other side, if you see CRITICAL or some WARNING messages, then maybe your node is not working properly.
 Let’s see some common examples and point in the right direction to solve them :
 
-
-
-
-
-
-
-Just ignore these WARNINGS:
+## Just ignore these WARNINGS:
 
 
 Connection to some specific peer couldn’t be established, shouldn’t be a problem….as you can see you’re connected 71 peers, so it’s ok !
 
-Config.toml File errors:
+## Config.toml File errors:
 
 Check your.toml file on your node’s folder, some sort of grammar error, something misspelled.
 
@@ -45,11 +40,11 @@ From time to time performing some updates on the node is necessary, e.g. when Ke
 In this example the addresses where changed at the wrong spot inside Config.toml.
 
 
-Token Delegation / Contracts authorization
+## Token Delegation / Contracts authorization
 
 Self explanatory, you have to go to the Keep Token app, and check if token delegation or contracts authorization is missing.
 
-Other
+## Other
 
 Some sort of problem with Keep Contracts on-chain, nothing you can do about it.
 
