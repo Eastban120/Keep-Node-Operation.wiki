@@ -47,7 +47,7 @@ It's really technical thorough explanation of the node setup, but it's not meant
 - **Nick Grego's** [Step-by-step guide for installing both ECDSA & Beacon Keep Network nodes on VPS with 100$ voucher](https://medium.com/@nickgrego/step-by-step-guide-for-installing-both-ecdsa-beacon-nodes-on-vps-with-100-voucher-db930ab2a667)
 > This is step by step tutorial for newcomers to launch their first nodes in Keep Network with completely free VPS server and with minimal use of command line. To avoid any sort of errors, we would use the most user-friendly instruments to successfully complete this task fast and without any kind of mistakes.
 
-Gregory#6997's guide has screenshots for every step involved and even the log examples where you can assure everything is running just fine.
+Nick's guide (Gregory#6997 in Discord) has screenshots for every step involved and even the log examples where you can assure everything is running just fine.
 
 - **Ben Longstaff's** [A beginners quick start guide to staking on the Keep Network testnet using DigitalOcean](https://medium.com/@ben_longstaff/a-beginners-quick-start-guide-to-staking-on-the-keep-network-testnet-using-digitalocean-5a74ca60adc3)
 
