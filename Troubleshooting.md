@@ -1,4 +1,4 @@
-##Introduction
+## Introduction
 First of all: make sure that you are running the latest versions of clients with the latest contracts. Having connected peers + infura queries is the key to success.
 
 You can check the logs for each node with these commands :
