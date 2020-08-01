@@ -1,7 +1,7 @@
 This section covers the following topics related to the Nodes Automated Monitoring, Remote Alerting and Early Warning Methods:
 
-- [Guides for Setting up Node Monitoring of Keep Nodes](https://github.com/Estebank97/Keep-Node-Operation/wiki/Remote-Alerting#guides-for-setting-up-node-monitoring-of-keep-nodes)
-- [Discord and Telegram Bots](https://github.com/Estebank97/Keep-Node-Operation/wiki/Remote-Alerting#discord-and-telegram-bots-to-get-keep-network-stats)
+- [Guides for Setting up Node Monitoring of Keep Nodes](https://github.com/Estebank97/Keep-Node-Operation/wiki/Monitoring-and-Remote-Alerting#guides-for-setting-up-node-monitoring-of-keep-nodes)
+- [Discord and Telegram Bots](https://github.com/Estebank97/Keep-Node-Operation/wiki/Monitoring-and-Remote-Alerting#discord-and-telegram-bots-to-get-keep-network-stats)
 
 ## Guides for Setting up Node Monitoring of Keep Nodes
 ### Random Beacon Monitoring using Grafana, Prometheus, Prometheus Node Exporter, Google cAdvisor and Loki
