@@ -23,7 +23,7 @@ There are some very good guides to help you in the process of deploying both Nod
 
 In general, the installation always includes the same steps:
 - Create an [Infura](https://infura.io/) account and project (avoids running your own local Ethereum client, which is pretty big).
-- Create an Ethereum wallet (e.g. [" My Ether Wallet" ](https://www.myetherwallet.com/)) with a keystore which you then import to Metamask.
+- Create an Ethereum wallet, e.g. My Ether Wallet with a keystore which you then import to Metamask.
 - Authorize the Keep contracts on the appropriate Keep dashboard (testnet now, mainnet later), get some testnet KEEP and ETH, and delegate ETH using the dashboard.
 - Get a Virtual Private Server (Amazon, Google Cloud, Azure, Vultr, Digital Ocean, Linode, and many others or even your own self-hosted server) running Ubuntu, install Docker.
 - Deploy Keep nodes.
