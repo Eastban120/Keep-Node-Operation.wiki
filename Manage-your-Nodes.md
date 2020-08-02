@@ -78,7 +78,7 @@ This document from Experience#2376 (in Discord) provides more details with refer
 
 ## ECDSA Node Updates
 
-From time to time, the Contracts in Ethereum that are used for the Keeps Management may be updated.
+From time to time, the Contracts in Ethereum that are used for the Keeps Management may be updated. The key Contracts that might be updated are listed in this document [Run ECDSA Keep](https://github.com/keep-network/keep-ecdsa/blob/master/docs/run-keep-ecdsa.adoc#83-authorizations) document.
 In this case you have to do the following:
 * Stop the Node --> `sudo docker stop ecdsa`
 * Edit the configuration file that lists the contracts "config.toml" --> `nano $HOME/keep-ecdsa/config/config.toml`
