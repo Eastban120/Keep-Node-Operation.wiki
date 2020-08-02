@@ -11,6 +11,14 @@ This section covers the following topics related to understanding and mitigating
 - [Kubernetes Based Deployment](https://github.com/Estebank97/Keep-Node-Operation/wiki/Risk-Mitigation-for-Node-Operators#kubernetes-based-deployment)
 
 ## Main Risks for Operating Keep Nodes
+From the currrent understanding and Operation of the Keep System in Testnet, we can see two main risks for the Operator to lose a portion or all of the funds staked to support the tBTC Bridge:
+* Undercollateralization and Liquidation
+* Node Downtime
+
+The current understanding indicates that the Undercollateralization is a more acute problem than the Node Downtime. Uptime for Nodes in Testnet is high and other than upgrades to the software or issue with the VPS provider, it doesn't seem a high risk to the operation. It can also be mitigated with a redundant node installation managed with Kubernets (see below).
+However, Undercollateralization seems a bigger problem as it is less controllable and there is no automated way to protect this situation yet other than manual intervention.
+
+
 ## Undercollateralization Prevention
 
 
