@@ -22,6 +22,7 @@ However, Undercollateralization seems a bigger problem as it is less controllabl
 ## Undercollateralization Prevention
 We discuss this situation in detail in this same document, in the [Undercollateralization and Liquidation](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Nodes#undercollateralization-and-liquidation) section.
 The main reason for this problem is the Volatility in the ETH/BTC price relationship, bringing relative price of ETH to BTC down. Alerts need to be enabled to monitor this relation to then manually add ETH for collateral.
+
 We expect this to be a significant problem and additional automation available from the Keep Dashboard should be enabled, for example, provide reserve collateral that can be used as needed. No plans for this functionality are available as of August 2020.
 
 
