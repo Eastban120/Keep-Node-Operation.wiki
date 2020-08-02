@@ -10,8 +10,12 @@ This section covers the following topics related to understanding and mitigating
 - [Kubernetes Based Deployment](https://github.com/Estebank97/Keep-Node-Operation/wiki/Risk-Mitigation-for-Node-Operators#kubernetes-based-deployment)
 
 ## Main Risks for Operating Keep Nodes
+### Liquidation based on Collateralization
+### Liquidation based on Slashing
 
-## General Considerations from the Keep Team
+
+## High Availability
+###General Considerations from the Keep Team
 The Keep Team wrote a detailed document that addresses many aspects of running a [Keep ECDSA Node](https://github.com/keep-network/keep-ecdsa/blob/master/docs/run-keep-ecdsa.adoc#run-ecdsa-keep) with high availability
 
 >The Keep Network expects certain capabilites for each node running on the network. To help attain these capabilities consider the following criteria:
