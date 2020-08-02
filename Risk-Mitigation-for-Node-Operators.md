@@ -2,7 +2,7 @@ Operating Keep Nodes imply risks, as there are Collateralization and Availabilit
 This section covers the following topics related to understanding and mitigating the risks of operating a Keep Poduction System:
 
 
-[Overall Risks](https://github.com/Estebank97/Keep-Node-Operation/wiki/Risk-Mitigation-for-Node-Operators/_edit#main-risks-for-operating-keep-nodes)
+[Main Risks for Operating Keep Nodes](https://github.com/Estebank97/Keep-Node-Operation/wiki/Risk-Mitigation-for-Node-Operators#main-risks-for-operating-keep-nodes)
 
 Undercollateralization Prevention 
 
