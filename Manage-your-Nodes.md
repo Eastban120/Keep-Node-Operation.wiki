@@ -5,8 +5,6 @@ This section covers the following topics related to the Nodes Maintenance:
 - [Node Health Verification](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Nodes#node-health-verification)
 - [Undercollateralization and Liquidation](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Nodes#undercollateralization-and-liquidation)
 - [Nodes Updating](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Nodes#ecdsa-node-updates)
-- [Troubleshooting](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Nodes#troubleshooting)
-- [Misc Logs & Alerts](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Nodes#misc-logs--alerts)
 
 
 ## Best Practices
@@ -91,9 +89,4 @@ In this case you have to do the following:
 
 As an alternative of editing, this guide from **Papyasha** [Update Nodes](https://gist.github.com/papyasha/7d97cb53aa1153cc65b0535c2b9f23e3) shows a clean way of updating the Config files by removing and redeploying them. It also includes the link to the original deployment of the nodes with all the necessary details.
 
-## Troubleshooting
-
-
-
-## Misc Logs & Alerts
 
