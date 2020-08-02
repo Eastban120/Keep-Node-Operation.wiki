@@ -3,11 +3,13 @@ This section covers the following topics related to understanding and mitigating
 
 
 [Overall Risks](https://github.com/Estebank97/Keep-Node-Operation/wiki/Risk-Mitigation-for-Node-Operators/_edit#main-risks-for-operating-keep-nodes)
-- Liquidation / Slashing
+
+Undercollateralization Prevention 
 
 [High Availability](https://github.com/Estebank97/Keep-Node-Operation/wiki/Risk-Mitigation-for-Node-Operators/_edit#main-risks-for-operating-keep-nodes)
 - [General Considerations from the Keep Team](https://github.com/Estebank97/Keep-Node-Operation/wiki/Risk-Mitigation-for-Node-Operators#general-considerations-from-the-keep-team)
 - [Kubernetes Based Deployment](https://github.com/Estebank97/Keep-Node-Operation/wiki/Risk-Mitigation-for-Node-Operators#kubernetes-based-deployment)
+
 
 ## Main Risks for Operating Keep Nodes
 ### Liquidation based on Collateralization
