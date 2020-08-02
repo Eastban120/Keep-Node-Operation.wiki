@@ -10,10 +10,8 @@ Undercollateralization Prevention
 - [General Considerations from the Keep Team](https://github.com/Estebank97/Keep-Node-Operation/wiki/Risk-Mitigation-for-Node-Operators#general-considerations-from-the-keep-team)
 - [Kubernetes Based Deployment](https://github.com/Estebank97/Keep-Node-Operation/wiki/Risk-Mitigation-for-Node-Operators#kubernetes-based-deployment)
 
-
 ## Main Risks for Operating Keep Nodes
-### Liquidation based on Collateralization
-### Liquidation based on Slashing
+### Undercollateralization Prevention
 
 
 ## High Availability
