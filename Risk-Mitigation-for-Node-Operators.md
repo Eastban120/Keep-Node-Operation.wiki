@@ -11,7 +11,7 @@ This section covers the following topics related to understanding and mitigating
 - [Kubernetes Based Deployment](https://github.com/Estebank97/Keep-Node-Operation/wiki/Risk-Mitigation-for-Node-Operators#kubernetes-based-deployment)
 
 ## Main Risks for Operating Keep Nodes
-### Undercollateralization Prevention
+## Undercollateralization Prevention
 
 
 ## High Availability
