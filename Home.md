@@ -3,18 +3,6 @@ This Keep Community Project is to consolidate all info around for new and existi
 It has everything you need to know about deploying and managing Keep Network nodes.
 Everybody is welcome to review, enhance and add curated data to this repository!
 
-Overall Table of Content:
-- [Home](https://github.com/Estebank97/Keep-Node-Operation/wiki)
-- [Deploy your Nodes](https://github.com/Estebank97/Keep-Node-Operation/wiki/Deploy-your-Nodes)
-- [Manage your Nodes](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Nodes)
-- [Troubleshooting](https://github.com/Estebank97/Keep-Node-Operation/wiki/Troubleshooting)
-- [Monitoring and Remote Alerting](https://github.com/Estebank97/Keep-Node-Operation/wiki/Monitoring-and-Remote-Alerting)
-- [Risk Mitigation for Node Operators](https://github.com/Estebank97/Keep-Node-Operation/wiki/Risk-Mitigation-for-Node-Operators)
-- [Useful Links](https://github.com/Estebank97/Keep-Node-Operation/wiki/Useful-Links)
-
-
-This section has the following content
-
 - [Introduction](https://github.com/Estebank97/Keep-Node-Operation/wiki#introduction)
 - [Purpose of the tBTC System](https://github.com/Estebank97/Keep-Node-Operation/wiki#purpose-of-the-tbtc-system)
 - [Keep Network](https://github.com/Estebank97/Keep-Node-Operation/wiki#keep-network)
