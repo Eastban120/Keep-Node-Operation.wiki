@@ -1,9 +1,7 @@
 ## Introduction
-First of all: make sure that you are running the latest versions of clients with the latest contracts. Having connected peers + infura queries is the key to success.
+**First of all: make sure that you are running the latest versions of clients with the latest contracts. Having connected peers + infura queries is the key to success.**
 
-You can check the logs for each node with these commands :
-`docker logs *node-name*`
-
+You can check the logs for each node with these commands :`docker logs *node-name*`
 You can find your nodes name with the `docker ps` command (last column -> names)
 
 If you see connected peers you should be fine:
