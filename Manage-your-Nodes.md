@@ -1,6 +1,6 @@
 This Section covers Node Management Considerations: once the nodes are set up and running you have to monitor while in operation and upgrade them whenever new contracts or new versions of the clients are deployed by the Keep Team.
 
-This section covers the following topics related to the Nodes Maintenance:
+**Content of this Section**
 - [Best Practices](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Nodes#best-practices)
 - [Node Health Verification](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Nodes#node-health-verification)
 - [Undercollateralization and Liquidation](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Nodes#undercollateralization-and-liquidation)
