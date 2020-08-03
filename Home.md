@@ -4,7 +4,7 @@ It has everything you need to know about deploying and managing Keep Network nod
 Everybody is welcome to review, enhance and add curated data to this repository!
 
 - [Introduction](https://github.com/Estebank97/Keep-Node-Operation/wiki#introduction)
-- [tBTC](https://github.com/Estebank97/Keep-Node-Operation/wiki#tbtc)
+- [Purpose of the tBTC System](https://github.com/Estebank97/Keep-Node-Operation/wiki#purpose-of-the-tbtc-system)
 - [Keep Network](https://github.com/Estebank97/Keep-Node-Operation/wiki#keep-network)
 - [t-ECDSA Node](https://github.com/Estebank97/Keep-Node-Operation/wiki#t-ecdsa-node)
 - [Random Beacon Node](https://github.com/Estebank97/Keep-Node-Operation/wiki#random-beacon-node)
