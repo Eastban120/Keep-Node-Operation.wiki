@@ -1,11 +1,13 @@
 This section shows how to deal with some common error and warnings and how to troubleshoot them.
 
 **Content of this Section**
-- [Main Risks for Operating Keep Nodes](https://github.com/Estebank97/Keep-Node-Operation/wiki/Risk-Mitigation-for-Node-Operators#main-risks-for-operating-keep-nodes)
-- [Undercollateralization Prevention](https://github.com/Estebank97/Keep-Node-Operation/wiki/Risk-Mitigation-for-Node-Operators#undercollateralization-prevention) 
-- [High Availability](https://github.com/Estebank97/Keep-Node-Operation/wiki/Risk-Mitigation-for-Node-Operators#main-risks-for-operating-keep-nodes)
-    - [General Considerations from the Keep Team](https://github.com/Estebank97/Keep-Node-Operation/wiki/Risk-Mitigation-for-Node-Operators#general-considerations-from-the-keep-team)
-    - [Kubernetes Based Deployment](https://github.com/Estebank97/Keep-Node-Operation/wiki/Risk-Mitigation-for-Node-Operators#kubernetes-based-deployment)
+- [Introduction and Log Access](https://github.com/Estebank97/Keep-Node-Operation/wiki/Troubleshooting#introduction-and-log-access)
+- [Common Errors and Warnings](https://github.com/Estebank97/Keep-Node-Operation/wiki/Troubleshooting#common-errors-and-warnings) 
+    - [Just ignore these WARNINGS](https://github.com/Estebank97/Keep-Node-Operation/wiki/Troubleshooting#just-ignore-these-warnings)
+    - [Config.toml File errors](https://github.com/Estebank97/Keep-Node-Operation/wiki/Troubleshooting#configtoml-file-errors)
+    - [Errors after updating addresses inside Config.toml](https://github.com/Estebank97/Keep-Node-Operation/wiki/Troubleshooting#errors-after-updating-addresses-inside-configtoml)
+    - [Errors from Token Delegation / Contracts authorization](https://github.com/Estebank97/Keep-Node-Operation/wiki/Troubleshooting#errors-from-token-delegation--contracts-authorization)
+- [Other Warnings](https://github.com/Estebank97/Keep-Node-Operation/wiki/Troubleshooting#other-warnings)
 
 ## Introduction and Log Access
 **First of all: make sure that you are running the latest versions of clients with the latest contracts. Having connected peers + infura queries is the key to success.**
