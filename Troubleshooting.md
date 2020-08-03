@@ -14,6 +14,7 @@ This section shows how to deal with some common error and warnings and how to tr
 
 You can check the logs for each node with these commands :`docker logs *node-name*`
 You can find your nodes name with the `docker ps` command (last column -> names)
+You can also see some other common ways of getting specific information from the logs with [here](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Nodes#ecdsa-node-maintenance)
 
 If you see connected peers you should be fine:
 
