@@ -7,7 +7,7 @@ You can find your nodes name with the `docker ps` command (last column -> names)
 If you see connected peers you should be fine:
 
 <p align="center">
-  <img width="619" alt="Intro" src="https://user-images.githubusercontent.com/68087535/89208516-e7419d80-d592-11ea-9822-13be0ae02cb1.png">
+  <img width="719" alt="Intro" src="https://user-images.githubusercontent.com/68087535/89208516-e7419d80-d592-11ea-9822-13be0ae02cb1.png">
 </p>
 
 In this example are [27] connected peers.
@@ -20,20 +20,20 @@ Let’s see some common examples and point in the right direction to solve them 
 ## Just ignore these WARNINGS
 
 <p align="center">
-  <img width="619" alt="Ignore" src="https://user-images.githubusercontent.com/68087535/89208525-ec9ee800-d592-11ea-8836-ac5276be14b9.png">
+  <img width="719" alt="Ignore" src="https://user-images.githubusercontent.com/68087535/89208525-ec9ee800-d592-11ea-8836-ac5276be14b9.png">
 </p>
 Connection to some specific peer couldn’t be established, shouldn’t be a problem….as you can see you’re connected 71 peers, so it’s ok !
 
 ## Config.toml File errors
 
 <p align="center">
-  <img width="619" alt="config" src="https://user-images.githubusercontent.com/68087535/89208529-ee68ab80-d592-11ea-944e-c6538db35110.png">
+  <img width="719" alt="config" src="https://user-images.githubusercontent.com/68087535/89208529-ee68ab80-d592-11ea-944e-c6538db35110.png">
 </p>
 Check your config.toml file on your node’s folder, some sort of grammar error, something misspelled.
 
 
 <p align="center">
-  <img width="619" alt="pass1" src="https://user-images.githubusercontent.com/68087535/89208536-f1fc3280-d592-11ea-9977-0d9bb22dfc9a.png">
+  <img width="719" alt="pass1" src="https://user-images.githubusercontent.com/68087535/89208536-f1fc3280-d592-11ea-9977-0d9bb22dfc9a.png">
 </p>
 Check that you set the password correctly, as in :
 export KEEP_CLIENT_ETHEREUM_PASSWORD="your_eth_wallet_password"
@@ -41,7 +41,7 @@ export KEEP_CLIENT_ETHEREUM_PASSWORD="your_eth_wallet_password"
 
 
 <p align="center">
-  <img width="619" alt="Intro" src="https://user-images.githubusercontent.com/68087535/89208553-f4f72300-d592-11ea-8784-0e055f75ed6b.png">
+  <img width="719" alt="Intro" src="https://user-images.githubusercontent.com/68087535/89208553-f4f72300-d592-11ea-8784-0e055f75ed6b.png">
 </p>
 This shows contracts which are defined in the Config.toml file. Make sure you’ve got the latest updates. (You can double check on the pinned messages in the discord channel or in Github (https://github.com/keep-network/keep-ecdsa/blob/master/docs/run-keep-ecdsa.adoc)
 
@@ -55,7 +55,7 @@ In this example the addresses where changed at the wrong spot inside Config.toml
 
 ## Token Delegation / Contracts authorization
 <p align="center">
-  <img width="619" alt="Autho" src="https://user-images.githubusercontent.com/68087535/89208564-f7597d00-d592-11ea-8c88-ec94438bb1d5.png">
+  <img width="719" alt="Autho" src="https://user-images.githubusercontent.com/68087535/89208564-f7597d00-d592-11ea-8c88-ec94438bb1d5.png">
 </p>
 Self explanatory, you have to go to the Keep Token app, and check if token delegation or contracts authorization is missing.
 
@@ -63,11 +63,11 @@ Self explanatory, you have to go to the Keep Token app, and check if token deleg
 
 ## Other
 <p align="center">
-  <img width="619" alt="Other 1" src="https://user-images.githubusercontent.com/68087535/89208567-f7f21380-d592-11ea-9c87-71cd7227bf5f.png">
+  <img width="719" alt="Other 1" src="https://user-images.githubusercontent.com/68087535/89208567-f7f21380-d592-11ea-9c87-71cd7227bf5f.png">
 </p>
 Some sort of problem with Keep Contracts on-chain, nothing you can do about it.
 
 <p align="center">
-  <img width="619" alt="Other 2" src="https://user-images.githubusercontent.com/68087535/89208572-f9bbd700-d592-11ea-86ed-409db54acde8.png">
+  <img width="719" alt="Other 2" src="https://user-images.githubusercontent.com/68087535/89208572-f9bbd700-d592-11ea-86ed-409db54acde8.png">
 </p>
 Problem is on-chain, something to do with trying to join the bonded sortition pool.
