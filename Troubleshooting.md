@@ -47,7 +47,7 @@ This shows contracts which are defined in the Config.toml file. Make sure you’
 ## When updating addresses inside Config.toml 
 From time to time performing some updates on the node is necessary, e.g. when Keep Team updates Contract addresses :
 <p align="center">
-  <img width="619" alt="contract2" src="https://user-images.githubusercontent.com/68087535/89208558-f6285000-d592-11ea-942b-a22477b3b5f1.png">
+  <img width="750" alt="contract2" src="https://user-images.githubusercontent.com/68087535/89208558-f6285000-d592-11ea-942b-a22477b3b5f1.png">
 </p>
 In this example the addresses where changed at the wrong spot inside Config.toml.
 
