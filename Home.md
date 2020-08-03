@@ -3,6 +3,8 @@ This Keep Community Project is to consolidate all info around for new and existi
 It has everything you need to know about deploying and managing Keep Network nodes.
 Everybody is welcome to review, enhance and add curated data to this repository!
 
+
+**Content of this Section**
 - [Introduction](https://github.com/Estebank97/Keep-Node-Operation/wiki#introduction)
 - [Purpose of the tBTC System](https://github.com/Estebank97/Keep-Node-Operation/wiki#purpose-of-the-tbtc-system)
 - [Keep Network](https://github.com/Estebank97/Keep-Node-Operation/wiki#keep-network)
