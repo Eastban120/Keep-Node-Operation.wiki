@@ -3,6 +3,11 @@ This Keep Community Project is to consolidate all info around for new and existi
 It has everything you need to know about deploying and managing Keep Network nodes.
 Everybody is welcome to review, enhance and add curated data to this repository!
 
+- [Introduction](https://github.com/Estebank97/Keep-Node-Operation/wiki#introduction)
+- [tBTC](https://github.com/Estebank97/Keep-Node-Operation/wiki#tbtc)
+- [Keep Network](https://github.com/Estebank97/Keep-Node-Operation/wiki#keep-network)
+- [t-ECDSA Node](https://github.com/Estebank97/Keep-Node-Operation/wiki#t-ecdsa-node)
+- [Random Beacon Node](https://github.com/Estebank97/Keep-Node-Operation/wiki#random-beacon-node)
 
 <p align="center">
   <img width="619" alt="Intro" src="https://user-images.githubusercontent.com/68087535/88677628-e9ec5080-d0c3-11ea-9440-f2164352e54a.png">
@@ -13,7 +18,7 @@ Decentralized Finance (DeFi) is a system of open, permissionless and interwoven 
 
 DeFi protocols are modular so they can stack on top of each other to build an increasingly complexer system of interoperating parts. Since DeFi products are code distributed across a decentralized blockchain like Ethereum, they can never be shut down or prohibited to those who want to use them. Thus anyone with an internet connection is able to use lending services, complex financial products, stable stores of value, and investment and trading opportunities on DeFi.
 
-## tBTC
+## Purpose of the tBTC System
 Despite the exponential growth of the projects in Defi and Ethereum, Bitcoin still accounts for two thirds of the world’s total value in cryptocurrencies.
 
 As Ilias Hatzis introduces tBTC in his [story](https://medium.com/@iliashatzis/could-bitcoin-on-defi-displace-banks-yes-4c0ad99f0da4) :
