@@ -27,15 +27,19 @@ Connection to some specific peer couldn’t be established, shouldn’t be a pro
 ![config 1](https://user-images.githubusercontent.com/68087535/89208529-ee68ab80-d592-11ea-944e-c6538db35110.png)
 Check your config.toml file on your node’s folder, some sort of grammar error, something misspelled.
 
+
+
 ![pass1](https://user-images.githubusercontent.com/68087535/89208536-f1fc3280-d592-11ea-9977-0d9bb22dfc9a.png)
 Check that you set the password correctly, as in :
 export KEEP_CLIENT_ETHEREUM_PASSWORD="your_eth_wallet_password"
 
 
+
+
 ![](https://user-images.githubusercontent.com/68087535/89208553-f4f72300-d592-11ea-8784-0e055f75ed6b.png)
 This shows contracts which are defined in the Config.toml file. Make sure you’ve got the latest updates. (You can double check on the pinned messages in the discord channel or in Github (https://github.com/keep-network/keep-ecdsa/blob/master/docs/run-keep-ecdsa.adoc)
 
-When updating addresses inside Config.toml 
+## When updating addresses inside Config.toml 
 From time to time performing some updates on the node is necessary, e.g. when Keep Team updates Contract addresses :
 ![](https://user-images.githubusercontent.com/68087535/89208558-f6285000-d592-11ea-942b-a22477b3b5f1.png) 
 In this example the addresses where changed at the wrong spot inside Config.toml.
@@ -44,6 +48,8 @@ In this example the addresses where changed at the wrong spot inside Config.toml
 ## Token Delegation / Contracts authorization
 ![](https://user-images.githubusercontent.com/68087535/89208564-f7597d00-d592-11ea-8c88-ec94438bb1d5.png)
 Self explanatory, you have to go to the Keep Token app, and check if token delegation or contracts authorization is missing.
+
+
 
 ## Other
 ![Other 1](https://user-images.githubusercontent.com/68087535/89208567-f7f21380-d592-11ea-9c87-71cd7227bf5f.png)ome sort of problem with Keep Contracts on-chain, nothing you can do about it.
