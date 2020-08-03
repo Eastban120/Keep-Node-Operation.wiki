@@ -25,30 +25,29 @@ Let’s see some common examples and point in the right direction to solve them 
 Connection to some specific peer couldn’t be established, shouldn’t be a problem….as you can see you’re connected 71 peers, so it’s ok !
 
 ## Config.toml File errors
-
+Check your config.toml file on your node’s folder, some sort of grammar error, something misspelled:
 <p align="center">
   <img width="719" alt="config" src="https://user-images.githubusercontent.com/68087535/89208529-ee68ab80-d592-11ea-944e-c6538db35110.png">
 </p>
-Check your config.toml file on your node’s folder, some sort of grammar error, something misspelled.
 
 
+Check that you set the password correctly, as in `export KEEP_CLIENT_ETHEREUM_PASSWORD="your_eth_wallet_password"` :
 <p align="center">
   <img width="719" alt="pass1" src="https://user-images.githubusercontent.com/68087535/89208536-f1fc3280-d592-11ea-9977-0d9bb22dfc9a.png">
 </p>
-Check that you set the password correctly, as in :
-export KEEP_CLIENT_ETHEREUM_PASSWORD="your_eth_wallet_password"
 
 
+
+This shows contracts which are defined in the Config.toml file. Make sure you’ve got the latest updates. (You can double check on the pinned messages in the discord channel or in Github (https://github.com/keep-network/keep-ecdsa/blob/master/docs/run-keep-ecdsa.adoc) :
 
 <p align="center">
-  <img width="719" alt="Intro" src="https://user-images.githubusercontent.com/68087535/89208553-f4f72300-d592-11ea-8784-0e055f75ed6b.png">
+  <img width="719" alt="contract1" src="https://user-images.githubusercontent.com/68087535/89208553-f4f72300-d592-11ea-8784-0e055f75ed6b.png">
 </p>
-This shows contracts which are defined in the Config.toml file. Make sure you’ve got the latest updates. (You can double check on the pinned messages in the discord channel or in Github (https://github.com/keep-network/keep-ecdsa/blob/master/docs/run-keep-ecdsa.adoc)
 
 ## When updating addresses inside Config.toml 
 From time to time performing some updates on the node is necessary, e.g. when Keep Team updates Contract addresses :
 <p align="center">
-  <img width="619" alt="contract" src="https://user-images.githubusercontent.com/68087535/89208558-f6285000-d592-11ea-942b-a22477b3b5f1.png">
+  <img width="619" alt="contract2" src="https://user-images.githubusercontent.com/68087535/89208558-f6285000-d592-11ea-942b-a22477b3b5f1.png">
 </p>
 In this example the addresses where changed at the wrong spot inside Config.toml.
 
