@@ -1,4 +1,13 @@
-## Introduction
+This section shows how to deal with some common error and warnings and how to troubleshoot them.
+
+**Content of this Section**
+- [Main Risks for Operating Keep Nodes](https://github.com/Estebank97/Keep-Node-Operation/wiki/Risk-Mitigation-for-Node-Operators#main-risks-for-operating-keep-nodes)
+- [Undercollateralization Prevention](https://github.com/Estebank97/Keep-Node-Operation/wiki/Risk-Mitigation-for-Node-Operators#undercollateralization-prevention) 
+- [High Availability](https://github.com/Estebank97/Keep-Node-Operation/wiki/Risk-Mitigation-for-Node-Operators#main-risks-for-operating-keep-nodes)
+    - [General Considerations from the Keep Team](https://github.com/Estebank97/Keep-Node-Operation/wiki/Risk-Mitigation-for-Node-Operators#general-considerations-from-the-keep-team)
+    - [Kubernetes Based Deployment](https://github.com/Estebank97/Keep-Node-Operation/wiki/Risk-Mitigation-for-Node-Operators#kubernetes-based-deployment)
+
+## Introduction and Log Access
 **First of all: make sure that you are running the latest versions of clients with the latest contracts. Having connected peers + infura queries is the key to success.**
 
 You can check the logs for each node with these commands :`docker logs *node-name*`
@@ -12,19 +21,21 @@ If you see connected peers you should be fine:
 
 In this example are [27] connected peers.
 
+
+## Common Errors and Warnings
 If you have connected peers then your node is up and running.
 
 On the other side, if you see CRITICAL or some WARNING messages, then maybe your node is not working properly.
 Let’s see some common examples and point in the right direction to solve them :
 
-## Just ignore these WARNINGS
+### Just ignore these WARNINGS
 
 <p align="center">
   <img width="719" alt="Ignore" src="https://user-images.githubusercontent.com/68087535/89208525-ec9ee800-d592-11ea-8836-ac5276be14b9.png">
 </p>
 Connection to some specific peer couldn’t be established, shouldn’t be a problem….as you can see you’re connected 71 peers, so it’s ok !
 
-## Config.toml File errors
+### Config.toml File errors
 Check your config.toml file on your node’s folder, some sort of grammar error, something misspelled:
 <p align="center">
   <img width="719" alt="config" src="https://user-images.githubusercontent.com/68087535/89208529-ee68ab80-d592-11ea-944e-c6538db35110.png">
@@ -44,7 +55,7 @@ This shows contracts which are defined in the Config.toml file. Make sure you’
   <img width="719" alt="contract1" src="https://user-images.githubusercontent.com/68087535/89208553-f4f72300-d592-11ea-8784-0e055f75ed6b.png">
 </p>
 
-## When updating addresses inside Config.toml 
+### Errors after updating addresses inside Config.toml 
 From time to time performing some updates on the node is necessary, e.g. when Keep Team updates Contract addresses :
 <p align="center">
   <img width="750" alt="contract2" src="https://user-images.githubusercontent.com/68087535/89208558-f6285000-d592-11ea-942b-a22477b3b5f1.png">
@@ -52,7 +63,7 @@ From time to time performing some updates on the node is necessary, e.g. when Ke
 In this example the addresses where changed at the wrong spot inside Config.toml.
 
 
-## Token Delegation / Contracts authorization
+### Errors from Token Delegation / Contracts authorization
 <p align="center">
   <img width="719" alt="Autho" src="https://user-images.githubusercontent.com/68087535/89208564-f7597d00-d592-11ea-8c88-ec94438bb1d5.png">
 </p>
@@ -60,7 +71,7 @@ Self explanatory, you have to go to the Keep Token app, and check if token deleg
 
 
 
-## Other
+## Other Warnings
 <p align="center">
   <img width="719" alt="Other 1" src="https://user-images.githubusercontent.com/68087535/89208567-f7f21380-d592-11ea-9c87-71cd7227bf5f.png">
 </p>
