@@ -4,7 +4,10 @@ This Section covers Node Management Considerations: once the nodes are set up an
 - [Best Practices](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Nodes#best-practices)
 - [Node Health Verification](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Nodes#node-health-verification)
 - [Undercollateralization and Liquidation](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Nodes#undercollateralization-and-liquidation)
-- [Nodes Updating](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Nodes#ecdsa-node-updates)
+- [Nodes Updating](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Nodes#node-updates)
+  - [Overall Update Tasks](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Nodes#overall-update-tasks)
+  - [Random Beacon Node](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Nodes#random-beacon-node)
+  - [ECDSA Node](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Nodes#ecdsa-node)
 
 
 ## Best Practices
@@ -75,6 +78,11 @@ This document from Experience#2376 (in Discord) provides more details with refer
 
 
 ## Node Updates
+### Overall Update Tasks
+
+### Random Beacon Node
+
+### ECDSA Node
 
 From time to time, the Contracts in Ethereum that are used for the Keeps Management may be updated. The key Contracts that might be updated are listed in this document [Run ECDSA Keep](https://github.com/keep-network/keep-ecdsa/blob/master/docs/run-keep-ecdsa.adoc#83-authorizations) document.
 In this case you have to do the following:
