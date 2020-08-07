@@ -5,9 +5,8 @@ This Section covers Node Management Considerations: once the nodes are set up an
 - [Node Health Verification](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Nodes#node-health-verification)
 - [Undercollateralization and Liquidation](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Nodes#undercollateralization-and-liquidation)
 - [Nodes Updating](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Nodes#node-updates)
-  - [Overall Update Tasks](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Nodes#overall-update-tasks)
-  - [Random Beacon Node](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Nodes#random-beacon-node)
-  - [ECDSA Node](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Nodes#ecdsa-node)
+  - [August 7 Update](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Nodes#august-7-update)
+  - [General Guidelines for Updates](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Nodes#general-guidelines-for-updates)
 
 
 ## Best Practices
