@@ -101,8 +101,8 @@ The key activities to update both nodes are the following:
   - https://us-central1-keep-test-f3e0.cloudfunctions.net/keep-faucet-ropsten?account= **`"Your Operator Ethereum Address"`**
 * Stake your grant in the [KEEP Dapp](https://dashboard.test.keep.network/tokens/overview) (this address for Testnet)
 * Authorize your Contracts in the KEEP Dapp
-  - For [Random Beacon](https://dashboard.test.keep.network/applications/random-beacon)
-  - For [ECDSA](https://dashboard.test.keep.network/applications/tbtc)
+  - Authorize for [Random Beacon](https://dashboard.test.keep.network/applications/random-beacon)
+  - Authorize for [ECDSA](https://dashboard.test.keep.network/applications/tbtc) and add ETH for Bonding
 * Stop Docker: 
   - For Random Beacon: `sudo docker stop keep-client`
   - For ECDSA: `sudo docker stop ecdsa` 
