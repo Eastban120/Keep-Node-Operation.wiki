@@ -125,4 +125,5 @@ The key activities to update both nodes are the following:
      - Sanctioned Applications = `“0x9F3B3bCED0AFfe862D436CB8FF462a454040Af80”`
 * Start Docker (Make sure that it references the new Docker Image)
 * Check Logs for connection to Peers
-
+  - For Random Beacon: `sudo docker logs keep-client 2>&1 --since 5m | grep "number of connected peers"`
+  - For ECDSA: `sudo docker logs ecdsa 2>&1 --since 5m | grep "number of connected peers"`
