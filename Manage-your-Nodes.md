@@ -124,9 +124,9 @@ The key activities to update both nodes are the following:
      - BondedECDSAKeepFactory = `“0xb37c8696cD023c11357B37b5b12A9884c9C83784”`
      - Sanctioned Applications = `“0x9F3B3bCED0AFfe862D436CB8FF462a454040Af80”`
 * Start Docker (Make sure that it references the new Docker Image)
-  - For Random Beacon: `sudo docker run -dit --restart always --volume $HOME/keep-client:/mnt --env KEEP_ETHEREUM_PASSWORD=$KEEP_CLIENT_ETHEREUM_PASSWORD --env LOG_LEVEL=debug --log-opt max-size=100m --log-opt max-file=3 --name keep-client -p **3919:3919** keepnetwork/keep-client:**v1.3.0-rc** --config  /mnt/config/config.toml start`
-  - For ECDSA: `sudo docker run -d --restart always --entrypoint /usr/local/bin/keep-ecdsa --volume $HOME/keep-ecdsa:/mnt/keep-ecdsa --env KEEP_ETHEREUM_PASSWORD=$KEEP_CLIENT_ETHEREUM_PASSWORD --env LOG_LEVEL=debug --**log-opt max-size=100m** --log-opt max-file=3 --name ecdsa -p **3919:3919** keepnetwork/keep-ecdsa-client:**v1.2.0-rc** --config /mnt/keep-ecdsa/config/config.toml start`
+  - For Random Beacon: `sudo docker run -dit --restart always --volume $HOME/keep-client:/mnt --env KEEP_ETHEREUM_PASSWORD=$KEEP_CLIENT_ETHEREUM_PASSWORD --env LOG_LEVEL=debug --log-opt max-size=100m --log-opt max-file=3 --name keep-client -p 3919:3919 keepnetwork/keep-client:v1.3.0-rc --config  /mnt/config/config.toml start`
+  - For ECDSA: `sudo docker run -d --restart always --entrypoint /usr/local/bin/keep-ecdsa --volume $HOME/keep-ecdsa:/mnt/keep-ecdsa --env KEEP_ETHEREUM_PASSWORD=$KEEP_CLIENT_ETHEREUM_PASSWORD --env LOG_LEVEL=debug --log-opt max-size=100m --log-opt max-file=3 --name ecdsa -p 3919:3919 keepnetwork/keep-ecdsa-client:v1.2.0-rc --config /mnt/keep-ecdsa/config/config.toml start`
 
 * Check Logs for connection to Peers
-  - For Random Beacon: `sudo docker logs **keep-client** 2>&1 --since 5m | grep "number of connected peers"`
-  - For ECDSA: `sudo docker logs **ecdsa **2>&1 --since 5m | grep "number of connected peers"`
+  - For Random Beacon: `sudo docker logs keep-client 2>&1 --since 5m | grep "number of connected peers"`
+  - For ECDSA: `sudo docker logs ecdsa 2>&1 --since 5m | grep "number of connected peers"`
