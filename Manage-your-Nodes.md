@@ -97,7 +97,7 @@ As an alternative of editing, this guide from **Papyasha** [Update Nodes](https:
 
 ### August 7 Update
 The key activities to update both nodes are the following:
-* Get a New Grant for the KEEP Tokens from the Faucet (step valid while in Test Net, for Mainnet real KEEP Tokens are needed):
+* Get a New Grant for the KEEP Tokens from the Testnet Faucet:
   - https://us-central1-keep-test-f3e0.cloudfunctions.net/keep-faucet-ropsten?account= **`"Your Operator Ethereum Address"`**
 * Stake your grant in the [KEEP Dapp](https://dashboard.test.keep.network/tokens/overview) (this address for Testnet)
 * Authorize your Contracts in the KEEP Dapp
