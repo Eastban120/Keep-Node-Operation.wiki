@@ -5,9 +5,8 @@ This Section covers Node Management Considerations: once the nodes are set up an
 - [Node Health Verification](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Nodes#node-health-verification)
 - [Undercollateralization and Liquidation](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Nodes#undercollateralization-and-liquidation)
 - [Nodes Updating](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Nodes#node-updates)
-  - [August 7 Update](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Nodes#august-7-update)
   - [General Guidelines for Updates](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Nodes#general-guidelines-for-updates)
-
+  - [August 7 Update](https://github.com/Estebank97/Keep-Node-Operation/wiki/Manage-your-Nodes#august-7-update)
 
 ## Best Practices
 
@@ -80,6 +79,22 @@ This document from Experience#2376 (in Discord) provides more details with refer
 
 From time to time the Keep Development Team will issue new Docker Images for both Nodes and update the relevant Ethereum Contracts.
 
+### General Guidelines for Updates
+
+From time to time, the Contracts in Ethereum that are used for the Keeps Management may be updated. The key Contracts that might be updated are listed in this document [Run ECDSA Keep](https://github.com/keep-network/keep-ecdsa/blob/master/docs/run-keep-ecdsa.adoc#83-authorizations) document.
+In this case you have to do the following:
+* Stop the Node --> `sudo docker stop ecdsa`
+* Edit the configuration file that lists the contracts "config.toml" --> `nano $HOME/keep-ecdsa/config/config.toml`
+* Update the Contracts and Lists of Peers as indicated by the Keep Team
+  - For example,this update to contracts and List of Peers was made in June 2020 (in green)
+
+<p align="center">
+  <img width="900" src="https://user-images.githubusercontent.com/68167410/88488480-0026cf00-cf53-11ea-9ef6-cf65551f5cb1.png">
+</p>
+
+As an alternative of editing, this guide from **Papyasha** [Update Nodes](https://gist.github.com/papyasha/7d97cb53aa1153cc65b0535c2b9f23e3) shows a clean way of updating the Config files by removing and redeploying them. It also includes the link to the original deployment of the nodes with all the necessary details.
+
+
 ### August 7 Update
 The key activities to update both nodes are the following:
 * Get a New Grant for the KEEP Tokens from the Faucet (step valid while in Test Net, for Mainnet real KEEP Tokens are needed):
@@ -108,20 +123,4 @@ The key activities to update both nodes are the following:
      - Sanctioned Applications = `“0x9F3B3bCED0AFfe862D436CB8FF462a454040Af80”`
 * Start Docker (Make sure that it references the new Docker Image)
 * Check Logs for connection to Peers
-
-### General Guidelines for Updates
-
-From time to time, the Contracts in Ethereum that are used for the Keeps Management may be updated. The key Contracts that might be updated are listed in this document [Run ECDSA Keep](https://github.com/keep-network/keep-ecdsa/blob/master/docs/run-keep-ecdsa.adoc#83-authorizations) document.
-In this case you have to do the following:
-* Stop the Node --> `sudo docker stop ecdsa`
-* Edit the configuration file that lists the contracts "config.toml" --> `nano $HOME/keep-ecdsa/config/config.toml`
-* Update the Contracts and Lists of Peers as indicated by the Keep Team
-  - For example,this update to contracts and List of Peers was made in June 2020 (in green)
-
-<p align="center">
-  <img width="900" src="https://user-images.githubusercontent.com/68167410/88488480-0026cf00-cf53-11ea-9ef6-cf65551f5cb1.png">
-</p>
-
-As an alternative of editing, this guide from **Papyasha** [Update Nodes](https://gist.github.com/papyasha/7d97cb53aa1153cc65b0535c2b9f23e3) shows a clean way of updating the Config files by removing and redeploying them. It also includes the link to the original deployment of the nodes with all the necessary details.
-
 
