@@ -79,36 +79,38 @@ This document from Experience#2376 (in Discord) provides more details with refer
 
 ## Node Updates
 
-### Overall Update Tasks
 From time to time the Keep Development Team will issue new Docker Images for both Nodes and update the relevant Ethereum Contracts.
+
+### August 7 Update
 The key activities to update both nodes are the following:
 * Get a New Grant for the KEEP Tokens from the Faucet (step valid while in Test Net, for Mainnet real KEEP Tokens are needed):
   - https://us-central1-keep-test-f3e0.cloudfunctions.net/keep-faucet-ropsten?account= **`"Your Operator Ethereum Address"`**
-* Stake your grant in the KEEP Dapp: (https://dashboard.test.keep.network/tokens/overview) (this address for Testnet)
-* Authorize your Contract in the KEEP Dapp: (https://dashboard.test.keep.network/applications/random-beacon) (this address for Testnet)
-* Stop Docker and remove Current Images
+* Stake your grant in the [KEEP Dapp](https://dashboard.test.keep.network/tokens/overview) (this address for Testnet)
+* Authorize your Contract in the [KEEP Dapp](https://dashboard.test.keep.network/applications/random-beacon) (this address for Testnet)
+* Stop Docker: 
+  - For Random Beacon: `sudo docker stop keep-client`
+  - For ECDSA: `sudo docker stop ecdsa` 
+* Remove Current Images
+  - For Random Beacon: `sudo docker rm keep-client`
+  - For ECDSA: `sudo docker rm ecdsa`
 * Pull New Docker Images
+  - For Random Beacon: `sudo docker pull keepnetwork/keep-client:v1.3.0-rc`
+  - For ECDSA: `sudo docker pull keepnetwork/keep-ecdsa-client:v1.2.0-rc`
 * Update Config.toml file with new contracts
-* Start Docker
+  - For Random Beacon:`nano $HOME/keep-client/config/config.toml`
+
+     - KeepRandomBeaconOperator = `"0xf417b31104631280adF9F6828ee19985BC299fdC"`
+     - TokenStaking = `"0x8117632eC1D514550b3880Bc68F9AC1A76c9C67B"`
+     - KeepRandomBeaconService = `"0xd83248e311DC2Ba0d2A051e86f0678d8857f6ADD`"
+
+* Update Config.toml file with new contracts
+  - For ECDSA:`nano $HOME/keep-ecdsa/config/config.toml`
+     - BondedECDSAKeepFactory = `“0xb37c8696cD023c11357B37b5b12A9884c9C83784”`
+     - Sanctioned Applications = `“0x9F3B3bCED0AFfe862D436CB8FF462a454040Af80”`
+* Start Docker (Make sure that it references the new Docker Image)
 * Check Logs for connection to Peers
 
-### Random Beacon Node
-The latest docker image is: `keepnetwork/keep-client:v1.3.0-rc` 
-
-The latest Contracts to be updated in Config.toml: 
-* KeepRandomBeaconOperator = `"0xf417b31104631280adF9F6828ee19985BC299fdC"`
-* TokenStaking = `"0x8117632eC1D514550b3880Bc68F9AC1A76c9C67B"`
-* KeepRandomBeaconService = `"0xd83248e311DC2Ba0d2A051e86f0678d8857f6ADD`"
-
-
-### ECDSA Node
-The latest docker image is: `keepnetwork/keep-ecdsa-client:v1.2.0-rc`
-
-The latest Contracts to be updated in Config.toml: 
-* BondedECDSAKeepFactory = `“0xb37c8696cD023c11357B37b5b12A9884c9C83784”`
-* Sanctioned Applications = `“0x9F3B3bCED0AFfe862D436CB8FF462a454040Af80”`
-
-
+### General Guidelines for Updates
 
 From time to time, the Contracts in Ethereum that are used for the Keeps Management may be updated. The key Contracts that might be updated are listed in this document [Run ECDSA Keep](https://github.com/keep-network/keep-ecdsa/blob/master/docs/run-keep-ecdsa.adoc#83-authorizations) document.
 In this case you have to do the following:
