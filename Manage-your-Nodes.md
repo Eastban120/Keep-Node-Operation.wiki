@@ -74,7 +74,7 @@ This document from Experience#2376 (in Discord) provides more details with refer
 </p>
 
 
-## ECDSA Node Updates
+## Node Updates
 
 From time to time, the Contracts in Ethereum that are used for the Keeps Management may be updated. The key Contracts that might be updated are listed in this document [Run ECDSA Keep](https://github.com/keep-network/keep-ecdsa/blob/master/docs/run-keep-ecdsa.adoc#83-authorizations) document.
 In this case you have to do the following:
