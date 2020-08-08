@@ -97,10 +97,10 @@ As an alternative of editing, this guide from **Papyasha** [Update Nodes](https:
 ---
 ### August 7 Update
 The key activities to update both nodes are the following:
-* Get a New Grant for the KEEP Tokens from the Testnet Faucet:
+1 Get a New Grant for the KEEP Tokens from the Testnet Faucet:
   - https://us-central1-keep-test-f3e0.cloudfunctions.net/keep-faucet-ropsten?account= **`"Your Operator Ethereum Address"`**
-* Stake your grant in the [KEEP Dapp](https://dashboard.test.keep.network/tokens/overview) (this address for Testnet)
-* Authorize your Contracts in the KEEP Dapp
+2 Stake your grant in the [KEEP Dapp](https://dashboard.test.keep.network/tokens/overview) (this address for Testnet)
+3 Authorize your Contracts in the KEEP Dapp
   - Authorize for [Random Beacon](https://dashboard.test.keep.network/applications/random-beacon)
   - Authorize for [ECDSA](https://dashboard.test.keep.network/applications/tbtc) and add ETH for Bonding
 * Stop Docker Containers
