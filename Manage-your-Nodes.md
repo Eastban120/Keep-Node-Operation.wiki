@@ -114,7 +114,8 @@ The key activities to update both nodes are the following:
   - For Random Beacon: `sudo docker pull keepnetwork/keep-client:v1.3.0-rc`
   - For ECDSA: `sudo docker pull keepnetwork/keep-ecdsa-client:v1.2.0-rc`
 * Update Config.toml file with new contracts
-  - Make shure you check the correct folders names with `ls` command.
+  - Remember, each config file is in its own folder. In this example named keep-client and keep-ecdsa.
+  - Make sure you check the correct folders names with `ls` command.
   - For Random Beacon:`nano $HOME/keep-client/config/config.toml`
      - KeepRandomBeaconOperator = `"0xf417b31104631280adF9F6828ee19985BC299fdC"`
      - TokenStaking = `"0x8117632eC1D514550b3880Bc68F9AC1A76c9C67B"`
