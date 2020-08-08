@@ -97,23 +97,23 @@ As an alternative of editing, this guide from **Papyasha** [Update Nodes](https:
 ---
 ### August 7 Update
 The key activities to update both nodes are the following:
-1 Get a New Grant for the KEEP Tokens from the Testnet Faucet:
+1. Get a New Grant for the KEEP Tokens from the Testnet Faucet:
   - https://us-central1-keep-test-f3e0.cloudfunctions.net/keep-faucet-ropsten?account= **`"Your Operator Ethereum Address"`**
-2 Stake your grant in the [KEEP Dapp](https://dashboard.test.keep.network/tokens/overview) (this address for Testnet)
-3 Authorize your Contracts in the KEEP Dapp
+2. Stake your grant in the [KEEP Dapp](https://dashboard.test.keep.network/tokens/overview) (this address for Testnet)
+3. Authorize your Contracts in the KEEP Dapp
   - Authorize for [Random Beacon](https://dashboard.test.keep.network/applications/random-beacon)
   - Authorize for [ECDSA](https://dashboard.test.keep.network/applications/tbtc) and add ETH for Bonding
-* Stop Docker Containers
+4. Stop Docker Containers
   - Make sure you use correct containers names, check them with `sudo docker ps` command.
   - For Random Beacon: `sudo docker stop keep-client`
   - For ECDSA: `sudo docker stop ecdsa` 
-* Remove Current Containers
+5. Remove Current Containers
   - For Random Beacon: `sudo docker rm keep-client`
   - For ECDSA: `sudo docker rm ecdsa`
-* Pull New Docker Images
+6. Pull New Docker Images
   - For Random Beacon: `sudo docker pull keepnetwork/keep-client:v1.3.0-rc`
   - For ECDSA: `sudo docker pull keepnetwork/keep-ecdsa-client:v1.2.0-rc`
-* Update Config.toml file with new contracts
+7. Update Config.toml file with new contracts
   - Remember, each config file is in its own folder. In this example named keep-client and keep-ecdsa.
   - Make sure you check the correct folders names with `ls` command.
   - For Random Beacon:`nano $HOME/keep-client/config/config.toml`
@@ -123,11 +123,11 @@ The key activities to update both nodes are the following:
   - For ECDSA:`nano $HOME/keep-ecdsa/config/config.toml`
      - BondedECDSAKeepFactory = `“0xb37c8696cD023c11357B37b5b12A9884c9C83784”`
      - Sanctioned Applications = `“0x9F3B3bCED0AFfe862D436CB8FF462a454040Af80”`
-* Start Docker Containers
+8. Start Docker Containers
   - This command may change according to the guide you used initially (e.g. the ports may not be 3919:3919). Make sure you reference the new docker images !
   - For Random Beacon: `sudo docker run -dit --restart always --volume $HOME/keep-client:/mnt --env KEEP_ETHEREUM_PASSWORD=$KEEP_CLIENT_ETHEREUM_PASSWORD --env LOG_LEVEL=debug --log-opt max-size=100m --log-opt max-file=3 --name keep-client -p 3919:3919 keepnetwork/keep-client:v1.3.0-rc --config  /mnt/config/config.toml start`
   - For ECDSA: `sudo docker run -d --restart always --entrypoint /usr/local/bin/keep-ecdsa --volume $HOME/keep-ecdsa:/mnt/keep-ecdsa --env KEEP_ETHEREUM_PASSWORD=$KEEP_CLIENT_ETHEREUM_PASSWORD --env LOG_LEVEL=debug --log-opt max-size=100m --log-opt max-file=3 --name ecdsa -p 3919:3919 keepnetwork/keep-ecdsa-client:v1.2.0-rc --config /mnt/keep-ecdsa/config/config.toml start`
 
-* Check Logs for connection to Peers
+9. Check Logs for connection to Peers
   - For Random Beacon: `sudo docker logs keep-client 2>&1 --since 5m | grep "number of connected peers"`
   - For ECDSA: `sudo docker logs ecdsa 2>&1 --since 5m | grep "number of connected peers"`
