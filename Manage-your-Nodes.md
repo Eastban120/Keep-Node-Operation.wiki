@@ -103,28 +103,27 @@ The key activities to update both nodes are the following:
 * Authorize your Contracts in the KEEP Dapp
   - Authorize for [Random Beacon](https://dashboard.test.keep.network/applications/random-beacon)
   - Authorize for [ECDSA](https://dashboard.test.keep.network/applications/tbtc) and add ETH for Bonding
-* Stop Docker: 
+* Stop Docker Containers
+  - Make sure you use correct containers names, check them with `sudo docker ps` command.
   - For Random Beacon: `sudo docker stop keep-client`
   - For ECDSA: `sudo docker stop ecdsa` 
-* Remove Current Images
+* Remove Current Containers
   - For Random Beacon: `sudo docker rm keep-client`
   - For ECDSA: `sudo docker rm ecdsa`
 * Pull New Docker Images
   - For Random Beacon: `sudo docker pull keepnetwork/keep-client:v1.3.0-rc`
   - For ECDSA: `sudo docker pull keepnetwork/keep-ecdsa-client:v1.2.0-rc`
 * Update Config.toml file with new contracts
+  - Make shure you check the correct folders names with `ls` command.
   - For Random Beacon:`nano $HOME/keep-client/config/config.toml`
-
      - KeepRandomBeaconOperator = `"0xf417b31104631280adF9F6828ee19985BC299fdC"`
      - TokenStaking = `"0x8117632eC1D514550b3880Bc68F9AC1A76c9C67B"`
      - KeepRandomBeaconService = `"0xd83248e311DC2Ba0d2A051e86f0678d8857f6ADD`"
-
-* Update Config.toml file with new contracts
   - For ECDSA:`nano $HOME/keep-ecdsa/config/config.toml`
      - BondedECDSAKeepFactory = `“0xb37c8696cD023c11357B37b5b12A9884c9C83784”`
      - Sanctioned Applications = `“0x9F3B3bCED0AFfe862D436CB8FF462a454040Af80”`
-* Start Docker
-  - This command may change acording to the guide you used initially (e.g. the ports may not be 3919:3919)
+* Start Docker Containers
+  - This command may change according to the guide you used initially (e.g. the ports may not be 3919:3919). Make sure you reference the new docker images !
   - For Random Beacon: `sudo docker run -dit --restart always --volume $HOME/keep-client:/mnt --env KEEP_ETHEREUM_PASSWORD=$KEEP_CLIENT_ETHEREUM_PASSWORD --env LOG_LEVEL=debug --log-opt max-size=100m --log-opt max-file=3 --name keep-client -p 3919:3919 keepnetwork/keep-client:v1.3.0-rc --config  /mnt/config/config.toml start`
   - For ECDSA: `sudo docker run -d --restart always --entrypoint /usr/local/bin/keep-ecdsa --volume $HOME/keep-ecdsa:/mnt/keep-ecdsa --env KEEP_ETHEREUM_PASSWORD=$KEEP_CLIENT_ETHEREUM_PASSWORD --env LOG_LEVEL=debug --log-opt max-size=100m --log-opt max-file=3 --name ecdsa -p 3919:3919 keepnetwork/keep-ecdsa-client:v1.2.0-rc --config /mnt/keep-ecdsa/config/config.toml start`
 
