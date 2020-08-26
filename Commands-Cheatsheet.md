@@ -4,6 +4,30 @@ SSH & Docker Commands Cheatsheet
 
 
 
+
+
+**Comparison with similar Service (Minting of Supply Pegged ERC20 Token Representation of Bitcoin)**
+| **Bridge**| **Technology**|**Staking Requirements**|**Token**|**Yield Expectations**|**Penalties**
+| --- | --- | --- | --- | --- | --- |
+| tBTC | Random Beacon Node | 90000 KEEP| KEEP | --- | --- |
+|tBTC|  ECDSA Node | 150%+ of the Transferred BTC | ETH initially, Later KEEP| Shitload of Money  | --- |
+|Ren|  Dark Node | 10000 REN| REN| Shitload of Money  | --- |
+
+
+**Comparison with other Staking Investment Options**
+| **Bridge**| **Technology**|**Staking Requirements**|**Token**|**Yield Expectations**|**Penalties**
+| --- | --- | --- | --- | --- | --- |
+|tBTC| Random Beacon Node | 90000 KEEP| KEEP | --- | --- |
+|tBTC| ECDSA Node | 150%+ of the Transferred BTC | ETH initially, Later KEEP| Shitload of Money  | --- |
+|[PolkaDot](https://wiki.polkadot.network/docs/en/learn-staking)|  [Validators](https://wiki.polkadot.network/docs/en/maintain-guides-how-to-validate-polkadot) (Node Runners), [Nominators](https://wiki.polkadot.network/docs/en/maintain-guides-how-to-nominate-polkadot) (Passive Staking) | Variable for Validators and Nominators| DOT| Shitload of Money  | --- |
+|[Kusama](https://docs.google.com/forms/d/e/1FAIpQLSewhltQOcmkIlE7Wftn0NTVuyEs6Wk8Qpx6ssCAo2BO4oQH0w/viewform)|  --- | 50 KSM| DOT| Shitload of Money  | --- |
+|[Cosmos](https://hub.cosmos.network/master/hub-overview/overview.html#the-atom)|  [Validators](https://hub.cosmos.network/master/validators/overview.html#validators-overview) (Node Runners), [Delegators](https://hub.cosmos.network/master/delegators/delegator-guide-cli.html#delegator-guide-cli) (Passive Staking)| Up to 300 Validators, Top 100 by Stake are chosen, Variable for Delegators| ATOM| Shitload of Money  | --- |
+|[Zilliqa](https://www.zilliqa.com/staking)|  Currently can only stake through Exchanges| 10000 REN| ZIL| Shitload of Money  | --- |
+|ETH2|  Currently in Testnet | 32 ETH| DOT| Shitload of Money  | --- |
+
+To avoid penalties for Downtime, you can deploy redundant nodes. However if both nodes are active at the same time, the problem of Double Signing can arise which can lead to significant penalties as it shows a fraudulent behavior. This [article](https://bisontrails.co/double-signing-protection/) from Bison Trails explains the problem well and the protection they offer to avoid it.
+
+
 Formatting examples
 | Command | Description |
 | --- | --- |
@@ -18,20 +42,8 @@ ou can align text to the left, right, or center of a column by including colons 
 | git diff     | git diff       | git diff      |
 
 
-Comparison with similar Service (Minting of Supply Pegged ERC20 Token Representation of Bitcoin)
-| **Bridge**| **Technology**|**Staking Requirements**|**Token**|**Yield Expectations**|**Penalties**
-| --- | --- | --- | --- | --- | --- |
-| tBTC | Random Beacon Node | 90000 KEEP| KEEP | --- | --- |
-|tBTC|  ECDSA Node | 150%+ of the Transferred BTC | ETH initially, Later KEEP| Shitload of Money  | --- |
-|Ren|  Dark Node | 10000 REN| REN| Shitload of Money  | --- |
 
 
-Comparison with other Staking Investment Options
-| **Bridge**| **Technology**|**Staking Requirements**|**Token**|**Yield Expectations**|**Penalties**
-| --- | --- | --- | --- | --- | --- |
-| tBTC | Random Beacon Node | 90000 KEEP| KEEP | --- | --- |
-|tBTC|  ECDSA Node | 150%+ of the Transferred BTC | ETH initially, Later KEEP| Shitload of Money  | --- |
-|Ren|  Dark Node | 10000 REN| REN| Shitload of Money  | --- |
 
 This section includes several of the Linux commands used for basic deployment and management of Nodes.
 
