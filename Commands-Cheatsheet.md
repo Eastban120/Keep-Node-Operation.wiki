@@ -20,7 +20,7 @@ SSH & Docker Commands Cheatsheet
 |tBTC| Random Beacon Node | 90000 KEEP| KEEP | --- | --- |
 |tBTC| ECDSA Node | 150%+ of the Transferred BTC | ETH initially, Later KEEP| Shitload of Money  | --- |
 |[PolkaDot](https://wiki.polkadot.network/docs/en/learn-staking)|  [Validators](https://wiki.polkadot.network/docs/en/maintain-guides-how-to-validate-polkadot) (Node Runners), [Nominators](https://wiki.polkadot.network/docs/en/maintain-guides-how-to-nominate-polkadot) (Passive Staking) | Variable for Validators and Nominators| DOT| Shitload of Money  | --- |
-|[Kusama](https://docs.google.com/forms/d/e/1FAIpQLSewhltQOcmkIlE7Wftn0NTVuyEs6Wk8Qpx6ssCAo2BO4oQH0w/viewform)|  --- | 50 KSM| DOT| Shitload of Money  | --- |
+|[Kusama](https://docs.google.com/forms/d/e/1FAIpQLSewhltQOcmkIlE7Wftn0NTVuyEs6Wk8Qpx6ssCAo2BO4oQH0w/viewform)|  --- | 50 KSM| KSM| Shitload of Money  | --- |
 |[Cosmos](https://hub.cosmos.network/master/hub-overview/overview.html#the-atom)|  [Validators](https://hub.cosmos.network/master/validators/overview.html#validators-overview) (Node Runners), [Delegators](https://hub.cosmos.network/master/delegators/delegator-guide-cli.html#delegator-guide-cli) (Passive Staking)| Up to 300 Validators, Top 100 by Stake are chosen, Variable for Delegators| ATOM| Shitload of Money  | --- |
 |[Zilliqa](https://www.zilliqa.com/staking)|  Currently can only stake through Exchanges| Variable| ZIL| Shitload of Money  | --- |
 |ETH2|  Currently in Testnet | 32 ETH| ETH| Shitload of Money  | --- |
