@@ -7,11 +7,13 @@ SSH & Docker Commands Cheatsheet
 
 
 **Comparison with similar Service (Asset Transfer across Chains)**
-| **Bridge**| **Technology**|**Staking Requirements**|**Token**|**Yield Expectations**|**Penalties**
-| --- | --- | --- | --- | --- | --- |
-| tBTC | Random Beacon, ECDSA| Random Beacon: 90000 KEEP, ECDSA: 150%+ of the Transferred BTC| Random Beacon: [KEEP](https://www.coingecko.com/en/coins/keep-network), ECDSA: ETH initially, Later KEEP | Shitload of Money| --- |
-|Ren|  Dark Node | 10000 REN| [REN](https://www.coingecko.com/en/coins/ren)| Shitload of Money  | --- |
-|ThorChain|  THORNode | 1 Million+ RUNE| [RUNE](https://www.coingecko.com/en/coins/thorchain)| Shitload of Money  | --- |
+| **Bridge**| **Technology**|**Staking Requirements**|**Token**|**Yield Expectations**|
+| --- | --- | --- | --- | --- | 
+| tBTC | Random Beacon, ECDSA| Random Beacon: 90000 KEEP, ECDSA: 150%+ of the Transferred BTC| Random Beacon: [KEEP](https://www.coingecko.com/en/coins/keep-network), ECDSA: ETH initially, Later KEEP | Shitload of Money| 
+|Ren|  Dark Node | 10000 REN| [REN](https://www.coingecko.com/en/coins/ren)| Shitload of Money  | 
+|ThorChain|  THORNode | 1 Million+ RUNE| [RUNE](https://www.coingecko.com/en/coins/thorchain)| Shitload of Money  |
+
+[Ren Mainnet Statistics](https://mainnet.renproject.io/)
 
 [Ren Fees](https://github.com/renproject/ren/wiki/Fees-and-Economics#tldr)
 
@@ -21,15 +23,15 @@ SSH & Docker Commands Cheatsheet
 
 
 **Comparison with other Staking Investment Options**
-| **Bridge**| **Technology**|**Staking Requirements**|**Token**|**Yield Expectations**|**Penalties**
-| --- | --- | --- | --- | --- | --- |
-|tBTC| Random Beacon Node | 90000 KEEP| KEEP | --- | --- |
-|tBTC| ECDSA Node | 150%+ of the Transferred BTC | ETH initially, Later KEEP| Shitload of Money  | --- |
-|[PolkaDot](https://wiki.polkadot.network/docs/en/learn-staking)|  [Validators](https://wiki.polkadot.network/docs/en/maintain-guides-how-to-validate-polkadot) (Node Runners), [Nominators](https://wiki.polkadot.network/docs/en/maintain-guides-how-to-nominate-polkadot) (Passive Staking) | Variable for Validators and Nominators| DOT| Shitload of Money  | --- |
-|[Kusama](https://docs.google.com/forms/d/e/1FAIpQLSewhltQOcmkIlE7Wftn0NTVuyEs6Wk8Qpx6ssCAo2BO4oQH0w/viewform)|  --- | 50 KSM| KSM| Shitload of Money  | --- |
-|[Cosmos](https://hub.cosmos.network/master/hub-overview/overview.html#the-atom)|  [Validators](https://hub.cosmos.network/master/validators/overview.html#validators-overview) (Node Runners), [Delegators](https://hub.cosmos.network/master/delegators/delegator-guide-cli.html#delegator-guide-cli) (Passive Staking)| Up to 300 Validators, Top 100 by Stake are chosen, Variable for Delegators| ATOM| Shitload of Money  | --- |
-|[Zilliqa](https://www.zilliqa.com/staking)|  Currently can only stake through Exchanges| Variable| ZIL| Shitload of Money  | --- |
-|ETH2|  Currently in Testnet | 32 ETH| ETH| Shitload of Money  | --- |
+| **Bridge**| **Technology**|**Staking Requirements**|**Token**|**Yield Expectations**|
+| --- | --- | --- | --- | --- | 
+|tBTC| Random Beacon Node | 90000 KEEP| KEEP | --- |
+|tBTC| ECDSA Node | 150%+ of the Transferred BTC | ETH initially, Later KEEP| Shitload of Money  | 
+|[PolkaDot](https://wiki.polkadot.network/docs/en/learn-staking)|  [Validators](https://wiki.polkadot.network/docs/en/maintain-guides-how-to-validate-polkadot) (Node Runners), [Nominators](https://wiki.polkadot.network/docs/en/maintain-guides-how-to-nominate-polkadot) (Passive Staking) | Variable for Validators and Nominators| DOT| Shitload of Money  |
+|[Kusama](https://docs.google.com/forms/d/e/1FAIpQLSewhltQOcmkIlE7Wftn0NTVuyEs6Wk8Qpx6ssCAo2BO4oQH0w/viewform)|  --- | 50 KSM| KSM| Shitload of Money  |
+|[Cosmos](https://hub.cosmos.network/master/hub-overview/overview.html#the-atom)|  [Validators](https://hub.cosmos.network/master/validators/overview.html#validators-overview) (Node Runners), [Delegators](https://hub.cosmos.network/master/delegators/delegator-guide-cli.html#delegator-guide-cli) (Passive Staking)| Up to 300 Validators, Top 100 by Stake are chosen, Variable for Delegators| ATOM| Shitload of Money  | 
+|[Zilliqa](https://www.zilliqa.com/staking)|  Currently can only stake through Exchanges| Variable| ZIL| Shitload of Money  |
+|ETH2|  Currently in Testnet | 32 ETH| ETH| Shitload of Money  | 
 
 To avoid penalties for Downtime, you can deploy redundant nodes. However if both nodes are active at the same time, the problem of Double Signing can arise which can lead to significant penalties as it shows a fraudulent behavior. This [article](https://bisontrails.co/double-signing-protection/) from Bison Trails explains the problem well and the protection they offer to avoid it.
 
