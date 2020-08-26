@@ -4,9 +4,34 @@ SSH & Docker Commands Cheatsheet
 
 
 
+Formatting examples
+| Command | Description |
+| --- | --- |
+| `git status` | List all *new or modified* files |
+| `git diff` | Show file differences that **haven't been** staged |
+
+ou can align text to the left, right, or center of a column by including colons : to the left, right, or on both sides of the hyphens within the header row.
+
+| Left-aligned | Center-aligned | Right-aligned |
+| :---         |     :---:      |          ---: |
+| git status   | git status     | git status    |
+| git diff     | git diff       | git diff      |
 
 
+Comparison with similar Service (Minting of Supply Pegged ERC20 Token Representation of Bitcoin)
+| **Bridge**| **Technology**|**Staking Requirements**|**Token**|**Yield Expectations**|**Penalties**
+| --- | --- | --- | --- | --- | --- |
+| tBTC | Random Beacon Node | 90000 KEEP| KEEP | --- | --- |
+|tBTC|  ECDSA Node | 150%+ of the Transferred BTC | ETH initially, Later KEEP| Shitload of Money  | --- |
+|Ren|  Dark Node | 10000 REN| REN| Shitload of Money  | --- |
 
+
+Comparison with other Staking Investment Options
+| **Bridge**| **Technology**|**Staking Requirements**|**Token**|**Yield Expectations**|**Penalties**
+| --- | --- | --- | --- | --- | --- |
+| tBTC | Random Beacon Node | 90000 KEEP| KEEP | --- | --- |
+|tBTC|  ECDSA Node | 150%+ of the Transferred BTC | ETH initially, Later KEEP| Shitload of Money  | --- |
+|Ren|  Dark Node | 10000 REN| REN| Shitload of Money  | --- |
 
 This section includes several of the Linux commands used for basic deployment and management of Nodes.
 
