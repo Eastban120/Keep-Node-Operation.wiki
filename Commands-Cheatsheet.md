@@ -9,8 +9,8 @@ SSH & Docker Commands Cheatsheet
 **Comparison with similar Service (Asset Transfer across Chains)**
 | **Bridge**| **Technology**|**Staking Requirements**|**Token**|**Yield Expectations**|
 | --- | --- | --- | --- | --- | 
-| tBTC | Random Beacon, ECDSA| Random Beacon: 90000 KEEP, ECDSA: 150%+ of the Transferred BTC| Random Beacon: [KEEP](https://www.coingecko.com/en/coins/keep-network), ECDSA: ETH initially, Later KEEP | Shitload of Money| 
-|Ren|  Dark Node | 10000 Nodes Max, 10000 REN per Node| [REN](https://www.coingecko.com/en/coins/ren)| Shitload of Money  | 
+| tBTC | Random Beacon, ECDSA| Random Beacon: 90,000 KEEP, ECDSA: 150%+ of the Minted BTC| Random Beacon: [KEEP](https://www.coingecko.com/en/coins/keep-network), ECDSA: ETH initially, Later KEEP | Shitload of Money| 
+|Ren|  Dark Node | 10,000 Nodes Max, 100,000 REN per Node| [REN](https://www.coingecko.com/en/coins/ren)| Shitload of Money  | 
 |ThorChain|  THORNode | 99 Nodes Max, 1 Million+ RUNE per Node| [RUNE](https://www.coingecko.com/en/coins/thorchain)| Shitload of Money  |
 
 [Ren Mainnet Statistics](https://mainnet.renproject.io/)
