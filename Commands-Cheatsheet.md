@@ -9,12 +9,16 @@ SSH & Docker Commands Cheatsheet
 **Comparison with similar Service (Asset Transfer across Chains)**
 | **Bridge**| **Technology**|**Staking Requirements**|**Token**|**Yield Expectations**|**Penalties**
 | --- | --- | --- | --- | --- | --- |
-| tBTC | Random Beacon, ECDSA| Random Beacon: 90000 KEEP, ECDSA: 150%+ of the Transferred BTC| Random Beacon: KEEP, ECDSA: ETH initially, Later [KEEP](https://www.coingecko.com/en/coins/keep-network) | Shitload of Money| --- |
+| tBTC | Random Beacon, ECDSA| Random Beacon: 90000 KEEP, ECDSA: 150%+ of the Transferred BTC| Random Beacon: [KEEP](https://www.coingecko.com/en/coins/keep-network), ECDSA: ETH initially, Later KEEP | Shitload of Money| --- |
 |Ren|  Dark Node | 10000 REN| [REN](https://www.coingecko.com/en/coins/ren)| Shitload of Money  | --- |
 |ThorChain|  THORNode | 1 Million+ RUNE| [RUNE](https://www.coingecko.com/en/coins/thorchain)| Shitload of Money  | --- |
 
 [Ren Fees](https://github.com/renproject/ren/wiki/Fees-and-Economics#tldr)
+
 [Epochs, Registration, Deregistration](https://docs.renproject.io/darknodes/community/darknode-epoch-cycle-changes#darknode-epoch-cycle-or-renvm-mainnet)
+
+[Ren Dune Analytics](https://explore.duneanalytics.com/public/dashboards/fIQFhYEWGaBcwXw1M54gBnrALCgUUfi6GgT7gzhL)
+
 
 **Comparison with other Staking Investment Options**
 | **Bridge**| **Technology**|**Staking Requirements**|**Token**|**Yield Expectations**|**Penalties**
