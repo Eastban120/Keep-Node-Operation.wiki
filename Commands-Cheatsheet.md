@@ -2,16 +2,20 @@ SSH & Docker Commands Cheatsheet
 
 **--Work in progress--**
 
+# Key Reasons for Staking in the Keep Network
+There are two main value propositions for the participation of individual investors as Keep Network Node Operators/Stakers:
+* **Project Characteristics**: Sound technical approach that makes Bitcoin available for Ethereum Descentralized Finance Opportunities, preserving the Descentralized, Censorship-Resistant Characteristics that makes Bitcoin so valuable
+* **Strong Return on Investment (ROI) Proposition**: Very interesting returns possible from participating as an early Node Operator 
 
-**Why is the Keep Network important?**
+## Project Characteristics: Decentralized, Censorship-Resistant Bridge from Bitcoin to Ethereum
 
-One of the main Value Propositions of Bitcoin, is its Censorship Resistance and that it offers a descentralized, trustless environment for participants to join the network and do transfers without anybody having the ability to stop you from participating. You don't have to ask for permission and nobody can deny you service. Most other value propositions from Bitcoin are derived from this property.
+One of the main Value Propositions of Bitcoin, is its Censorship Resistance and that it offers a decentralized, trustless environment for participants to join the network and do transfers without anybody having the ability to stop you from participating. You don't have to ask for permission and nobody can deny you service. Most other value propositions from Bitcoin are derived from this property.
 
 As the Bitcoin network is not well suite for the Descentralized Finance applications that are being built on Ethereum and other Blockchains, participants want to leverage their BTC position without selling, and therefore swapping to a supply pegged equivalent is enticing. But if this bridge across blockchains is centralized, the Censorship Resistance, Trustless aspects might be lost or are at risk of failure. 
 Keep Network aims to maintain the Censorship Resistant, Descentralized ethos of Bitcoin to the Bridge controlling the tokenization in Ethereum.
 
 
-**Why participate as a Staker in Keep Network?**
+## Strong Return on Investment (ROI) Proposition
 
  What about the financial implications of staking in Keep Network? What can you earn for investing in the Node Operation? How does it compare to other investment options?
 
