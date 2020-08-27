@@ -5,7 +5,7 @@ SSH & Docker Commands Cheatsheet
 # Key Reasons for Staking in the Keep Network
 There are two main value propositions for the participation of individual investors as Keep Network Node Operators/Stakers:
 * **Project Characteristics**: Sound technical approach that makes Bitcoin available for Ethereum Descentralized Finance Opportunities, preserving the Descentralized, Censorship-Resistant Characteristics that makes Bitcoin so valuable
-* **Strong Return on Investment (ROI) Proposition**: Very interesting returns possible from participating as an early Node Operator 
+* **Strong Return on Investment (ROI)**: Very interesting returns possible from participating as an early Node Operator 
 
 ## Project Characteristics: Decentralized, Censorship-Resistant Bridge from Bitcoin to Ethereum
 
@@ -15,20 +15,23 @@ As the Bitcoin network is not well suite for the Descentralized Finance applicat
 Keep Network aims to maintain the Censorship Resistant, Descentralized ethos of Bitcoin to the Bridge controlling the tokenization in Ethereum.
 
 
-## Strong Return on Investment (ROI) Proposition
+## Strong Return on Investment (ROI)
+There are two main phases for generating strong returns while operating Keep Network Nodes:
+* Network Bootstrapping with Subsidies: there is a strong subsidy policy for early participants that help bootstrap the Network
+* Network in full Production: fees generated for Minting/Burning while operating the Nodes will lead to an attractive return once the overall volume of transfers achieves full Production levels (up to Market Demand)
 
- What about the financial implications of staking in Keep Network? What can you earn for investing in the Node Operation? How does it compare to other investment options?
 
-There is no simple, straightforward answer to this financial question, but the following benchmarking analysis of somewhat similar Node Operation options can guide the investment decision, on top of the obvious highlight that staking in Keep Networks will support the most descentralized, censorship resistant Bridge across Bitcoin and Ethereum.
+Being an early Keep Network Node Operator that helps bootstrapping the network will lead to attractive returns. 
+What about the financial implications of staking in Keep Network? What can you earn for investing in the Node Operation? How does it compare to other investment options?
 
 
 **Overview of Staking Alternatives as an Investment**
+There is no simple, straightforward answer to this financial question, but the following benchmarking analysis of somewhat similar Node Operation options can guide the investment decision, on top of the obvious highlight that staking in Keep Networks will support the most descentralized, censorship resistant Bridge across Bitcoin and Ethereum.
+The Risk / Reward ratio can vary a lot for these options, and the availability to participate for individual investors/node operators varies a lot too.
 
 There are two main alternatives to invest in operating Nodes for Staking purposes:
 * Stake to support a specific application (e.g. tBTC, RenBTC, ThorChain)
 * Stake to support operation of a Blockchain (e.g. Cosmos, PolkaDot, Kusama, Zilliqa, ETH2, etc.)
-
-The Risk / Reward ratio can vary a lot for these options, and the availability to participate for individual investors/node operators varies a lot too.
 
 
 **Comparison with similar Service (Asset Transfer across Chains)**
