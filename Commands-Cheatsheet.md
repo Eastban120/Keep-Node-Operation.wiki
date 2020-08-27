@@ -3,21 +3,36 @@ SSH & Docker Commands Cheatsheet
 **--Work in progress--**
 
 
-**Why participate in Keep Network as a Staker?**
-One of the main Value Propositions of Criptocurrencies, starting with Bitcoin, is their Censorship resistance and the fact that they offer a descentralized, trustless environment for participants to join the network and do transfers without anybody having the ability to stop you from participating. You don't have to ask for permission and nobody can deny you service. Most other value propositions from Criptocurrencies are derived from this property.
-As the Bitcoin network is not well suite for the Descentralized Finance applications that are being built on Ethereum and other Blockchains, participants want to leverage their BTC position without selling, and therefore swapping to a supply pegged equivalent is enticing. But if this bridge across blockchains is centralized, the Censorship Resistance, Trustless aspects might be lost. As of September 2020, there are several ways of moving Bitcoin to Ethereum:
-* [Wrapped BTC](https://wbtc.network/): completely centralized approach, you submit your BTC to a centralized network and they issue an ERC20 token representing it. This is the most Centralized, Trusting and Censorable approach, invalidating BTC's core properties.
-* [Ren BTC](https://renproject.io/): "cloudy" centralized approach, as the Bitcoin Address holding the Bitcoin transferred is controlled by Ren Employees
-*
-There are multiple approaches to make Bitcoin (and other assets) available on Ethereum (and other Blockchains). Keep Network stands out as the most descentralized, trustless approach to this problem.
+**Why is the Keep Network important?**
+
+One of the main Value Propositions of Bitcoin, is its Censorship Resistance and that it offers a descentralized, trustless environment for participants to join the network and do transfers without anybody having the ability to stop you from participating. You don't have to ask for permission and nobody can deny you service. Most other value propositions from Bitcoin are derived from this property.
+
+As the Bitcoin network is not well suite for the Descentralized Finance applications that are being built on Ethereum and other Blockchains, participants want to leverage their BTC position without selling, and therefore swapping to a supply pegged equivalent is enticing. But if this bridge across blockchains is centralized, the Censorship Resistance, Trustless aspects might be lost or are at risk of failure. 
+Keep Network aims to maintain the Censorship Resistant, Descentralized ethos of Bitcoin to the Bridge controlling the tokenization in Ethereum.
+
+
+**Why participate as a Staker in Keep Network?**
+
+ What about the financial implications of staking in Keep Network? What can you earn for investing in the Node Operation? How does it compare to other investment options?
+
+There is no simple, straightforward answer to this financial question, but the following benchmarking analysis of somewhat similar Node Operation options can guide the investment decision, on top of the obvious highlight that staking in Keep Networks will support the most descentralized, censorship resistant Bridge across Bitcoin and Ethereum.
+
+
+**Overview of Staking Alternatives as an Investment**
+There are two main alternatives to invest in operating Nodes for Staking purposes:
+* Stake to support a specific application (e.g. tBTC, RenBTC, ThorChain)
+* Stake to support operation of a Blockchain (e.g. Cosmos, PolkaDot, Kusama, Zilliqa, ETH2, etc.)
+
+The Risk / Reward ratio can vary a lot for these options, and the availability to participate for individual investors/node operators varies a lot too.
 
 
 **Comparison with similar Service (Asset Transfer across Chains)**
-| **Bridge**| **Technology**|**Staking Requirements**|**Token**|**Yield Expectations**|
+
+| **Application**| **Technology**|**Staking Requirements**|**Token**|**ROI Expectations**|
 | --- | --- | --- | --- | --- | 
 | tBTC | Random Beacon, ECDSA| Random Beacon: 90,000 KEEP, ECDSA: 150%+ of the Minted BTC| Random Beacon: [KEEP](https://www.coingecko.com/en/coins/keep-network), ECDSA: ETH initially, Later KEEP | Shitload of Money| 
-|Ren|  Dark Node | 10,000 Nodes Max, 100,000 REN per Node| [REN](https://www.coingecko.com/en/coins/ren)| Shitload of Money  | 
-|ThorChain|  THORNode | 99 Nodes Max, 1 Million+ RUNE per Node| [RUNE](https://www.coingecko.com/en/coins/thorchain)| Shitload of Money  |
+|Ren|  Dark Node | 10,000 Nodes Max, 100,000 REN per Node| [REN](https://www.coingecko.com/en/coins/ren)| Big demand for its Service since start in June 2020  | 
+|ThorChain|  THORNode | 99 Nodes Max, 1 Million+ RUNE per Node| [RUNE](https://www.coingecko.com/en/coins/thorchain)| Initial Investment is very high ($500K+), not well suited for individual investors  |
 
 [Ren Mainnet Statistics](https://mainnet.renproject.io/)
 
@@ -31,10 +46,9 @@ There are multiple approaches to make Bitcoin (and other assets) available on Et
 
 
 **Comparison with other Staking Investment Options**
-| **Bridge**| **Technology**|**Staking Requirements**|**Token**|**Yield Expectations**|
+| **Application/Blockchain**| **Technology**|**Staking Requirements**|**Token**|**ROI Expectations**|
 | --- | --- | --- | --- | --- | 
-|tBTC| Random Beacon Node | 90000 KEEP| KEEP | --- |
-|tBTC| ECDSA Node | 150%+ of the Transferred BTC | ETH initially, Later KEEP| Shitload of Money  | 
+| tBTC | Random Beacon, ECDSA| Random Beacon: 90,000 KEEP, ECDSA: 150%+ of the Minted BTC| Random Beacon: [KEEP](https://www.coingecko.com/en/coins/keep-network), ECDSA: ETH initially, Later KEEP | Shitload of Money| 
 |[PolkaDot](https://wiki.polkadot.network/docs/en/learn-staking)|  [Validators](https://wiki.polkadot.network/docs/en/maintain-guides-how-to-validate-polkadot) (Node Runners), [Nominators](https://wiki.polkadot.network/docs/en/maintain-guides-how-to-nominate-polkadot) (Passive Staking) | Variable for Validators and Nominators| DOT| Shitload of Money  |
 |[Kusama](https://docs.google.com/forms/d/e/1FAIpQLSewhltQOcmkIlE7Wftn0NTVuyEs6Wk8Qpx6ssCAo2BO4oQH0w/viewform)|  --- | 50 KSM| KSM| Shitload of Money  |
 |[Cosmos](https://hub.cosmos.network/master/hub-overview/overview.html#the-atom)|  [Validators](https://hub.cosmos.network/master/validators/overview.html#validators-overview) (Node Runners), [Delegators](https://hub.cosmos.network/master/delegators/delegator-guide-cli.html#delegator-guide-cli) (Passive Staking)| Up to 300 Validators, Top 100 by Stake are chosen, Variable for Delegators| ATOM| Shitload of Money  | 
