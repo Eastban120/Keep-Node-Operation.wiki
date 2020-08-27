@@ -3,7 +3,13 @@ SSH & Docker Commands Cheatsheet
 **--Work in progress--**
 
 
-
+**Why participate in Keep Network as a Staker?**
+One of the main Value Propositions of Criptocurrencies, starting with Bitcoin, is their Censorship resistance and the fact that they offer a descentralized, trustless environment for participants to join the network and do transfers without anybody having the ability to stop you from participating. You don't have to ask for permission and nobody can deny you service. Most other value propositions from Criptocurrencies are derived from this property.
+As the Bitcoin network is not well suite for the Descentralized Finance applications that are being built on Ethereum and other Blockchains, participants want to leverage their BTC position without selling, and therefore swapping to a supply pegged equivalent is enticing. But if this bridge across blockchains is centralized, the Censorship Resistance, Trustless aspects might be lost. As of September 2020, there are several ways of moving Bitcoin to Ethereum:
+* [Wrapped BTC](https://wbtc.network/): completely centralized approach, you submit your BTC to a centralized network and they issue an ERC20 token representing it. This is the most Centralized, Trusting and Censorable approach, invalidating BTC's core properties.
+* [Ren BTC](https://renproject.io/): "cloudy" centralized approach, as the Bitcoin Address holding the Bitcoin transferred is controlled by Ren Employees
+*
+There are multiple approaches to make Bitcoin (and other assets) available on Ethereum (and other Blockchains). Keep Network stands out as the most descentralized, trustless approach to this problem.
 
 
 **Comparison with similar Service (Asset Transfer across Chains)**
