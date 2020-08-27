@@ -9,11 +9,13 @@ There are two main value propositions for the participation of individual invest
 
 ## Project Characteristics: Decentralized, Censorship-Resistant Bridge from Bitcoin to Ethereum
 
-One of the main Value Propositions of Bitcoin, is its Censorship Resistance and that it offers a decentralized, trustless environment for participants to join the network and do transfers without anybody having the ability to stop you from participating. You don't have to ask for permission and nobody can deny you service. Most other value propositions from Bitcoin are derived from this property.
+One of the main Value Propositions of Bitcoin is its Censorship Resistance, i.e. it offers a decentralized, trustless environment for participants to join the network and do transfers without anybody having the ability to stop you from participating. You don't have to ask for permission and nobody can deny you service. Most other value propositions from Bitcoin are derived from this property.
 
 As the Bitcoin network is not well suite for the Descentralized Finance applications that are being built on Ethereum and other Blockchains, participants want to leverage their BTC position without selling, and therefore swapping to a supply pegged equivalent is enticing. But if this bridge across blockchains is centralized, the Censorship Resistance, Trustless aspects might be lost or are at risk of failure. 
 Keep Network aims to maintain the Censorship Resistant, Descentralized ethos of Bitcoin to the Bridge controlling the tokenization in Ethereum.
 
+There are alternatives to bridge Bitcoin to Ethereum but there are multiple risks associated with those approaches; in particular, with Ren Protocol, it was recently discovered that the Management Team controls the Wallet that holds all the Bitcoin, posing a huge risk to the Bitcoin Owners and the by extension to the Decentralized Finance ecosystem.
+![image](https://user-images.githubusercontent.com/68167410/91499552-396e9980-e887-11ea-886b-f65c60125b42.png)
 
 ## Strong Return on Investment (ROI)
 There are two main phases for generating strong returns while operating Keep Network Nodes:
