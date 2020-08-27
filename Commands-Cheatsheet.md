@@ -17,8 +17,8 @@ Keep Network aims to maintain the Censorship Resistant, Descentralized ethos of 
 
 ## Strong Return on Investment (ROI)
 There are two main phases for generating strong returns while operating Keep Network Nodes:
-* Network Bootstrapping with Subsidies: there is a strong subsidy policy for early participants that help bootstrap the Network
-* Network in full Production: fees generated for Minting/Burning while operating the Nodes will lead to an attractive return once the overall volume of transfers achieves full Production levels (up to Market Demand)
+* **Network Bootstrapping with Subsidies**: there is a strong subsidy policy for early participants that help bootstrap the Network
+* **Network in full Production**: fees generated for Minting/Burning while operating the Nodes will lead to an attractive return once the overall volume of transfers achieves full Production levels (up to Market Demand)
 
 
 Being an early Keep Network Node Operator that helps bootstrapping the network will lead to attractive returns. 
