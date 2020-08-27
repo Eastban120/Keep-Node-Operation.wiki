@@ -19,6 +19,7 @@ There is no simple, straightforward answer to this financial question, but the f
 
 
 **Overview of Staking Alternatives as an Investment**
+
 There are two main alternatives to invest in operating Nodes for Staking purposes:
 * Stake to support a specific application (e.g. tBTC, RenBTC, ThorChain)
 * Stake to support operation of a Blockchain (e.g. Cosmos, PolkaDot, Kusama, Zilliqa, ETH2, etc.)
@@ -30,7 +31,7 @@ The Risk / Reward ratio can vary a lot for these options, and the availability t
 
 | **Application**| **Technology**|**Staking Requirements**|**Token**|**ROI Expectations**|
 | --- | --- | --- | --- | --- | 
-| tBTC | Random Beacon, ECDSA| Random Beacon: 90,000 KEEP, ECDSA: 150%+ of the Minted BTC| Random Beacon: [KEEP](https://www.coingecko.com/en/coins/keep-network), ECDSA: ETH initially, Later KEEP | Shitload of Money| 
+| tBTC | Random Beacon, ECDSA| Random Beacon: 90,000 KEEP, ECDSA: 150%+ of the Minted BTC| Random Beacon: [KEEP](https://www.coingecko.com/en/coins/keep-network), ECDSA: ETH initially, Later KEEP | [Keep Network Staking Economics](https://keep-network.gitbook.io/staking-documentation/keep-network-staking/staking-reward-subsidy#keep-holders-stakedrop-subsidy) describes the incentives for joining early and getting Stakedrop Subsidies. Keep stakers get preference over ETH stakers. As subsidies are reduced, Service demand should pick up and increase returns based on Fees| 
 |Ren|  Dark Node | 10,000 Nodes Max, 100,000 REN per Node| [REN](https://www.coingecko.com/en/coins/ren)| Big demand for its Service since start in June 2020  | 
 |ThorChain|  THORNode | 99 Nodes Max, 1 Million+ RUNE per Node| [RUNE](https://www.coingecko.com/en/coins/thorchain)| Initial Investment is very high ($500K+), not well suited for individual investors  |
 
