@@ -35,8 +35,17 @@ There are two main phases for generating strong returns while operating Keep Net
 ### Network Bootstrapping with Subsidies
 There is a strong [staking reward subsidy](https://keep-network.gitbook.io/staking-documentation/keep-network-staking/staking-reward-subsidy#keep-holders-stakedrop-subsidy) for early participants that help bootstrap the Network
 
+|**Total KEEP [Supply](https://etherscan.io/token/0x85eee30c52b0b379b046fb0f85f4f3dc3009afec)**|**1,000,000,000 KEEP**|
+| --- | --- |
+|  |  |
+| **StakeDrop Subsidies for Random Beacon**|**20,000,000 KEEP (2%)**|
+|  |  |
+| **StakeDrop Subsidies for ECDSA**|**180,000,000 KEEP (18%)**|
+
+
+The Subsidies will be distributed following the schedule shown below.
 <p align="center">
-  <img width="800" src="https://user-images.githubusercontent.com/68167410/91521843-45c21900-e8be-11ea-83cc-0d26b0a42fc4.png">
+  <img width="600" src="https://user-images.githubusercontent.com/68167410/91521843-45c21900-e8be-11ea-83cc-0d26b0a42fc4.png">
 </p>
 
 ### Network in full Production
