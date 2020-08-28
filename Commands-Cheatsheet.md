@@ -97,11 +97,32 @@ There are two main alternatives to invest in operating Nodes for Staking purpose
 
 | **Application**| **Technology**|**Staking Requirements**|**Token**|**ROI Expectations**|
 | --- | --- | --- | --- | --- | 
-| tBTC | Random Beacon, ECDSA| Random Beacon: 90,000 KEEP, ECDSA: 150%+ of the Minted BTC| Random Beacon: [KEEP](https://www.coingecko.com/en/coins/keep-network), ECDSA: ETH initially, Later KEEP | See above for Key ROI considerations. Very Strong incentives during Stakedrop to participate and bootstrap the Network. | 
-|Ren|  Dark Node | 10,000 Nodes Max, 100,000 REN per Node| [REN](https://www.coingecko.com/en/coins/ren)| Big demand for its Service since start in June 2020. Unclear still on the return   | 
-|ThorChain|  THORNode | 99 Nodes Max, 1 Million+ RUNE per Node| [RUNE](https://www.coingecko.com/en/coins/thorchain)| Initial Investment is very high ($500K+), not well suited for individual investors  |
+| tBTC | Random Beacon, ECDSA| Random Beacon: 90,000 KEEP, ECDSA: 150%+ of the Minted BTC| Random Beacon: [KEEP](https://www.coingecko.com/en/coins/keep-network), ECDSA: ETH initially, Later KEEP | See above for Key ROI considerations. Very Strong incentives during Stakedrop to participate and bootstrap the Network | 
+|Ren|  Dark Node | 10,000 Nodes Max, 100,000 REN per Node| [REN](https://www.coingecko.com/en/coins/ren)| Big demand for its Service since start in June 2020. Unclear still on the return. You can track [Current Cycle Rewards](https://mainnet.renproject.io/darknodes). At the current level of Rewards, if there are no incentives, the returns are small. There are several considerations for rewards accrual [Epochs, Registration, Deregistration](https://docs.renproject.io/darknodes/community/darknode-epoch-cycle-changes#darknode-epoch-cycle-or-renvm-mainnet) | 
+|ThorChain|  THORNode | 99 Nodes Max, 1 Million+ RUNE per Node| [RUNE](https://www.coingecko.com/en/coins/thorchain)| Initial Investment is very high ($500K+), not well suited for individual investors |
 
+
+## Comparison with other Staking Investment Options
+
+Staking in another Network can produce rewards that range around 3%-10% (after inflation of those tokens). There are many factors that affect that calculation. Staking in Keep Network as an active strategy will outperform all of them at least during the Stakedrop Phase.
+
+| **Application/Blockchain**| **Technology**|**Staking Requirements**|**Token**|**ROI Expectations**|
+| --- | --- | --- | --- | --- | 
+| tBTC | Random Beacon, ECDSA| Random Beacon: 90,000 KEEP, ECDSA: 150%+ of the Minted BTC| Random Beacon: [KEEP](https://www.coingecko.com/en/coins/keep-network), ECDSA: ETH initially, Later KEEP | See above for Key ROI considerations. Very Strong incentives during Stakedrop to participate and bootstrap the Network| 
+|[PolkaDot](https://wiki.polkadot.network/docs/en/learn-staking)|  [Validators](https://wiki.polkadot.network/docs/en/maintain-guides-how-to-validate-polkadot) (Node Runners), [Nominators](https://wiki.polkadot.network/docs/en/maintain-guides-how-to-nominate-polkadot) (Passive Staking) | Variable for Validators and Nominators| DOT| [Current Rewards](https://www.stakingrewards.com/earn/polkadot) |
+|[Kusama](https://docs.google.com/forms/d/e/1FAIpQLSewhltQOcmkIlE7Wftn0NTVuyEs6Wk8Qpx6ssCAo2BO4oQH0w/viewform)|  --- | 50 KSM| KSM| [Current Rewards](https://www.stakingrewards.com/earn/kusama)  |
+|[Cosmos](https://hub.cosmos.network/master/hub-overview/overview.html#the-atom)|  [Validators](https://hub.cosmos.network/master/validators/overview.html#validators-overview) (Node Runners), [Delegators](https://hub.cosmos.network/master/delegators/delegator-guide-cli.html#delegator-guide-cli) (Passive Staking)| Up to 300 Validators, Top 100 by Stake are chosen, Variable for Delegators| ATOM| [Current Rewards](https://www.stakingrewards.com/earn/cosmos)  | 
+|[Zilliqa](https://www.zilliqa.com/staking)|  Currently can only stake through Exchanges| Variable| ZIL| [Current Rewards](https://www.stakingrewards.com/earn/zilliqa)  |
+|ETH2|  Currently in Testnet | 32 ETH| ETH| [Future Rewards Estimates](https://www.stakingrewards.com/earn/ethereum-2-0)| 
+
+
+
+---------------------------------------------
+**NO VA TODO LO DE ABAJO**
+
+To avoid penalties for Downtime, you can deploy redundant nodes. However if both nodes are active at the same time, the problem of Double Signing can arise which can lead to significant penalties as it shows a fraudulent behavior. This [article](https://bisontrails.co/double-signing-protection/) from Bison Trails explains the problem well and the protection they offer to avoid it.
 [Ren Mainnet Statistics](https://mainnet.renproject.io/)
+
 
 [Current Cycle Rewards](https://mainnet.renproject.io/darknodes)
 
@@ -110,22 +131,6 @@ There are two main alternatives to invest in operating Nodes for Staking purpose
 [Epochs, Registration, Deregistration](https://docs.renproject.io/darknodes/community/darknode-epoch-cycle-changes#darknode-epoch-cycle-or-renvm-mainnet)
 
 [Ren Dune Analytics](https://explore.duneanalytics.com/public/dashboards/fIQFhYEWGaBcwXw1M54gBnrALCgUUfi6GgT7gzhL)
-
-
-## Comparison with other Staking Investment Options
-
-| **Application/Blockchain**| **Technology**|**Staking Requirements**|**Token**|**ROI Expectations**|
-| --- | --- | --- | --- | --- | 
-| tBTC | Random Beacon, ECDSA| Random Beacon: 90,000 KEEP, ECDSA: 150%+ of the Minted BTC| Random Beacon: [KEEP](https://www.coingecko.com/en/coins/keep-network), ECDSA: ETH initially, Later KEEP | Shitload of Money| 
-|[PolkaDot](https://wiki.polkadot.network/docs/en/learn-staking)|  [Validators](https://wiki.polkadot.network/docs/en/maintain-guides-how-to-validate-polkadot) (Node Runners), [Nominators](https://wiki.polkadot.network/docs/en/maintain-guides-how-to-nominate-polkadot) (Passive Staking) | Variable for Validators and Nominators| DOT| Shitload of Money  |
-|[Kusama](https://docs.google.com/forms/d/e/1FAIpQLSewhltQOcmkIlE7Wftn0NTVuyEs6Wk8Qpx6ssCAo2BO4oQH0w/viewform)|  --- | 50 KSM| KSM| Shitload of Money  |
-|[Cosmos](https://hub.cosmos.network/master/hub-overview/overview.html#the-atom)|  [Validators](https://hub.cosmos.network/master/validators/overview.html#validators-overview) (Node Runners), [Delegators](https://hub.cosmos.network/master/delegators/delegator-guide-cli.html#delegator-guide-cli) (Passive Staking)| Up to 300 Validators, Top 100 by Stake are chosen, Variable for Delegators| ATOM| Shitload of Money  | 
-|[Zilliqa](https://www.zilliqa.com/staking)|  Currently can only stake through Exchanges| Variable| ZIL| Shitload of Money  |
-|ETH2|  Currently in Testnet | 32 ETH| ETH| Shitload of Money  | 
-
-To avoid penalties for Downtime, you can deploy redundant nodes. However if both nodes are active at the same time, the problem of Double Signing can arise which can lead to significant penalties as it shows a fraudulent behavior. This [article](https://bisontrails.co/double-signing-protection/) from Bison Trails explains the problem well and the protection they offer to avoid it.
-
-
 Formatting examples
 | Command | Description |
 | --- | --- |
