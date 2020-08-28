@@ -48,6 +48,23 @@ The Subsidies will be distributed following the schedule shown below.
   <img width="600" src="https://user-images.githubusercontent.com/68167410/91521843-45c21900-e8be-11ea-83cc-0d26b0a42fc4.png">
 </p>
 
+The estimated Subsidy Rewards ROI are as follows:
+
+**Random Beacon Node**
+
+To participate as a Random Beacon Node Operator, your Minimum Investment is 90,000 KEEP; it is a significant investment and this will reduce the number of participants for this operation. 
+<p align="center">
+  <img width="800" src="https://user-images.githubusercontent.com/68167410/91579173-d4f81c80-e910-11ea-829a-691601799313.png">
+</p>
+
+**ECDSA Node**
+
+To participate as an ECDSA Node Operator, the Minimum Investment should be 150% of the smallest tBTC Minting Unit. Bigger stakes have a higher chance of being selected for Minting.
+
+<p align="center">
+  <img width="900" src="https://user-images.githubusercontent.com/68167410/91579396-27d1d400-e911-11ea-8f7e-63dd67f64788.png">
+</p>
+
 ### Network in full Production
 Fees generated for Minting/Burning while operating the Nodes will lead to an attractive return once the overall volume of transfers achieves full Production levels (up to Market Demand)
 
