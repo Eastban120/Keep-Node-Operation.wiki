@@ -20,7 +20,7 @@ One of the main Value Propositions of Bitcoin is its Censorship Resistance, i.e.
 As the Bitcoin network is not well suite for the Descentralized Finance applications that are being built on Ethereum and other Blockchains, participants want to leverage their BTC position without selling, and therefore swapping to a supply pegged equivalent is enticing. But if this bridge across blockchains is centralized, the Censorship Resistance, Trustless aspects might be lost or are at risk of failure. 
 Keep Network aims to maintain the Censorship Resistant, Descentralized ethos of Bitcoin to the Bridge controlling the tokenization in Ethereum.
 
-There are alternatives to bridge Bitcoin to Ethereum but there are multiple risks associated with those approaches; in particular, with Ren Protocol, it was recently discovered and discussed in [Twitter](https://twitter.com/ChrisBlec/status/1299029947852390406?s=20) that the Management Team controls the Wallet that holds all the Bitcoin, posing a huge risk to the Bitcoin Owners and by extension to the Decentralized Finance ecosystem that uses renBTC as collateral. They issued a document on their [Path to Decentralization](https://medium.com/renproject/renvm-and-the-road-to-decentralisation-72213c3bee3a). It is worth noting that Keep Network starts decentralized from the beginning.
+There are alternatives to bridge Bitcoin to Ethereum but there are multiple risks associated with those approaches; in particular, with Ren Protocol, it was recently discovered and discussed in [Twitter](https://twitter.com/ChrisBlec/status/1299029947852390406?s=20) that the Management Team controls the Wallet that holds all the Bitcoin, posing a huge risk to the Bitcoin Owners and by extension to the Decentralized Finance ecosystem that uses renBTC as collateral; as a result they issued a document on their [Path to Decentralization](https://medium.com/renproject/renvm-and-the-road-to-decentralisation-72213c3bee3a). _It is worth noting that Keep Network starts decentralized from the beginning._
 
 
 ## Strong Return on Investment (ROI)
@@ -30,7 +30,7 @@ There are two main phases for generating strong returns while operating Keep Net
 
 
 ### Network Bootstrapping with Subsidies
-There is a strong [staking reward subsidy](https://keep-network.gitbook.io/staking-documentation/keep-network-staking/staking-reward-subsidy#keep-holders-stakedrop-subsidy) for early participants that help bootstrap the Network
+There is a strong [staking reward subsidy](https://keep-network.gitbook.io/staking-documentation/keep-network-staking/staking-reward-subsidy#keep-holders-stakedrop-subsidy) for early participants that help bootstrap the Network:
 
 |**Total KEEP [Supply](https://etherscan.io/token/0x85eee30c52b0b379b046fb0f85f4f3dc3009afec)**|**1,000,000,000 KEEP**|
 | --- | --- |
@@ -51,7 +51,7 @@ The estimated Subsidy Rewards ROI are as follows:
 
 To participate as a Random Beacon Node Operator, your Minimum Investment is 90,000 KEEP; it is a significant investment and this will reduce the number of participants for this operation. 
 <p align="center">
-  <img width="800" src="https://user-images.githubusercontent.com/68167410/91579173-d4f81c80-e910-11ea-829a-691601799313.png">
+  <img width="800" src="https://user-images.githubusercontent.com/68167410/91620068-83718100-e954-11ea-99f9-6e47559886ad.png">
 </p>
 
 **ECDSA Node**
@@ -59,18 +59,32 @@ To participate as a Random Beacon Node Operator, your Minimum Investment is 90,0
 To participate as an ECDSA Node Operator, the Minimum Investment should be 150% of the smallest tBTC Minting Unit. Bigger stakes have a higher chance of being selected for Minting.
 
 <p align="center">
-  <img width="900" src="https://user-images.githubusercontent.com/68167410/91579396-27d1d400-e911-11ea-8f7e-63dd67f64788.png">
+  <img width="800" src="https://user-images.githubusercontent.com/68167410/91620194-d64b3880-e954-11ea-9c7a-c27717f0d711.png">
 </p>
 
 ### Network in full Production
 Fees generated for Minting/Burning while operating the Nodes will lead to an attractive return once the overall volume of transfers achieves full Production levels (up to Market Demand)
 
+#### ECDSA Node ROI in Full Production
+Below are the results for a Random Beacon Node Operator in several scenarios. The results are attractive if there is high demand for the service.
+<p align="center">
+  <img width="800" src="https://user-images.githubusercontent.com/68167410/91620497-c4b66080-e955-11ea-9025-21ca3a32bdf7.png">
+</p>
 
-Being an early Keep Network Node Operator that helps bootstrapping the network will lead to attractive returns. 
-What about the financial implications of staking in Keep Network? What can you earn for investing in the Node Operation? How does it compare to other investment options?
+#### Random Beacon Node ROI in Full Production
+
+Here are the results for an ECDSA Node Operator in several scenarios. The results are less attractive due to the following facts:
+
+* The high collateral requirements (150% of the Value Transferred)
+* A tBTC minted can be held for up to 6 months, with no accrual of interest during that time. We suggest to add a fee (interest) that accrues linearly with time for the investment, in addition to the fees for minting and burning, to improve return for stakers.
+
+<p align="center">
+  <img width="800" src="https://user-images.githubusercontent.com/68167410/91621001-317e2a80-e957-11ea-8200-a6a1e0a553d7.png">
+</p>
 
 
-**Overview of Staking Alternatives as an Investment**
+# Overview of Staking Alternatives as an Investment
+
 There is no simple, straightforward answer to this financial question, but the following benchmarking analysis of somewhat similar Node Operation options can guide the investment decision, on top of the obvious highlight that staking in Keep Networks will support the most descentralized, censorship resistant Bridge across Bitcoin and Ethereum.
 The Risk / Reward ratio can vary a lot for these options, and the availability to participate for individual investors/node operators varies a lot too.
 
@@ -79,12 +93,12 @@ There are two main alternatives to invest in operating Nodes for Staking purpose
 * Stake to support operation of a Blockchain (e.g. Cosmos, PolkaDot, Kusama, Zilliqa, ETH2, etc.)
 
 
-**Comparison with similar Service (Asset Transfer across Chains)**
+## Comparison with similar Service (Asset Transfer across Chains)
 
 | **Application**| **Technology**|**Staking Requirements**|**Token**|**ROI Expectations**|
 | --- | --- | --- | --- | --- | 
-| tBTC | Random Beacon, ECDSA| Random Beacon: 90,000 KEEP, ECDSA: 150%+ of the Minted BTC| Random Beacon: [KEEP](https://www.coingecko.com/en/coins/keep-network), ECDSA: ETH initially, Later KEEP | [Keep Network Staking Economics](https://keep-network.gitbook.io/staking-documentation/keep-network-staking/staking-reward-subsidy#keep-holders-stakedrop-subsidy) describes the incentives for joining early and getting Stakedrop Subsidies. Keep stakers get preference over ETH stakers. As subsidies are reduced, Service demand should pick up and increase returns based on Fees| 
-|Ren|  Dark Node | 10,000 Nodes Max, 100,000 REN per Node| [REN](https://www.coingecko.com/en/coins/ren)| Big demand for its Service since start in June 2020  | 
+| tBTC | Random Beacon, ECDSA| Random Beacon: 90,000 KEEP, ECDSA: 150%+ of the Minted BTC| Random Beacon: [KEEP](https://www.coingecko.com/en/coins/keep-network), ECDSA: ETH initially, Later KEEP | See above for Key ROI considerations. Very Strong incentives during Stakedrop to participate and bootstrap the Network. | 
+|Ren|  Dark Node | 10,000 Nodes Max, 100,000 REN per Node| [REN](https://www.coingecko.com/en/coins/ren)| Big demand for its Service since start in June 2020. Unclear still on the return   | 
 |ThorChain|  THORNode | 99 Nodes Max, 1 Million+ RUNE per Node| [RUNE](https://www.coingecko.com/en/coins/thorchain)| Initial Investment is very high ($500K+), not well suited for individual investors  |
 
 [Ren Mainnet Statistics](https://mainnet.renproject.io/)
@@ -98,7 +112,8 @@ There are two main alternatives to invest in operating Nodes for Staking purpose
 [Ren Dune Analytics](https://explore.duneanalytics.com/public/dashboards/fIQFhYEWGaBcwXw1M54gBnrALCgUUfi6GgT7gzhL)
 
 
-**Comparison with other Staking Investment Options**
+## Comparison with other Staking Investment Options
+
 | **Application/Blockchain**| **Technology**|**Staking Requirements**|**Token**|**ROI Expectations**|
 | --- | --- | --- | --- | --- | 
 | tBTC | Random Beacon, ECDSA| Random Beacon: 90,000 KEEP, ECDSA: 150%+ of the Minted BTC| Random Beacon: [KEEP](https://www.coingecko.com/en/coins/keep-network), ECDSA: ETH initially, Later KEEP | Shitload of Money| 
