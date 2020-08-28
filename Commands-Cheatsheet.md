@@ -33,8 +33,11 @@ There are two main phases for generating strong returns while operating Keep Net
 
 
 ### Network Bootstrapping with Subsidies
-There is a strong subsidy policy for early participants that help bootstrap the Network
+There is a strong [staking reward subsidy](https://keep-network.gitbook.io/staking-documentation/keep-network-staking/staking-reward-subsidy#keep-holders-stakedrop-subsidy) for early participants that help bootstrap the Network
 
+<p align="center">
+  <img width="800" src="https://user-images.githubusercontent.com/68167410/91521843-45c21900-e8be-11ea-83cc-0d26b0a42fc4.png">
+</p>
 
 ### Network in full Production
 Fees generated for Minting/Burning while operating the Nodes will lead to an attractive return once the overall volume of transfers achieves full Production levels (up to Market Demand)
