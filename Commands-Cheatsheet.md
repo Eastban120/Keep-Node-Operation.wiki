@@ -20,7 +20,8 @@ One of the main Value Propositions of Bitcoin is its Censorship Resistance, i.e.
 As the Bitcoin network is not well suite for the Descentralized Finance applications that are being built on Ethereum and other Blockchains, participants want to leverage their BTC position without selling, and therefore swapping to a supply pegged equivalent is enticing. But if this bridge across blockchains is centralized, the Censorship Resistance, Trustless aspects might be lost or are at risk of failure. 
 Keep Network aims to maintain the Censorship Resistant, Descentralized ethos of Bitcoin to the Bridge controlling the tokenization in Ethereum.
 
-There are alternatives to bridge Bitcoin to Ethereum but there are multiple risks associated with those approaches; in particular, with Ren Protocol, it was recently discovered and discussed in [Twitter](https://twitter.com/ChrisBlec/status/1299029947852390406?s=20) that the Management Team controls the Wallet that holds all the Bitcoin, posing a huge risk to the Bitcoin Owners and by extension to the Decentralized Finance ecosystem that uses renBTC as collateral.
+There are alternatives to bridge Bitcoin to Ethereum but there are multiple risks associated with those approaches; in particular, with Ren Protocol, it was recently discovered and discussed in [Twitter](https://twitter.com/ChrisBlec/status/1299029947852390406?s=20) that the Management Team controls the Wallet that holds all the Bitcoin, posing a huge risk to the Bitcoin Owners and by extension to the Decentralized Finance ecosystem that uses renBTC as collateral. They issued a document on their [Path to Decentralization](https://medium.com/renproject/renvm-and-the-road-to-decentralisation-72213c3bee3a). It is worth noting that Keep Network starts decentralized from the beginning.
+
 <p align="center">
   <img width="300" src="https://user-images.githubusercontent.com/68167410/91499552-396e9980-e887-11ea-886b-f65c60125b42.png">
 </p>
