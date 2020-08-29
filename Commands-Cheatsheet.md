@@ -65,6 +65,8 @@ To participate as an ECDSA Node Operator, the Minimum Investment should be 150% 
 Note that the investment is in ETH or in KEEP and the rewards are in KEEP, so the exchange rate between ETH and KEEP plays into the equation.
 It is unclear how the subsidies are actually being distributed in terms of the minting/burning activity. Higher stakes are more likely to be selected. The scenarios below assume equal stakes per Node which will not be the case for sure, so this is just a guidance of what rewards could be.
 
+The 100 tBTC Cap will be lifted once the network is up and running for a prudent time and no major issues are seen. After that, to earn rewards, it probably will be important to increase the Stake to have more chances of minting tBTC.
+
 <p align="center">
   <img width="800" src="https://user-images.githubusercontent.com/68167410/91620194-d64b3880-e954-11ea-9c7a-c27717f0d711.png">
 </p>
