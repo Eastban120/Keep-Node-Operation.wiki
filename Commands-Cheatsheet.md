@@ -103,7 +103,7 @@ During the Keep Network StakeDrop, the subsidies make it a very strong investmen
 
 There is no simple, straightforward answer to the Opportunity Cost question, i.e. how does staking in Keep Network compare to alternatives. The following benchmarking analysis of somewhat similar Node Operation options can guide the financial investment decision, on top of the obvious highlight that staking in Keep Network will support the most descentralized, censorship resistant Bridge across Bitcoin and Ethereum.
 
-The Risk / Reward ratio can vary a lot for these options, and the availability to participate for individual investors/node operators varies a lot too. Several alternatives are not available directly for individual investors, only indirectly by **delegating **or **nominating **to a pool (**Validators**)
+The Risk / Reward ratio can vary a lot for these options, and the availability to participate for individual investors/node operators varies a lot too. Several alternatives are not available directly for individual investors, only indirectly by **delegating**or **nominating** to a pool (**Validators**)
 
 There are two main alternatives to invest in operating Nodes for Staking purposes:
 * Stake to support a specific application (e.g. tBTC, RenBTC, ThorChain)
