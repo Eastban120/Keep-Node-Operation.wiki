@@ -51,7 +51,7 @@ The estimated Subsidy Rewards ROI are as follows:
 
 To participate as a Random Beacon Node Operator, your Minimum Investment is 90,000 KEEP; it is a significant investment and this will reduce the number of participants for this operation. 
 
-We define two scenarios, depending on the number of Nodes that participate. It is difficult to estimate how many nodes will be on Mainnet, but based on the high initial investement, it is likely that the actual number of participants fall somewhere in between.
+We define two scenarios, depending on the number of Nodes that participate. It is difficult to estimate how many nodes will be on Mainnet, but based on the high initial investement, it is likely that the actual number of participants fall somewhere in between 10 and 200 Nodes.
 Note that the investment is in KEEP and the rewards are in KEEP.
 
 <p align="center">
