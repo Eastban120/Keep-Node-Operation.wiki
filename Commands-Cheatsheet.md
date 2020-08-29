@@ -52,6 +52,8 @@ The estimated Subsidy Rewards ROI are as follows:
 To participate as a Random Beacon Node Operator, your Minimum Investment is 90,000 KEEP; it is a significant investment and this will reduce the number of participants for this operation. 
 
 We define two scenarios, depending on the number of Nodes that participate. It is difficult to estimate how many nodes will be on Mainnet, but based on the high initial investement, it is likely that the actual number of participants fall somewhere in between.
+Note that the investment is in KEEP and the rewards are in KEEP.
+
 <p align="center">
   <img width="800" src="https://user-images.githubusercontent.com/68167410/91620068-83718100-e954-11ea-99f9-6e47559886ad.png">
 </p>
@@ -59,6 +61,8 @@ We define two scenarios, depending on the number of Nodes that participate. It i
 **ECDSA Node**
 
 To participate as an ECDSA Node Operator, the Minimum Investment should be 150% of the smallest tBTC Minting Unit. Bigger stakes have a higher chance of being selected for Minting. The barrier to entry is much lower as with the Random Beacon Node and there should be a bigger number of Nodes that participate.
+Note that the investment is in ETH or in KEEP and the rewards are in KEEP, so the exchange rate between ETH and KEEP plays into the equation.
+It is unclear how the subsidies are actually being distributed in terms of the minting/burning activity. Higher stakes are more likely to be selected. The scenarios below assume equal stakes per Node which will not be the case for sure, so this is just a guidance of what rewards could be.
 
 <p align="center">
   <img width="800" src="https://user-images.githubusercontent.com/68167410/91620194-d64b3880-e954-11ea-9c7a-c27717f0d711.png">
@@ -67,13 +71,15 @@ To participate as an ECDSA Node Operator, the Minimum Investment should be 150% 
 ### Network in full Production
 Fees generated for Minting/Burning while operating the Nodes will lead to an attractive return once the overall volume of transfers achieves full Production levels (up to Market Demand)
 
-#### ECDSA Node ROI in Full Production
+#### Random Beacon Node ROI in Full Production
+
 Below are the results for a Random Beacon Node Operator in several scenarios. The results are attractive if there is high demand for the service.
+It is still to be defined what the actual Fee for the Service will be. 
 <p align="center">
   <img width="800" src="https://user-images.githubusercontent.com/68167410/91620497-c4b66080-e955-11ea-9025-21ca3a32bdf7.png">
 </p>
 
-#### Random Beacon Node ROI in Full Production
+#### ECDSA Node ROI in Full Production
 
 Here are the results for an ECDSA Node Operator in several scenarios. The results are less attractive due to the following facts:
 
