@@ -61,6 +61,7 @@ Note that the investment is in KEEP and the rewards are in KEEP.
 **ECDSA Node**
 
 To participate as an ECDSA Node Operator, the Minimum Investment should be 150% of the smallest tBTC Minting Unit. Bigger stakes have a higher chance of being selected for Minting. The barrier to entry is much lower as with the Random Beacon Node and there should be a bigger number of Nodes that participate.
+
 Note that the investment is in ETH or in KEEP and the rewards are in KEEP, so the exchange rate between ETH and KEEP plays into the equation.
 It is unclear how the subsidies are actually being distributed in terms of the minting/burning activity. Higher stakes are more likely to be selected. The scenarios below assume equal stakes per Node which will not be the case for sure, so this is just a guidance of what rewards could be.
 
@@ -74,6 +75,7 @@ Fees generated for Minting/Burning while operating the Nodes will lead to an att
 #### Random Beacon Node ROI in Full Production
 
 Below are the results for a Random Beacon Node Operator in several scenarios. The results are attractive if there is high demand for the service.
+
 It is still to be defined what the actual Fee for the Service will be. In the [Random Beacon Staking Rewards][(https://keep-network.gitbook.io/staking-documentation/keep-network-staking/keep-and-tbtc-staking-rewards#random-beacon-rewards) document it indicates that Fees could be between $10 and $50 per transaction, so we use both scenarios.
 <p align="center">
   <img width="800" src="https://user-images.githubusercontent.com/68167410/91620497-c4b66080-e955-11ea-9025-21ca3a32bdf7.png">
@@ -81,7 +83,9 @@ It is still to be defined what the actual Fee for the Service will be. In the [R
 
 #### ECDSA Node ROI in Full Production
 
-Here are the results for an ECDSA Node Operator in several scenarios. The results are less attractive due to the following facts:
+Here are the results for an ECDSA Node Operator in several scenarios. It is still to be defined what the actual Fee for the Service will be. In the [ECDSA Node Staking Rewards][(https://keep-network.gitbook.io/staking-documentation/keep-network-staking/keep-and-tbtc-staking-rewards#t-ecdsa-tbtc-rewards) document it indicates that Fees start at 5bps (Basis Points), that means 0.05% of the Value Transferred.
+
+The results are less attractive due to the following facts:
 
 * The high collateral requirements (150% of the Value Transferred)
 * A tBTC minted can be held for up to 6 months, with no accrual of interest during that time. We suggest to add a fee (interest) that accrues linearly with time for the investment, in addition to the fees for minting and burning, to improve return for stakers.
@@ -93,8 +97,11 @@ Here are the results for an ECDSA Node Operator in several scenarios. The result
 
 # Overview of Staking Alternatives as an Investment
 
-There is no simple, straightforward answer to this financial question, but the following benchmarking analysis of somewhat similar Node Operation options can guide the investment decision, on top of the obvious highlight that staking in Keep Networks will support the most descentralized, censorship resistant Bridge across Bitcoin and Ethereum.
-The Risk / Reward ratio can vary a lot for these options, and the availability to participate for individual investors/node operators varies a lot too.
+During the Keep Network StakeDrop, the subsidies make it a very strong investment. At Full Production with no Subsidies returns will depend on several elements, mainly Transaction Volume, Fees and Collateral Requirement Changes (if any).
+
+There is no simple, straightforward answer to the Opportunity Cost question, i.e. how does staking in Keep Network compare to alternatives. The following benchmarking analysis of somewhat similar Node Operation options can guide the financial investment decision, on top of the obvious highlight that staking in Keep Network will support the most descentralized, censorship resistant Bridge across Bitcoin and Ethereum.
+
+The Risk / Reward ratio can vary a lot for these options, and the availability to participate for individual investors/node operators varies a lot too. Several alternatives are not available directly for individual investors, only indirectly by **delegating **or **nominating **to a pool (**Validators**)
 
 There are two main alternatives to invest in operating Nodes for Staking purposes:
 * Stake to support a specific application (e.g. tBTC, RenBTC, ThorChain)
