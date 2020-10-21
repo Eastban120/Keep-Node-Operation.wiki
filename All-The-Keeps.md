@@ -24,6 +24,11 @@ Each deposit has a state :
 
 Each deposit contract has its own details page :
 
+<p align="center">
+  <img width="450" src="https://user-images.githubusercontent.com/68087535/96794203-2930f180-13d4-11eb-86b3-7bac67569ab2.png">
+</p>
+
+
 - Deposit created
 - Signers have provided a Bitcoin address to receive the funds
 - Bitcoin address provided
