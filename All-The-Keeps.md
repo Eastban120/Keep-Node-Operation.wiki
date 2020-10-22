@@ -1,6 +1,7 @@
 # Intro
-Pythonmetaclass developed an exceptional useful tool : [All The Keeps](https://allthekeeps.com/deposits)
-The Idea
+Pythonmetaclass developed an exceptional useful tool : [All The Keeps](https://allthekeeps.com/deposits).
+
+### The Idea
 Provide insight into the workings of the Keep and tBTC systems - deposits, redemptions, who bonds for what, governance actions, etc. 
 
 # Deposits
