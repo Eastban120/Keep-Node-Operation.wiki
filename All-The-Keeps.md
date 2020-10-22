@@ -1,8 +1,58 @@
-# Intro
-Pythonmetaclass developed an exceptional useful tool : [All The Keeps](https://allthekeeps.com/deposits).
+# Main Objective of Site and Documentation
+**Site**: Provide insight into the workings of the Keep and tBTC systems - deposits, redemptions, who bonds for what, governance actions, etc. 
 
-### The Idea
-Provide insight into the workings of the Keep and tBTC systems - deposits, redemptions, who bonds for what, governance actions, etc. 
+**Documentation**: how to use the information to support the most common workflows and functions associated with the Keep Network
+
+# Intro
+The tBTC Network has three main participants:
+
+**Random Beacon Node Operator**: to randomly create groups of Signers for New Keeps, which hold the Private Key that stores the supplied Bitcoin
+
+**ECDSA Node Operator**: to sign Keeps and support the BTC -> tBTC Supply Peg with staked KEEP tokens and bonded ETH
+
+**tBTC Network User (Minter/Redeemer)**: Moves Bitcoin <-> Ethereum
+
+Pythonmetaclass developed an exceptionally useful tool to support mainly the Operation of the Nodes: [All The Keeps](https://allthekeeps.com/deposits).
+
+It can also be used by the Network User, but that would be less likely, as this technical information is less relevant for the end user.
+
+
+# Workflows supported by All The Keeps
+
+**ECDSA Node Operator Management**
+
+As an ECDSA Node Operator you need to understand and monitor your participation in the Network
+* Keeps signed by your Operator
+* Collateralization Ratio of each Deposit guaranteed by your Operator
+* Redeem Deposit if below Liquidation Ratio
+
+**Random Beacon Node Operator Management**
+
+As a Random Beacon Operator you need to understand and monitor your participation in the Network
+* Keeps signed by your Operator
+
+**Deposits Tracking**
+
+As a Depositor/Redeemer of TBTC in the Keep Network you need to understand:
+* Status of your Deposit, both in the Bitcoin Chain as well as in the Ethereum Chain
+
+
+# ECDSA Node Operator Management
+Your Operator may be selected by the Random Beacon to participate as a signer in a Keep to hold a deposit of Bitcoin and mint TBTC.
+The Deposit Status will be tracked in the [Deposits Page](https://allthekeeps.com/deposits)
+A Deposit can have the following Statuses (**==> explain what each status means**):
+* Awaiting Withdrawal Signature
+* Awaiting Funding Proof
+* Awaiting Withdrawal Proof
+* Funding Timeout
+* Active
+* Redeemed
+* Liquidated
+* Signer Setup Failed
+
+
+The initial Collateralization Ratio 
+
 
 # Deposits
 
