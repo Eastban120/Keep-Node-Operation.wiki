@@ -39,8 +39,14 @@ As a Depositor/Redeemer of TBTC in the Keep Network you need to understand:
 
 # ECDSA Node Operator Management
 Your Operator may be selected by the Random Beacon to participate as a signer in a Keep to hold a deposit of Bitcoin and mint TBTC.
+
+To monitor Deposits signed by your Operator, go to the [Operators](https://allthekeeps.com/operators) page.
+In this page you can see all the active Operators, with 
+
+Here you access the same information as before, filtered for your Operator Address. It also includes 
+
 The Deposit Status will be tracked in the [Deposits Page](https://allthekeeps.com/deposits)
-A Deposit can have the following Statuses (**==> explain what each status means**):
+A Deposit can have the following Statuses (**==> explain what each status means, timeouts**):
 * Awaiting Withdrawal Signature
 * Awaiting Funding Proof
 * Awaiting Withdrawal Proof
@@ -49,9 +55,7 @@ A Deposit can have the following Statuses (**==> explain what each status means*
 * Redeemed
 * Liquidated
 * Signer Setup Failed
-
-
-The initial Collateralization Ratio 
+By clicking on the Deposit contract link (==>pic of link) you get a detailed log (history) for each deposit
 
 
 # Deposits
