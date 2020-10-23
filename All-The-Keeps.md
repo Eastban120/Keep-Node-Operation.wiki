@@ -14,7 +14,6 @@ The tBTC Network has three main participants:
 
 Pythonmetaclass developed an exceptionally useful tool to support mainly the Operation of the Nodes: [All The Keeps](https://allthekeeps.com/deposits).
 
-It can also be used by the Network User, but that would be less likely, as this technical information is less relevant for the end user.
 
 
 # Workflows supported by All The Keeps
