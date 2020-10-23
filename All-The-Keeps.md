@@ -69,15 +69,24 @@ Each DEPOSIT is a simple State Machine
 ## Deposit Flow
 
 `START`
-Deposit does not exist yet
+- Deposit does not exist yet
 
-`AWAITING_SIGNER_SETUP`
+`AWAITING_SIGNER_SETUP` -> **Awaiting Signer Setup**
 - The funder has placed a bond, and requested a signing group
 - The Keep contracts must select a signing group or return failure
+- If failed:
 
-`AWAITING_BTC_FUNDING_PROOF`
+`FAILED SETUP` -> **Signer Setup Failed**
+- Failed Setup because of timeout.
+
+`AWAITING_BTC_FUNDING_PROOF` -> **Awaiting Funding Proof**
 - A signing group has been formed, and their public key hash returned
 - The funder MUST return a SPV proof of funding before a timeout
+- If timed out:
+
+`FAILED_SETUP` -> **Funding Timeout**
+- Failed becaus its funder has failed to submit a funding proof in time
+
 
 `FRAUD_AWAITING_BTC_FUNDING_PROOF`
 - Signing group fraud has been detected before the funding proof has been provided
@@ -86,8 +95,7 @@ Deposit does not exist yet
 - If the timeout elapses, signer bonds will be partially slashed and then returned.
 
 NOTE: the timeout on this state should be relatively short. We want to make it risky for a depositor who has not already funded when this state is entered to fund in order after this state is entered in order to try to receive the full signer bond amount
-`FAILED SETUP`
-- Failed Setup because of timeout.
+
 
 
 `ACTIVE`
