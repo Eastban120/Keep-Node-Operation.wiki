@@ -59,6 +59,54 @@ A Deposit can have the following Statuses (**==> explain what each status means,
 
 By clicking on the Deposit contract link (==>pic of link) you get a detailed log (history) for each deposit
 
+# States
+Each DEPOSIT is a simple State Machine
+
+<p align="center">
+  <img width="500" src="https://docs.keep.network/tbtc/img/generated/deposit-state-machine.png">
+</p>
+
+## Deposit Flow
+
+`START`
+Deposit does not exist yet
+
+`AWAITING_SIGNER_SETUP`
+- The funder has placed a bond, and requested a signing group
+- The Keep contracts must select a signing group or return failure
+
+`AWAITING_BTC_FUNDING_PROOF`
+- A signing group has been formed, and their public key hash returned
+- The funder MUST return a SPV proof of funding before a timeout
+
+`FRAUD_AWAITING_BTC_FUNDING_PROOF`
+- Signing group fraud has been detected before the funding proof has been provided
+- Signers bonds are seized when this state is entered.
+- If the funder can provide a funding proof in a reasonable amount of time, then they will receive the singer bonds
+- If the timeout elapses, signer bonds will be partially slashed and then returned.
+
+NOTE: the timeout on this state should be relatively short. We want to make it risky for a depositor who has not already funded when this state is entered to fund in order after this state is entered in order to try to receive the full signer bond amount
+`FAILED SETUP`
+- Failed Setup because of timeout.
+
+
+`ACTIVE`
+- TBTC is minted and active.
+
+## Redemption Flow
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 # Deposits
 
