@@ -4,7 +4,8 @@
 **Documentation**: how to use the information to support the most common workflows and functions associated with the Keep Network
 
 # Intro
-You can find details about most aspects related to the tBTC Network in this [Document](https://estebank97.github.io/Keep-Node-Docs/#/)
+You can find details about most aspects related to the tBTC Network in this [Keep Network Document](https://estebank97.github.io/Keep-Node-Docs/#/).
+
 This document describes how to use the information from [AllTheKeeps](https://allthekeeps.com) site the to support the most common workflows and functions associated with the tBTC Network for the main participants listed below.
 
 The tBTC Network has three main participants:
