@@ -4,6 +4,9 @@
 **Documentation**: how to use the information to support the most common workflows and functions associated with the Keep Network
 
 # Intro
+You can find details about most aspects related to the tBTC Network in this (Document)[https://estebank97.github.io/Keep-Node-Docs/#/]
+This document describes how to use the information from (AllTheKeeps)[https://allthekeeps.com] site the to support the most common workflows and functions associated with the tBTC Network for the main participants listed below.
+
 The tBTC Network has three main participants:
 
 **Random Beacon Node Operator**: to randomly create groups of Signers for New Keeps, which hold the Private Key that stores the supplied Bitcoin
@@ -11,9 +14,6 @@ The tBTC Network has three main participants:
 **ECDSA Node Operator**: to sign Keeps and support the BTC -> tBTC Supply Peg with staked KEEP tokens and bonded ETH
 
 **tBTC Network User (Minter/Redeemer)**: Moves Bitcoin <-> Ethereum
-
-Pythonmetaclass developed an exceptionally useful tool to support mainly the Operation of the Nodes: [All The Keeps](https://allthekeeps.com/deposits).
-
 
 
 # Workflows supported by All The Keeps
