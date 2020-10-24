@@ -171,3 +171,18 @@ Each deposit contract has its own details page :
 - Redemption Requested
 - Signers provided a redemption signature
 - The signers provided a signature for the redemption Bitcoin transaction.
+
+
+# Liquidation Workflow
+If the collateralization of a deposit falls below the 125% level the deposit enters gets a courtesy call (new state of the Deposit). In this new state, a windows of 6 hours starts, that allows you to Redeem this deposit and avoid Liquidation. After 6 hours in this state, a Liquidator can liquidate it and the Operator nodes associated to this Deposit will lose funds.
+The methods to get this call are:
+*  
+
+ou have 6 hours to act, to avoid liquidation and a loss of your bond (???)
+
+You need to acquire or should already have TBTC in the amount of the deposit. You will use this to redeem the undercollateralized deposit. 
+
+Select the Deposit and go to the Deposit Details page
+
+
+Click the Redeem button and start the Redeem Operation using the acquired TBTC. This will avoid the Liquidation and any further exposure to this Deposit
