@@ -42,28 +42,38 @@ Your Operator may be selected by the Random Beacon to participate as a signer in
 
 To monitor Deposits signed by your Operator, go to the [Operators](https://allthekeeps.com/operators) page.
 Here you can see all the active Operators, and selecting an Address, you can see all activity for that Operator. The two main tabs are:
-* Keeps: a list of all Keeps signed by your Operator, in any state. The address shown is the Deposit address.
+* Keeps: a list of all Keeps signed by your Operator, in any state. The address shown for a Keep is the Deposit address.
 * Beacon Groups: a list of all the Random Beacon Groups in which your Operator participated. The groups are tracked by names (e.g. silver tapir) here to make it easy to understand if groups are different or the same (vs. an Address)
 
-The Deposit Status will be tracked in the [Deposits Page](https://allthekeeps.com/deposits)
 A Deposit can have the following Statuses during the Deposit and Redeem Phases(**==> explain what each status means, timeouts**):
 
-Deposit
+Deposit States
 * Awaiting Signer Setup
 * Signer Setup Failed
 * Awaiting Funding
 * Awaiting Funding Proof
 * Funding Timeout
 
-Redeem
+Active State
+* Active
+
+Redeem States
 * Awaiting Withdrawal Signature
 * Awaiting Withdrawal Proof
-* Active
+* Redemption Time Out
 * Redeemed
+* Courtesy Call (???)
+* Liquidation in Progress (???)
 * Liquidated
 
+You need to monitor and take action when a deposit enters any of three states
+## Courtesy Call (Pre-Liquidation)
+At the first threshold of 125% for the ETH/BTC ratio, a deposit enters pre-liquidation, also referred to as “courtesy call”. In this state, a deposit can be redeemed by anyone, even if the deposit is locked (see the sections on redemption and minting for more). Pre-liquidation indicates that the signers _**should close the deposit**_ or face forced liquidation after a pre-liquidation period. If the deposit is not closed within 6 hours, or if the deposit collateral falls below 110% collateralization, liquidation will follow. This gives each signer an incentive to close the position before it becomes severely undercollateralized. Alternatively, if the ETHBTC ratio recovers such that the deposit becomes at least 125% collateralized during the 6 hours, the deposit is safe and is moved away from the pre-liquidation state.
 
-By clicking on the Deposit contract link (==>pic of link) you get a detailed log (history) for each deposit
+## "Awaiting Funding Proof"
+
+
+## "Awaiting Withdrawal Proof"
 
 # States
 Each DEPOSIT is a simple State Machine
