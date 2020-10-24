@@ -32,14 +32,18 @@ As a Random Beacon Operator you need to understand and monitor your participatio
 As a Depositor/Redeemer of TBTC in the Keep Network you need to understand:
 * Status of your Deposit, both in the Bitcoin Chain as well as in the Ethereum Chain
 
+**tBTC System Governance Tracking**
+
+It shows the main variables of the tBTC System Governance (BTC lot sizes, ETH/BTC ratio, etc.)
+
 
 # ECDSA Node Operator Management
 Your Operator may be selected by the Random Beacon to participate as a signer in a Keep to hold a deposit of Bitcoin and mint TBTC.
 
 To monitor Deposits signed by your Operator, go to the [Operators](https://allthekeeps.com/operators) page.
-In this page you can see all the active Operators, with 
-
-Here you access the same information as before, filtered for your Operator Address. It also includes 
+Here you can see all the active Operators, and selecting an Address, you can see all activity for that Operator. The two main tabs are:
+* Keeps: a list of all Keeps signed by your Operator, in any state
+* Beacon Groups: a list of all the Random Beacon Groups in which your Operator participated. The groups are tracked by names (e.g. silver tapir) here to make it easy to understand if groups are different or the same (vs. an Address)
 
 The Deposit Status will be tracked in the [Deposits Page](https://allthekeeps.com/deposits)
 A Deposit can have the following Statuses during the Deposit and Redeem Phases(**==> explain what each status means, timeouts**):
