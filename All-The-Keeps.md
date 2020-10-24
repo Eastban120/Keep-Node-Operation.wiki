@@ -186,3 +186,11 @@ Select the Deposit and go to the Deposit Details page
 
 
 Click the Redeem button and start the Redeem Operation using the acquired TBTC. This will avoid the Liquidation and any further exposure to this Deposit
+
+## Pre-liquidation: a courtesy call
+At the first threshold of 125%, a deposit enters pre-liquidation, also referred to as “courtesy call”. In this state, a deposit can be redeemed by anyone, even if the deposit is locked (see the sections on redemption and minting for more). Pre-liquidation indicates that the signers should close the deposit or face forced liquidation after a pre-liquidation period. If the deposit is not closed within 6 hours, or if the deposit collateral falls below 110% collateralization, liquidation will follow. This gives each signer an incentive to close the position before it becomes severely undercollateralized. Alternatively, if the ETHBTC ratio recovers such that the deposit becomes at least 125% collateralized during the 6 hours, the deposit is safe and is moved away from the pre-liquidation state.
+
+## "Awaiting Funding Proof"
+
+
+## "Awaiting Withdrawal Proof"
