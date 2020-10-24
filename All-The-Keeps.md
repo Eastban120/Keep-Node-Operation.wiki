@@ -1,10 +1,11 @@
-# Main Objective of Site and Documentation
+# Intro
+
 **Site**: Provide insight into the workings of the Keep and tBTC systems - deposits, redemptions, who bonds for what, governance actions, etc. 
 
 **Documentation**: how to use the information to support the most common workflows and functions associated with the Keep Network
 
-# Intro
-You can find details about most aspects related to the tBTC Network in this [Keep Network Document](https://estebank97.github.io/Keep-Node-Docs/#/).
+
+You can find details about most aspects related to the tBTC Network in this [Keep Network Documentation Site](https://estebank97.github.io/Keep-Node-Docs/#/).
 
 This document describes how to use the information from [AllTheKeeps](https://allthekeeps.com) site the to support the most common workflows and functions associated with the tBTC Network for the main participants listed below.
 
