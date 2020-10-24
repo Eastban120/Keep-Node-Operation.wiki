@@ -1,17 +1,17 @@
 # Intro
 
-This document describes how to use the information from [AllTheKeeps](https://allthekeeps.com) site to support the most common workflows and functions associated with the tBTC Network for the main participants listed below. It shows the up to date detailed information about the activitiy and actors (deposits, redemptions, Operators) of the tBTC system.
+This document describes how to use the information from [AllTheKeeps](https://allthekeeps.com) site to support the most common workflows and functions associated with the tBTC Network for the main participants listed below. It shows the up to date detailed information about the activitiy (deposits, redemptions) and Network Operators of the tBTC system.
 
 You can find details about most aspects (Purpose, Economics, Node Set Up and Operation, etc) related to the tBTC Network in this [Keep Network Documentation Site](https://estebank97.github.io/Keep-Node-Docs/#/).
 
 
 The tBTC Network has three main participants:
 
-**Random Beacon Node Operator**: to randomly create groups of Signers for New Keeps, which hold the Private Key that stores the supplied Bitcoin
+**Random Beacon Node Operators**: randomly create groups of Signers for New Keeps, which hold the Private Key that store the supplied Bitcoin
 
-**ECDSA Node Operator**: to sign Keeps and support the BTC -> tBTC Supply Peg with staked KEEP tokens and bonded ETH
+**ECDSA Node Operators**: sign Keeps and support the BTC -> tBTC Supply Peg with staked KEEP tokens and bonded ETH
 
-**tBTC Network User (Minter/Redeemer)**: Moves Bitcoin <-> Ethereum
+**tBTC Network Users (Minter/Redeemer)**: Move Bitcoin <-> Ethereum
 
 
 # Workflows supported by All The Keeps
@@ -19,9 +19,8 @@ The tBTC Network has three main participants:
 **ECDSA Node Operator Management**
 
 As an ECDSA Node Operator you need to understand and monitor your participation in the Network
-* Keeps signed by your Operator
-* Collateralization Ratio of each Deposit guaranteed by your Operator
-* Redeem Deposit if below Liquidation Ratio
+* Keeps signed by your Operator: this will determine the Fees and Rewards that you will be entitled to, and also the Risk you are exposed to.
+* Collateralization Ratio of each Deposit guaranteed by your Operator: Undercollateralization will lead to Liquidation and loss of bonds. You should redeem Deposit to avoid Liquidation
 
 **Random Beacon Node Operator Management**
 
