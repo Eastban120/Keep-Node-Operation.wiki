@@ -45,19 +45,19 @@ Here you can see all the active Operators, and selecting an Address, you can see
 * Keeps: a list of all Keeps signed by your Operator, in any state. The address shown for a Keep is the Deposit address.
 * Beacon Groups: a list of all the Random Beacon Groups in which your Operator participated. The groups are tracked by names (e.g. silver tapir) here to make it easy to understand if groups are different or the same (vs. an Address)
 
-A Deposit can have the following Statuses during the Deposit and Redeem Phases(**==> explain what each status means, timeouts**):
+A Deposit can have the following Statuses during the Deposit, Active and Redeem Phases. Details can be found in the section below.
 
-Deposit States
+_Deposit States_
 * Awaiting Signer Setup
 * Signer Setup Failed
 * Awaiting Funding
 * Awaiting Funding Proof
 * Funding Timeout
 
-Active State
+_Active State_
 * Active
 
-Redeem States
+_Redeem States_
 * Awaiting Withdrawal Signature
 * Awaiting Withdrawal Proof
 * Redemption Time Out
@@ -66,16 +66,32 @@ Redeem States
 * Liquidation in Progress (???)
 * Liquidated
 
-You need to monitor and take action when a deposit enters any of three states
+_You need to monitor and take action when a deposit enters any of the following three states_
+
+## Awaiting Funding Proof
+Sometimes this is created by latencies in the BTC network that are higher than the tBTC system defined time outs.
+This is being worked out in a later release of the tBTC system. Current solution is to contact the Keep Team in Discord.
+**The risk for the User here are losing the tBTC Fees for starting the Process and for the Node Operator is the lost Ethereum Transaction Fee???**
+
+
 ## Courtesy Call (Pre-Liquidation)
+### Description of problem
 At the first threshold of 125% for the ETH/BTC ratio, a deposit enters pre-liquidation, also referred to as “courtesy call”. In this state, a deposit can be redeemed by anyone, even if the deposit is locked (see the sections on redemption and minting for more). Pre-liquidation indicates that the signers _**should close the deposit**_ or face forced liquidation after a pre-liquidation period. If the deposit is not closed within 6 hours, or if the deposit collateral falls below 110% collateralization, liquidation will follow. This gives each signer an incentive to close the position before it becomes severely undercollateralized. Alternatively, if the ETHBTC ratio recovers such that the deposit becomes at least 125% collateralized during the 6 hours, the deposit is safe and is moved away from the pre-liquidation state.
 
-## "Awaiting Funding Proof"
+### Workflow to avoid Liquidation
+You need to close the deposit at risk: 
+* Acquire TBTC in the amount of the deposit. You will use this to redeem the undercollateralized deposit. 
+* Start the Redemption from Deposit Details Page and click the "Redeem" Button. This will take you to the tBTC Dapp to finish the process
+
+## Awaiting Withdrawal Proof
+Sometimes this is created by latencies in the BTC network that are higher than the tBTC system defined time outs.
+This is being worked out in a later release of the tBTC system. Current solution is to contact the Keep Team in Discord.
+**The risk for the User here are losing the tBTC Fees for starting the Process and for the Node Operator is the lost Ethereum Bond???**
 
 
-## "Awaiting Withdrawal Proof"
 
-# States
+
+# Appendix: Deposit States details
 Each DEPOSIT is a simple State Machine
 
 <p align="center">
@@ -183,24 +199,3 @@ Each deposit contract has its own details page :
 - The signers provided a signature for the redemption Bitcoin transaction.
 
 
-# Liquidation Workflow
-If the collateralization of a deposit falls below the 125% level the deposit enters gets a courtesy call (new state of the Deposit). In this new state, a windows of 6 hours starts, that allows you to Redeem this deposit and avoid Liquidation. After 6 hours in this state, a Liquidator can liquidate it and the Operator nodes associated to this Deposit will lose funds.
-The methods to get this call are:
-*  
-
-ou have 6 hours to act, to avoid liquidation and a loss of your bond (???)
-
-You need to acquire or should already have TBTC in the amount of the deposit. You will use this to redeem the undercollateralized deposit. 
-
-Select the Deposit and go to the Deposit Details page
-
-
-Click the Redeem button and start the Redeem Operation using the acquired TBTC. This will avoid the Liquidation and any further exposure to this Deposit
-
-## Pre-liquidation: a courtesy call
-At the first threshold of 125%, a deposit enters pre-liquidation, also referred to as “courtesy call”. In this state, a deposit can be redeemed by anyone, even if the deposit is locked (see the sections on redemption and minting for more). Pre-liquidation indicates that the signers should close the deposit or face forced liquidation after a pre-liquidation period. If the deposit is not closed within 6 hours, or if the deposit collateral falls below 110% collateralization, liquidation will follow. This gives each signer an incentive to close the position before it becomes severely undercollateralized. Alternatively, if the ETHBTC ratio recovers such that the deposit becomes at least 125% collateralized during the 6 hours, the deposit is safe and is moved away from the pre-liquidation state.
-
-## "Awaiting Funding Proof"
-
-
-## "Awaiting Withdrawal Proof"
