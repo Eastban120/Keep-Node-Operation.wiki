@@ -46,16 +46,22 @@ In this page you can see all the active Operators, with
 Here you access the same information as before, filtered for your Operator Address. It also includes 
 
 The Deposit Status will be tracked in the [Deposits Page](https://allthekeeps.com/deposits)
-A Deposit can have the following Statuses (**==> explain what each status means, timeouts**):
+A Deposit can have the following Statuses during the Deposit and Redeem Phases(**==> explain what each status means, timeouts**):
 
-* Awaiting Withdrawal Signature
+Deposit
+* Awaiting Signer Setup
+* Signer Setup Failed
+* Awaiting Funding
 * Awaiting Funding Proof
-* Awaiting Withdrawal Proof
 * Funding Timeout
+
+Redeem
+* Awaiting Withdrawal Signature
+* Awaiting Withdrawal Proof
 * Active
 * Redeemed
 * Liquidated
-* Signer Setup Failed
+
 
 By clicking on the Deposit contract link (==>pic of link) you get a detailed log (history) for each deposit
 
