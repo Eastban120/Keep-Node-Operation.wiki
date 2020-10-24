@@ -36,6 +36,7 @@ As a Depositor/Redeemer of TBTC in the Keep Network you need to understand:
 
 Understand and track the main variables of the tBTC System Governance (BTC lot sizes, ETH/BTC ratio, etc.)
 
+The first workflow (ECDSA Node Operator Management) is the most important for a Node Operator as you need to take actions to protect your investment. The other workflows are for monitoring and informational purposes only, no actions are required.
 
 # ECDSA Node Operator Management
 Your Operator may be selected by the Random Beacon to participate as a signer in a Keep to hold a deposit of Bitcoin and mint TBTC.
