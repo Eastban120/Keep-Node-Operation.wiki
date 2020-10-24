@@ -103,7 +103,23 @@ NOTE: the timeout on this state should be relatively short. We want to make it r
 
 ## Redemption Flow
 
+States
+`AWAITING_WITHDRAWAL_SIGNATURE`
+- A redemption has been initiated
+- The signers MUST sign a digest
+- The signers may return the signature for verification
+NOTE: there is a disincentive to return a signature, as the caller must pay for ecrecover gas and storage slot updates (to transition states).
 
+`AWAITING_WITHDRAWAL_PROOF`
+- The signers has returned a valid signature on the message
+- The signers MUST provide a settlement proof
+
+`LIQUIDATION_IN_PROGRESS`
+
+- via an ECDSA or BTC fraud proof
+- via a state timeout
+
+`REDEEMED`
 
 
 
