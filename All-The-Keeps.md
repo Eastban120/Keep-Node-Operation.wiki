@@ -18,13 +18,13 @@ The tBTC Network has three main participants:
 
 **ECDSA Node Operator Management**
 
-As an ECDSA Node Operator you need to understand and monitor your participation in the Network
+As an ECDSA Node Operator you need to understand and monitor your participation in the Network:
 * Keeps signed by your Operator: this will determine the Fees and Rewards that you will be entitled to, and also the Risk you are exposed to.
-* Collateralization Ratio of each Deposit guaranteed by your Operator: Undercollateralization will lead to Liquidation and loss of bonds. You should redeem Deposit to avoid Liquidation
+* Collateralization Ratio of each Deposit guaranteed by your Operator: Undercollateralization will lead to Liquidation and loss of bonds. You should redeem that Deposit to avoid Liquidation
 
 **Random Beacon Node Operator Management**
 
-As a Random Beacon Operator you need to understand and monitor your participation in the Network
+As a Random Beacon Operator you need to understand and monitor your participation in the Network: 
 * Keeps signed by your Operator
 
 **Deposits Tracking**
@@ -34,7 +34,7 @@ As a Depositor/Redeemer of TBTC in the Keep Network you need to understand:
 
 **tBTC System Governance Tracking**
 
-It shows the main variables of the tBTC System Governance (BTC lot sizes, ETH/BTC ratio, etc.)
+Understand and track the main variables of the tBTC System Governance (BTC lot sizes, ETH/BTC ratio, etc.)
 
 
 # ECDSA Node Operator Management
@@ -42,7 +42,7 @@ Your Operator may be selected by the Random Beacon to participate as a signer in
 
 To monitor Deposits signed by your Operator, go to the [Operators](https://allthekeeps.com/operators) page.
 Here you can see all the active Operators, and selecting an Address, you can see all activity for that Operator. The two main tabs are:
-* Keeps: a list of all Keeps signed by your Operator, in any state
+* Keeps: a list of all Keeps signed by your Operator, in any state. The address shown is the Deposit address.
 * Beacon Groups: a list of all the Random Beacon Groups in which your Operator participated. The groups are tracked by names (e.g. silver tapir) here to make it easy to understand if groups are different or the same (vs. an Address)
 
 The Deposit Status will be tracked in the [Deposits Page](https://allthekeeps.com/deposits)
