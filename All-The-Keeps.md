@@ -83,7 +83,7 @@ At the first threshold of 125% for the ETH/BTC ratio, a deposit enters pre-liqui
 _Workflow to avoid Liquidation_
 
 You need to close the deposit at risk: 
-* Acquire TBTC in the amount of the deposit (e.g. through the DeFi Exchanges). You will use this TBTC to redeem the undercollateralized deposit. 
+* Acquire TBTC in the amount of the deposit (e.g. through the Decentralized Exchanges). You will use this TBTC to redeem the undercollateralized deposit. _It is recommended to either have TBTC or an equivalent amount easily and quickly available, as time is of the essence for avoiding Liquidation._
 * Start the Redemption from Deposit Details Page and click the "Redeem" Button. This will take you to the tBTC Dapp to finish the process
 
 **Awaiting Withdrawal Proof**
