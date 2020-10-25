@@ -1,11 +1,11 @@
 # Intro
 
-This document describes how to use the information from [AllTheKeeps](https://allthekeeps.com) site to support the most common workflows and functions associated with the tBTC Network for the main participants listed below. It shows the up to date detailed information about the activitiy (deposits, redemptions) and Network Operators of the tBTC system.
+This document describes how to use the information from [AllTheKeeps](https://allthekeeps.com) site to support the most common workflows and functions associated with the tBTC System for the main participants listed below. It shows the up to date detailed information about the activitiy (Deposits and Redemptions contracts and states) and Network Operators (Used and Available Capacity), of the tBTC system.
 
-You can find details about most aspects (Purpose, Economics, Node Set Up and Operation, etc) related to the tBTC Network in this [Keep Network Documentation Site](https://estebank97.github.io/Keep-Node-Docs/#/).
+You can find details about most aspects (Purpose, Economics, Node Set Up and Operation, etc) related to the tBTC System in this [Keep Network Documentation Site](https://estebank97.github.io/Keep-Node-Docs/#/).
 
 
-The tBTC Network has three main participants:
+The tBTC System has three main participants:
 
 **Random Beacon Node Operators**: randomly create groups of Signers for New Keeps, which hold the Private Key that store the supplied Bitcoin
 
@@ -20,12 +20,12 @@ The tBTC Network has three main participants:
 
 As an ECDSA Node Operator you need to understand and monitor your participation in the Network:
 * Keeps signed by your Operator: this will determine the Fees and Rewards that you will be entitled to, and also the Risk you are exposed to.
-* Collateralization Ratio of each Deposit guaranteed by your Operator: Undercollateralization will lead to Liquidation and loss of bonds. You should redeem that Deposit to avoid Liquidation
+* Collateralization Ratio of each Deposit guaranteed by your Operator: _Undercollateralization will lead to Liquidation and loss of bonds. You should redeem that Deposit to avoid Liquidation_
 
 **Random Beacon Node Operator Management**
 
 As a Random Beacon Operator you need to understand and monitor your participation in the Network: 
-* Keeps signed by your Operator
+* Groups your Operator participates to randomly select Signers for new Keeps: this will determine the Fees and Rewards that you will be entitled to. There are no Risks associated with the Random Beacon operation.
 
 **Deposits Tracking**
 
@@ -36,17 +36,17 @@ As a Depositor/Redeemer of TBTC in the Keep Network you need to understand:
 
 Understand and track the main variables of the tBTC System Governance (BTC lot sizes, ETH/BTC ratio, etc.)
 
-The first workflow (ECDSA Node Operator Management) is the most important for a Node Operator as you need to take actions to protect your investment. The other workflows are for monitoring and informational purposes only, no actions are required.
+The first workflow (ECDSA Node Operator Management) is the most important for a Node Operator as you need to actively monitor Activity and States and take actions to protect your investment. The other workflows are for monitoring and informational purposes only, no actions are required.
 
 # ECDSA Node Operator Management
-Your Operator may be selected by the Random Beacon to participate as a signer in a Keep to hold a deposit of Bitcoin and mint TBTC.
+Your Operator may be selected by a Random Beacon Group to participate as a signer in a Keep to hold a deposit of Bitcoin and mint TBTC.
 
 To monitor Deposits signed by your Operator, go to the [Operators](https://allthekeeps.com/operators) page.
 Here you can see all the active Operators, and selecting an Address, you can see all activity for that Operator. The two main tabs are:
 * Keeps: a list of all Keeps signed by your Operator, in any state. The address shown for a Keep is the Deposit address.
-* Beacon Groups: a list of all the Random Beacon Groups in which your Operator participated. The groups are tracked by names (e.g. silver tapir) here to make it easy to understand if groups are different or the same (vs. an Address)
+* Beacon Groups: a list of all the Random Beacon Groups in which your Operator participated. The groups are tracked by names (e.g. silver tapir) here to make it easy to understand if groups are different or the same (vs. an Address), as randomness is important for the integrity of the network.
 
-A Deposit can have the following Statuses during the Deposit, Active and Redeem Phases. Details can be found in the section below.
+A Deposit can have the following Statuses during the Deposit, Active and Redeem Phases. Details can be found in the Appendix below.
 
 _Deposit States_
 * Awaiting Signer Setup
@@ -69,30 +69,34 @@ _Redeem States_
 
 _You need to monitor and take action when a deposit enters any of the following three states_
 
-## Awaiting Funding Proof
+**Awaiting Funding Proof**
 Sometimes this is created by latencies in the BTC network that are higher than the tBTC system defined time outs.
 This is being worked out in a later release of the tBTC system. Current solution is to contact the Keep Team in Discord.
 **The risk for the User here are losing the tBTC Fees for starting the Process and for the Node Operator is the lost Ethereum Transaction Fee???**
 
 
-## Courtesy Call (Pre-Liquidation)
-### Description of problem
+**Courtesy Call (Pre-Liquidation)**
+
+_Description of problem_
+
 At the first threshold of 125% for the ETH/BTC ratio, a deposit enters pre-liquidation, also referred to as “courtesy call”. In this state, a deposit can be redeemed by anyone, even if the deposit is locked (see the sections on redemption and minting for more). Pre-liquidation indicates that the signers _**should close the deposit**_ or face forced liquidation after a pre-liquidation period. If the deposit is not closed within 6 hours, or if the deposit collateral falls below 110% collateralization, liquidation will follow. This gives each signer an incentive to close the position before it becomes severely undercollateralized. Alternatively, if the ETHBTC ratio recovers such that the deposit becomes at least 125% collateralized during the 6 hours, the deposit is safe and is moved away from the pre-liquidation state.
 
-### Workflow to avoid Liquidation
+_Workflow to avoid Liquidation_
+
 You need to close the deposit at risk: 
 * Acquire TBTC in the amount of the deposit. You will use this to redeem the undercollateralized deposit. 
 * Start the Redemption from Deposit Details Page and click the "Redeem" Button. This will take you to the tBTC Dapp to finish the process
 
-## Awaiting Withdrawal Proof
+**Awaiting Withdrawal Proof**
+
 Sometimes this is created by latencies in the BTC network that are higher than the tBTC system defined time outs.
 This is being worked out in a later release of the tBTC system. Current solution is to contact the Keep Team in Discord.
 **The risk for the User here are losing the tBTC Fees for starting the Process and for the Node Operator is the lost Ethereum Bond???**
 
 
-
-
 # Appendix: Deposit States details
+The details in this Appendix are taken from the [tBTC System Design Document](https://docs.keep.network/tbtc/index.html#_overview_2)
+
 Each DEPOSIT is a simple State Machine
 
 <p align="center">
