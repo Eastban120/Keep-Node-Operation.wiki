@@ -73,7 +73,6 @@ _You need to monitor and take action when a deposit enters any of the following 
 
 Sometimes this is created by latencies in the BTC network that are higher than the tBTC system defined time outs.
 This is being worked out in a later release of the tBTC system. Current solution is to contact the Keep Team in Discord.
-**The risk for the User here are losing the tBTC Fees for starting the Process and for the Node Operator is the lost Ethereum Transaction Fee???**
 
 
 **Courtesy Call (Pre-Liquidation)**
